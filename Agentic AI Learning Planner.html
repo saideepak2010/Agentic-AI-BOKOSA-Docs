@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agentic AI 84-Day Learning Planner</title>
+  <style>
+    :root { --bg:#eef3f7; --panel:#fff; --ink:#17212b; --muted:#667684; --blue:#0b66c3; --teal:#137b78; --line:#d8e1e8; --done:#2d7d46; --blocked:#b33a3a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--ink); }
+    header { background:#132d40; color:white; padding:18px 24px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    h1 { margin:0; font-size:20px; } h2 { margin:0 0 12px; font-size:15px; }
+    .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .toolbar input,.toolbar select,button { border:1px solid #c9d5df; border-radius:7px; padding:8px 10px; background:white; }
+    .toolbar input { min-width:220px; }
+    .summary { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; padding:16px 20px 0; }
+    .metric { background:white; border:1px solid var(--line); border-radius:10px; padding:12px; }
+    .metric strong { display:block; font-size:22px; }
+    .progress { height:8px; background:#dde6ec; border-radius:99px; overflow:hidden; margin-top:8px; }
+    .progress span { display:block; height:100%; width:0; background:var(--teal); transition:.2s width; }
+    main { display:grid; grid-template-columns:repeat(3,minmax(280px,1fr)); gap:14px; padding:16px 20px 28px; }
+    .column { background:#e6edf3; border-radius:11px; min-height:220px; padding:10px; }
+    .column h2 { display:flex; justify-content:space-between; }
+    .count { background:white; border-radius:99px; min-width:26px; text-align:center; padding:2px 7px; color:var(--muted); }
+    .card { background:white; border:1px solid var(--line); border-radius:9px; padding:11px; margin-bottom:9px; box-shadow:0 1px 2px rgba(21,44,67,.06); }
+    .card-top { display:flex; justify-content:space-between; gap:8px; }
+    .day { color:var(--blue); font-weight:700; font-size:12px; }
+    .phase { color:var(--muted); font-size:11px; }
+    .topic { font-weight:700; margin:5px 0 7px; }
+    .children { border-top:1px solid #edf1f4; padding-top:7px; }
+    .child { display:flex; gap:7px; align-items:flex-start; margin:6px 0; font-size:12px; }
+    .child input { margin-top:2px; }
+    .child.done label { color:var(--muted); text-decoration:line-through; }
+    .card-footer { display:flex; justify-content:space-between; align-items:center; margin-top:8px; }
+    .status { font-size:12px; padding:5px 6px; border-radius:6px; }
+    .evidence { width:100%; margin-top:7px; border:1px solid var(--line); border-radius:6px; padding:6px; font-size:12px; }
+    .blocked { border-left:4px solid var(--blocked); }
+    @media(max-width:900px){ main{grid-template-columns:1fr}.summary{grid-template-columns:repeat(2,1fr)} }
+  </style>
+</head>
+<body>
+<header>
+  <div><h1>Agentic AI 84-Day Planner</h1><div style="font-size:12px;opacity:.8">Beginner → advanced | local-first learning</div></div>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search topic or task">
+    <select id="phaseFilter"><option value="all">All phases</option><option value="Foundation">Foundation</option><option value="Agents">Agents</option><option value="RAG and integrations">RAG and integrations</option><option value="Production">Production</option></select>
+    <button id="reset">Reset progress</button>
+  </div>
+</header>
+<section class="summary">
+  <div class="metric"><span>Overall completion</span><strong id="overall">0%</strong><div class="progress"><span id="overallBar"></span></div></div>
+  <div class="metric"><span>Child tasks complete</span><strong id="tasksDone">0 / 252</strong></div>
+  <div class="metric"><span>Parent topics complete</span><strong id="parentsDone">0 / 84</strong></div>
+  <div class="metric"><span>Blocked</span><strong id="blockedCount">0</strong></div>
+</section>
+<main>
+  <section class="column" data-status="backlog"><h2>Backlog <span class="count">0</span></h2><div class="list"></div></section>
+  <section class="column" data-status="progress"><h2>In progress <span class="count">0</span></h2><div class="list"></div></section>
+  <section class="column" data-status="done"><h2>Done <span class="count">0</span></h2><div class="list"></div></section>
+</main>
+<script>
+const weeks = [
+{start:'2026-12-21',phase:'Foundation',rows:[
+['Python setup',['Install Python and VS Code','Create virtual environment','Verify pip and pytest'],'Python environment'],
+['Python types',['Practice annotations','Use dataclasses and Protocol','Add Literal validation'],'Typed Python'],
+['Async Python',['Practice asyncio tasks','Set client timeout','Test cancellation'],'Async foundations'],
+['Context managers',['Create file context','Create HTTP context','Create database context'],'Resource safety'],
+['Generators and decorators',['Implement generator','Create retry decorator','Write unit tests'],'Python patterns'],
+['Logging and configuration',['Add structured logging','Load environment settings','Verify no secrets'],'Operations basics'],
+['Foundation review',['Run all exercises','Record failures','Complete checklist'],'Review evidence']]},
+{start:'2026-12-28',phase:'Foundation',rows:[
+['FastAPI routing',['Create health endpoint','Create workspace endpoints','Inspect OpenAPI'],'FastAPI'],['Pydantic validation',['Create request schemas','Test invalid input','Document 422 errors'],'Validation'],['Dependency injection',['Add caller dependency','Add database dependency','Add test dependency'],'DI'],['Async HTTP and timeout',['Call mock service','Set timeout','Test fallback'],'Bounded I/O'],['Testing',['Create TestClient','Add fixtures','Run pytest'],'Automation'],['Security boundaries',['Resolve caller identity','Check tenant scope','Test cross-tenant denial'],'Tenant security'],['FastAPI review',['Refactor modules','Update README','Archive test output'],'Review evidence']]},
+{start:'2027-01-04',phase:'Foundation',rows:[
+['LLM fundamentals',['Explain tokens','Explain embeddings','Compare temperature'],'LLM basics'],['Structured output',['Define Pydantic output','Parse model JSON','Reject invalid data'],'Structured results'],['System prompts',['Separate role/persona','Write stable policy','Add source rules'],'Prompt design'],['Prompt versioning',['Create draft revision','Publish version','Record hash'],'Prompt lifecycle'],['Context budgets',['Set limits','Add truncation','Test oversize input'],'Context control'],['Injection defenses',['Separate evidence','Reject secret requests','Run injection tests'],'Prompt safety'],['Local model lab',['Install Ollama or LM Studio','Run local model','Compare two models'],'No-account model']]},
+{start:'2027-01-11',phase:'Agents',rows:[
+['Agno setup',['Create agent','Configure model','Configure instructions'],'Agno basics'],['Agno tools',['Create read-only tool','Validate arguments','Test tool output'],'Tools'],['Sessions',['Create session ID','Create run ID','Retrieve history'],'Sessions'],['PostgreSQL storage',['Configure platform DB','Configure component DB','Restart test'],'Persistence'],['Memory and learning',['Configure user memory','Set retention','Test isolation'],'Memory'],['Agno integration test',['Test success','Test timeout','Test retry'],'Agent test'],['Agno review',['Save trace','Audit tool call','Update evidence'],'Review evidence']]},
+{start:'2027-01-18',phase:'Agents',rows:[
+['StateGraph',['Create typed state','Create nodes','Compile graph'],'LangGraph'],['Edges and routing',['Add normal edge','Add conditional edge','Test invalid branch'],'Routing'],['Reducers',['Add evidence list','Merge parallel outputs','Test duplicate update'],'Reducers'],['Subgraphs',['Create subgraph','Invoke from parent','Test subgraph result'],'Subgraphs'],['Memory vs Store',['Define thread memory','Define store memory','Set scopes'],'Persistence model'],['SQLite checkpoints',['Add checkpointer','Pause run','Resume after restart'],'Checkpointing'],['LangGraph review',['Test replay','Test invalid state','Save evidence'],'Review evidence']]},
+{start:'2027-01-25',phase:'Agents',rows:[
+['Agno teams',['Create researcher','Create reviewer','Audit delegation'],'Team'],['Agno workflows',['Define step order','Add evidence gate','Block out-of-order step'],'Workflow'],['Tool security',['Create read tool','Create write tool','Create admin tool'],'Tool policy'],['HITL approval',['Add typed interrupt','Render approval','Resume graph'],'HITL'],['Idempotency',['Create key','Retry write','Verify one effect'],'Replay safety'],['MCP tool',['Configure server','Discover tools','Call one tool'],'MCP'],['Agent phase review',['Run approval flow','Capture trace','Complete checklist'],'Review evidence']]},
+{start:'2027-02-01',phase:'RAG and integrations',rows:[
+['Source ingestion',['Define source owner','Store ACL metadata','Record content hash'],'Ingestion'],['Parsing and OCR',['Extract PDF text','Extract table','Test scan failure'],'Parser'],['Fixed-size baseline',['Set chunk size','Set overlap','Record baseline recall'],'Baseline'],['Heading-aware chunks',['Preserve heading','Preserve section','Compare recall'],'Chunking'],['Table/page chunks',['Preserve headers','Record page number','Compare result'],'Structured chunks'],['Embedding profile',['Pin model','Pin dimensions','Record index version'],'Embeddings'],['Index review',['Add delete test','Add reindex test','Remove stale chunk'],'Index lifecycle']]},
+{start:'2027-02-08',phase:'RAG and integrations',rows:[
+['Lexical search',['Configure exact terms','Test identifiers','Record precision'],'BM25'],['Vector search',['Generate embeddings','Run nearest-neighbor','Record MRR'],'Vector'],['Hybrid search',['Merge rankings','Deduplicate','Test stability'],'Hybrid'],['Query rewrite',['Generate variants','Bound variants','Test scope'],'Query'],['Reranking',['Configure reranker','Recheck ACL','Record precision'],'Reranking'],['Citation verification',['Attach chunk ID','Verify source text','Block unsupported citation'],'Grounding'],['RAG review',['Test cross-tenant access','Run leakage suite','Save evidence'],'RAG security']]},
+{start:'2027-02-15',phase:'RAG and integrations',rows:[
+['RBAC',['Define roles','Map atomic scopes','Test matrix'],'Authorization'],['Spec versioning',['Create draft','Publish revision','Rollback revision'],'Artifact lifecycle'],['Workspace databases',['Bind Agno DB','Bind LangGraph DB','Test isolation'],'Storage'],['MCP gateway',['Allowlist tools','Configure OAuth','Deny unknown tool'],'MCP security'],['External sources',['Allowlist domain','Set timeout','Test SSRF block'],'External sources'],['Guardrails',['Add PII check','Add injection check','Add output check'],'Guardrails'],['Integration review',['Run workspace flow','Collect trace','Complete checklist'],'Review evidence']]},
+{start:'2027-02-22',phase:'Production',rows:[
+['Docker',['Create Dockerfile','Use non-root user','Pin dependencies'],'Container'],['Compose',['Add API','Add database','Add worker'],'Local stack'],['Kubernetes',['Create deployment','Create service','Add readiness probe'],'Kubernetes'],['Ingress and secrets',['Configure ingress','Reference secret','Verify no plaintext'],'Network'],['HPA and policies',['Set limits','Set HPA','Set network policy'],'Reliability'],['Backup and restore',['Back up DB','Restore DB','Record result'],'Recovery'],['Container review',['Scan image','Create SBOM','Resolve critical findings'],'Supply chain']]},
+{start:'2027-03-01',phase:'Production',rows:[
+['Helm or Kustomize',['Create environment config','Review manifest','Promote dev'],'GitOps'],['Argo CD',['Register app','Sync dev','Test rollback'],'GitOps'],['OpenTelemetry',['Trace agent','Trace tool','Trace database'],'Observability'],['Metrics and SLO',['Set latency SLO','Set error SLO','Set cost metric'],'Operations'],['Evaluation',['Create golden set','Add LLM judge','Set quality gate'],'Evaluation'],['Playwright',['Add UI test','Add API test','Save failure trace'],'Browser testing'],['Reliability lab',['Add queue','Add retry','Test DLQ'],'Production reliability']]},
+{start:'2027-03-08',phase:'Production',rows:[
+['Customer discovery',['List workflow','List success metric','List data sensitivity'],'Discovery'],['Architecture review',['Create sequence','Create threat model','Assign risks'],'Architecture'],['Vertical slice',['Implement one flow','Use real approved data','Run acceptance test'],'Delivery'],['Customer controls',['Validate RBAC','Validate HITL','Collect audit evidence'],'Controls'],['Operations',['Write incident runbook','Write backup runbook','Write rollback runbook'],'Operations'],['Demo rehearsal',['Run timed demo','Run failure drill','Fix demo blockers'],'Demo'],['Handover',['Deliver README','Deliver dashboard','Deliver support backlog'],'Handover'] ]}
+];
+
+const stateKey='agentic-ai-84-day-planner-v1';
+const saved=JSON.parse(localStorage.getItem(stateKey)||'{}');
+let tasks=[]; let day=1;
+for(const week of weeks){
+  week.rows.forEach((row,rowIndex)=>{ const date=new Date(Date.parse(week.start)+rowIndex*86400000); tasks.push({id:day,date:date.toISOString().slice(0,10),phase:week.phase,topic:row[0],children:row[1],deliverable:row[2],status:saved[day]?.status||'backlog',evidence:saved[day]?.evidence||'',checks:saved[day]?.checks||[false,false,false],blocked:saved[day]?.blocked||false}); day++; });
+}
+
+function persist(){ const data={}; tasks.forEach(t=>data[t.id]={status:t.status,evidence:t.evidence,checks:t.checks,blocked:t.blocked}); localStorage.setItem(stateKey,JSON.stringify(data)); }
+function render(){
+  const search=document.getElementById('search').value.toLowerCase(); const phase=document.getElementById('phaseFilter').value;
+  document.querySelectorAll('.column').forEach(c=>{ c.querySelector('.list').innerHTML=''; c.querySelector('.count').textContent='0'; });
+  tasks.filter(t=> (phase==='all'||t.phase===phase) && (t.topic.toLowerCase().includes(search)||t.children.join(' ').toLowerCase().includes(search)||t.deliverable.toLowerCase().includes(search))).forEach(t=>{
+    const card=document.createElement('article'); card.className='card'+(t.blocked?' blocked':'');
+    const complete=t.checks.every(Boolean);
+    if(complete && t.status==='progress') t.status='done';
+    card.innerHTML=`<div class="card-top"><span class="day">Day ${t.id}</span><span class="phase">${t.phase} · ${t.deliverable}</span></div><div class="topic">${t.topic}</div><div class="children"></div><div class="card-footer"><label><input type="checkbox" class="blockedBox" ${t.blocked?'checked':''}> Blocked</label><select class="status"><option value="backlog">Backlog</option><option value="progress">In progress</option><option value="done">Done</option></select></div><input class="evidence" placeholder="Evidence URL or file path" value="${t.evidence.replace(/"/g,'&quot;')}">`;
+    card.querySelector('.status').value=t.status;
+    const children=card.querySelector('.children');
+    t.children.forEach((label,i)=>{ const row=document.createElement('div'); row.className='child'+(t.checks[i]?' done':''); row.innerHTML=`<input id="c-${t.id}-${i}" type="checkbox" ${t.checks[i]?'checked':''}><label for="c-${t.id}-${i}">${label}</label>`; const box=row.querySelector('input'); box.addEventListener('change',()=>{t.checks[i]=box.checked;persist();render();}); children.appendChild(row); });
+    card.querySelector('.status').addEventListener('change',e=>{t.status=e.target.value;persist();render();});
+    card.querySelector('.blockedBox').addEventListener('change',e=>{t.blocked=e.target.checked;persist();render();});
+    card.querySelector('.evidence').addEventListener('input',e=>{t.evidence=e.target.value;persist();});
+    const column=document.querySelector(`.column[data-status="${t.status}"] .list`); if(column) column.appendChild(card);
+  });
+  document.querySelectorAll('.column').forEach(c=>c.querySelector('.count').textContent=c.querySelector('.list').children.length);
+  const childCount=tasks.reduce((n,t)=>n+t.checks.filter(Boolean).length,0); const parentCount=tasks.filter(t=>t.checks.every(Boolean)).length; const overall=Math.round(childCount/(84*3)*100);
+  document.getElementById('tasksDone').textContent=`${childCount} / 252`; document.getElementById('parentsDone').textContent=`${parentCount} / 84`; document.getElementById('overall').textContent=`${overall}%`; document.getElementById('overallBar').style.width=`${overall}%`; document.getElementById('blockedCount').textContent=tasks.filter(t=>t.blocked).length;
+  persist();
+}
+document.getElementById('search').addEventListener('input',render); document.getElementById('phaseFilter').addEventListener('change',render);
+document.getElementById('reset').addEventListener('click',()=>{if(confirm('Reset all 84-day checklist progress?')){localStorage.removeItem(stateKey);location.reload();}});
+render();
+</script>
+</body>
+</html>
