@@ -1,3 +1,8 @@
+---
+title: Implemented Agentic AI Learning Path
+permalink: /Topic-Labs/IMPLEMENTATION-PLAN/
+parent: /Topic-Labs/
+---
 # Implemented Agentic AI Learning Path
 
 This document mirrors the implementation status of the [external detailed plan](../../agentic%20ai%20learning%20path/Agentic%20AI%20Learning%20Path%20-%20Implementation%20Plan.md).

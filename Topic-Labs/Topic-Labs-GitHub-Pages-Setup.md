@@ -1,3 +1,8 @@
+---
+title: GitHub Pages- Markdown Publishing and Automatic Deployment
+permalink: /Topic-Labs/Topic-Labs-GitHub-Pages-Setup/
+parent: /Topic-Labs/
+---
 # GitHub Pages: Markdown Publishing and Automatic Deployment
 
 This guide sets up a readable documentation website at `https://YOUR_USERNAME.github.io/` and automatically deploys Markdown changes pushed to the `master` branch.

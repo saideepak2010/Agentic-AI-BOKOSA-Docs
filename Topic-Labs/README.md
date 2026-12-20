@@ -1,3 +1,7 @@
+---
+title: Agentic AI Topic Labs
+permalink: /Topic-Labs/
+---
 # Agentic AI Topic Labs
 
 - [Back to workspace README](../README.md)
