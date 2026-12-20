@@ -61,8 +61,8 @@
         var parts = raw.split('/').filter(Boolean);
         parts.pop();
         return parts.map(function (segment) {
-          return segment.replace(/[-_]+/g, ' ').trim();
-        }).filter(Boolean);
+          return { raw: segment, label: segment.replace(/[-_]+/g, ' ').trim() };
+        }).filter(function (part) { return part.label; });
       }
 
       var path = window.location.pathname.toLowerCase();
@@ -78,9 +78,19 @@
 
           var crumbs = documentBreadcrumbs(link.getAttribute('href'));
           if (crumbs.length) {
+            var base = (document.querySelector('.site-brand') || {}).href || '/';
+            base = base.replace(/index\.html$/, '');
+            if (base.slice(-1) !== '/') base += '/';
             var crumb = document.createElement('span');
             crumb.className = 'doc-breadcrumb';
-            crumb.textContent = 'Path: ' + crumbs.join(' › ');
+            crumb.appendChild(document.createTextNode('Path: '));
+            crumbs.forEach(function (part, index) {
+              if (index) crumb.appendChild(document.createTextNode(' › '));
+              var segment = document.createElement('a');
+              segment.href = base + part.raw + '/';
+              segment.textContent = part.label;
+              crumb.appendChild(segment);
+            });
             mark.insertAdjacentElement('afterend', crumb);
           }
         });
