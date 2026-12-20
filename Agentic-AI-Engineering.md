@@ -67,15 +67,15 @@ Complete a thin vertical slice at each stage. Add tests and audit evidence befor
 
 ## Agno Engineering Guide
 
-Use the [Agno Engineering Guide (Markdown)](Agno%20Engineering%20Guide%20%28Markdown%29.md) and [Agno Engineering Guide PDF](Agno%20Engineering%20Guide%20%28PDF%29.pdf) for Agent, team, workflow, database, memory, MCP, AgentOS, RBAC and human-approval design.
+Use the [Agno Engineering Guide](Agno-Engineering-Guide.md) and [Agno Engineering Guide PDF](Agno-Engineering-Guide.pdf) for Agent, team, workflow, database, memory, MCP, AgentOS, RBAC and human-approval design.
 
 ## LangGraph Engineering Guide
 
-Use the [LangGraph Engineering Guide (Markdown)](LangGraph%20Engineering%20Guide%20%28Markdown%29.md) and [LangGraph Engineering Guide PDF](LangGraph%20Engineering%20Guide%20%28PDF%29.pdf) for StateGraph, reducers, subgraphs, checkpointers, stores, interrupts, HITL, streaming and durable RAG workflows.
+Use the [LangGraph Engineering Guide](LangGraph-Engineering-Guide.md) and [LangGraph Engineering Guide PDF](LangGraph-Engineering-Guide.pdf) for StateGraph, reducers, subgraphs, checkpointers, stores, interrupts, HITL, streaming and durable RAG workflows.
 
 ## 84-Day Learning Calendar
 
-Use the [84-Day Learning Calendar (Markdown)](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28Markdown%29.md), [84-Day Learning Calendar PDF](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28PDF%29.pdf), and [interactive Jira-style HTML planner](Agentic%20AI%20Learning%20Planner.html). The calendar moves from beginner foundations to advanced deployment and customer handover.
+Use the [84-Day Learning Calendar](Agentic-AI-84-Day-Learning-Calendar.md), [84-Day Learning Calendar PDF](Agentic-AI-84-Day-Learning-Calendar.pdf), and [interactive Jira-style HTML planner](Agentic-AI-Learning-Planner.html). The calendar moves from beginner foundations to advanced deployment and customer handover.
 
 ## Architecture and project organization
 
@@ -305,7 +305,7 @@ Key concepts: system prompts, schemas, prompt versions, context budgets and inje
 
 ## Module 05: Agno agents
 
-Key concepts: Agent, tools, memory, sessions, knowledge and AgentOS. Use the [Agno Engineering Guide](Agno%20Engineering%20Guide%20%28Markdown%29.md) as the implementation reference.
+Key concepts: Agent, tools, memory, sessions, knowledge and AgentOS. Use the [Agno Engineering Guide](Agno-Engineering-Guide.md) as the implementation reference.
 
 ## Module 06: Agno teams and workflows
 
@@ -313,7 +313,7 @@ Key concepts: model-directed teams, deterministic workflows, routing, approvals 
 
 ## Module 07: LangGraph
 
-Key concepts: StateGraph, reducers, subgraphs, persistence, stores and interrupts. Use the [LangGraph Engineering Guide](LangGraph%20Engineering%20Guide%20%28Markdown%29.md) as the implementation reference.
+Key concepts: StateGraph, reducers, subgraphs, persistence, stores and interrupts. Use the [LangGraph Engineering Guide](LangGraph-Engineering-Guide.md) as the implementation reference.
 
 ## Module 08: RAG engineering
 
@@ -454,7 +454,7 @@ graph = builder.compile()
 
 ## Starter 3: Agno single agent, team, and workflow
 
-Use the dedicated [Agno Engineering Guide](Agno%20Engineering%20Guide%20%28Markdown%29.md) for Agent, Team, Workflow, storage and security examples.
+Use the dedicated [Agno Engineering Guide](Agno-Engineering-Guide.md) for Agent, Team, Workflow, storage and security examples.
 
 ## Starter 4: Secure tool contract and read-only Oracle query
 

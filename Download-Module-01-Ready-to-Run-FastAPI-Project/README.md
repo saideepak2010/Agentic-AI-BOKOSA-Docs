@@ -10,7 +10,7 @@
 - [FastAPI application](app/main.py)
 - [Automated tests](tests/test_main.py)
 - [Dependencies](requirements.txt)
-- [Module 01 Python and FastAPI Execution Playbook](../Download%20Module%2001_%20Python%20%26%20FastAPI%20Execution%20Playbook%20%28Markdown%29.md)
+- [Module 01 Python and FastAPI Execution Playbook](../Download-Module-01-Python-and-FastAPI-Execution-Playbook.md)
 
 ## Setup and test
 

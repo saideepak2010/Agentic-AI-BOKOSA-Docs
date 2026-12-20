@@ -7,10 +7,20 @@ permalink: pretty
 
 plugins:
   - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
 
 relative_links:
   enabled: true
   collections: false
+
+optional_front_matter:
+  remove_originals: false
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: true
 
 defaults:
   - scope:
@@ -22,6 +32,6 @@ defaults:
 exclude:
   - .git
   - .github
-  - "Download Module 01_ Ready-to-Run FastAPI Project (ZIP)"
+  - "Download-Module-01-Ready-to-Run-FastAPI-Project"
   - "*.pdf"
   - "*.zip"

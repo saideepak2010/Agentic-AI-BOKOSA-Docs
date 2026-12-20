@@ -1,8 +1,8 @@
 # Agentic AI Topic Labs
 
 - [Back to workspace README](../README.md)
-- [Topic Labs PDF index](../Topic%20Labs%20Index%20%28PDF%29.pdf)
-- [84-Day learning planner](../Agentic%20AI%20Learning%20Planner.html)
+- [Topic Labs PDF index](../Topic-Labs-Index.pdf)
+- [84-Day learning planner](../Agentic-AI-Learning-Planner.html)
 - [Implementation status](IMPLEMENTATION-PLAN.md)
 
 There are exactly two top-level learning tracks:

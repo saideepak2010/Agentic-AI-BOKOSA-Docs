@@ -38,24 +38,24 @@
 
 ## Current deliverables
 
-- [Module_01_Python_FastAPI_Execution_Playbook.md](Download%20Module%2001_%20Python%20%26%20FastAPI%20Execution%20Playbook%20%28Markdown%29.md)
-- [Module_01_Python_FastAPI_Execution_Playbook.pdf](Download%20Module%2001_%20Python%20%26%20FastAPI%20Execution%20Playbook%20%28PDF%29.pdf)
-- [Module_01_FastAPI_Starter_Source.zip](Download%20Module%2001_%20Ready-to-Run%20FastAPI%20Project%20%28ZIP%29.zip)
+- [Module_01_Python_FastAPI_Execution_Playbook.md](Download-Module-01-Python-and-FastAPI-Execution-Playbook.md)
+- [Module_01_Python_FastAPI_Execution_Playbook.pdf](Download-Module-01-Python-and-FastAPI-Execution-Playbook.pdf)
+- [Module_01_FastAPI_Starter_Source.zip](Download-Module-01-Ready-to-Run-FastAPI-Project.zip)
 
 ## Additional specialist deliverables
 
-- [Agno Engineering Guide Markdown](Agno%20Engineering%20Guide%20%28Markdown%29.md)
-- [Agno Engineering Guide PDF](Agno%20Engineering%20Guide%20%28PDF%29.pdf)
-- [LangGraph Engineering Guide Markdown](LangGraph%20Engineering%20Guide%20%28Markdown%29.md)
-- [LangGraph Engineering Guide PDF](LangGraph%20Engineering%20Guide%20%28PDF%29.pdf)
-- [84-Day Learning Calendar Markdown](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28Markdown%29.md)
-- [84-Day Learning Calendar PDF](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28PDF%29.pdf)
-- [Interactive 84-Day Planner](Agentic%20AI%20Learning%20Planner.html)
+- [Agno Engineering Guide Markdown](Agno-Engineering-Guide.md)
+- [Agno Engineering Guide PDF](Agno-Engineering-Guide.pdf)
+- [LangGraph Engineering Guide Markdown](LangGraph-Engineering-Guide.md)
+- [LangGraph Engineering Guide PDF](LangGraph-Engineering-Guide.pdf)
+- [84-Day Learning Calendar Markdown](Agentic-AI-84-Day-Learning-Calendar.md)
+- [84-Day Learning Calendar PDF](Agentic-AI-84-Day-Learning-Calendar.pdf)
+- [Interactive 84-Day Planner](Agentic-AI-Learning-Planner.html)
 
 ## Topic Labs
 
 - [Topic Labs folder](Topic%20Labs/README.md)
-- [Topic Labs index PDF](Topic%20Labs%20Index%20%28PDF%29.pdf)
+- [Topic Labs index PDF](Topic-Labs-Index.pdf)
 - [Python topic labs](Topic%20Labs/Python/)
 - [Agentic-AI framework labs](Topic%20Labs/Agentic-AI/README.md)
 - [Agno framework track](Topic%20Labs/Agentic-AI/Agno/README.md)

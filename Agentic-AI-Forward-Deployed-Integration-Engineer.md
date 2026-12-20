@@ -22,7 +22,7 @@ Follow the modules in order, but build one evolving capstone. Every module has a
 
 ## Agno and LangGraph reference guides
 
-Follow the framework hierarchy below. The [Agno Engineering Guide](Agno%20Engineering%20Guide%20%28Markdown%29.md) / [Agno PDF](Agno%20Engineering%20Guide%20%28PDF%29.pdf) covers Agents, Teams, Workflows, AgentOS, storage, security and MCP. The [LangGraph Engineering Guide](LangGraph%20Engineering%20Guide%20%28Markdown%29.md) / [LangGraph PDF](LangGraph%20Engineering%20Guide%20%28PDF%29.pdf) covers StateGraph, reducers, subgraphs, checkpointers, stores, interrupts and durable approval workflows.
+Follow the framework hierarchy below. The [Agno Engineering Guide](Agno-Engineering-Guide.md) / [Agno PDF](Agno-Engineering-Guide.pdf) covers Agents, Teams, Workflows, AgentOS, storage, security and MCP. The [LangGraph Engineering Guide](LangGraph-Engineering-Guide.md) / [LangGraph PDF](LangGraph-Engineering-Guide.pdf) covers StateGraph, reducers, subgraphs, checkpointers, stores, interrupts and durable approval workflows.
 
 ```text
 Python + FastAPI
@@ -39,7 +39,7 @@ Python + FastAPI
 
 ## 84-Day learning calendar
 
-Use the [84-Day Learning Calendar](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28Markdown%29.md) for the daily beginner-to-advanced sequence or open the [interactive Jira-style planner](Agentic%20AI%20Learning%20Planner.html). The PDF companion is [84-Day Learning Calendar PDF](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28PDF%29.pdf).
+Use the [84-Day Learning Calendar](Agentic-AI-84-Day-Learning-Calendar.md) for the daily beginner-to-advanced sequence or open the [interactive Jira-style planner](Agentic-AI-Learning-Planner.html). The PDF companion is [84-Day Learning Calendar PDF](Agentic-AI-84-Day-Learning-Calendar.pdf).
 
 ## Course map and YouTube references
 
@@ -322,7 +322,7 @@ Complete the [Topic Labs](Topic%20Labs/README.md) in this order:
 4. **MCP:** architecture, server, client, authentication/authorization and paused-run lifecycle.
 5. **A2A:** agent cards, tasks/artifacts, streaming and authentication/trust.
 
-Each lab page contains the concept, example, try-it commands, acceptance checks, official reference links and a video search. The [Topic Labs index PDF](Topic%20Labs%20Index%20%28PDF%29.pdf) is available for offline navigation.
+Each lab page contains the concept, example, try-it commands, acceptance checks, official reference links and a video search. The [Topic Labs index PDF](Topic-Labs-Index.pdf) is available for offline navigation.
 
 ### 1. Python engineering lab
 
