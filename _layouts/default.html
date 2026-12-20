@@ -5,28 +5,100 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
     <a class="site-brand" href="{{ '/' | relative_url }}">Agentic AI BOKOSA</a>
-    <nav class="site-nav">
-      <ul>
-        <li><a href="{{ '/topic-labs' | relative_url }}">Topic-Labs</a></li>
-        <li><a href="{{ '/planner' | relative_url }}">84-Day Planner</a></li>
-        <li><a href="{{ '/all-markdown-docs' | relative_url }}">All Markdown Documents</a></li>
-        <li><a href="{{ '/agent-search' | relative_url }}">live agent/document search</a></li>
-      </ul>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="{{ '/Topic-Labs/' | relative_url }}">Topic-Labs</a>
+      <a href="{{ '/Agentic-AI-Learning-Planner.html' | relative_url }}">84-Day Planner</a>
+      <a href="{{ '/All-Markdown-Documents/' | relative_url }}">All Markdown Documents</a>
     </nav>
+    <form class="header-search" action="{{ '/All-Markdown-Documents/' | relative_url }}" method="get" role="search">
+      <label class="search-label" for="header-document-search">Search agents and documents</label>
+      <input id="header-document-search" name="q" type="search" placeholder="Search Agno, LangGraph, RAG, MCP..." autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
   </header>
   <main class="page-shell">
     <article class="markdown-body">
       <a href="{{ '/' | relative_url }}" class="back-link">Back to Home</a>
+      <p class="page-permalink">
+        <span>Permalink</span>
+        <a id="page-permalink" href="{{ page.url | relative_url }}">{{ page.url | relative_url }}</a>
+        <button type="button" class="copy-permalink">Copy</button>
+      </p>
       {{ content }}
     </article>
   </main>
   <footer class="site-footer">
     <span>Agentic AI Engineering and Forward-Deployed Delivery</span>
   </footer>
+  <script>
+    (function () {
+      var input = document.getElementById('header-document-search');
+      var params = new URLSearchParams(window.location.search);
+      var query = (params.get('q') || '').trim();
+      if (input && query) input.value = query;
+
+      document.querySelectorAll('.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4').forEach(function (heading) {
+        if (!heading.id || heading.querySelector('.heading-permalink')) return;
+        var anchor = document.createElement('a');
+        anchor.className = 'heading-permalink';
+        anchor.href = '#' + heading.id;
+        anchor.setAttribute('aria-label', 'Permalink to ' + heading.textContent.trim());
+        anchor.textContent = '#';
+        heading.appendChild(anchor);
+      });
+
+      var path = window.location.pathname.toLowerCase();
+      if (path.indexOf('all-markdown-document') !== -1 || path.indexOf('all-markdown-docs') !== -1) {
+        document.querySelectorAll('.markdown-body li > a').forEach(function (link) {
+          if (link.nextElementSibling && link.nextElementSibling.classList.contains('doc-permalink')) return;
+          var mark = document.createElement('a');
+          mark.className = 'doc-permalink';
+          mark.href = link.href;
+          mark.textContent = 'Permalink';
+          mark.setAttribute('aria-label', 'Permalink for ' + link.textContent.trim());
+          link.insertAdjacentElement('afterend', mark);
+        });
+      }
+
+      if (query) {
+        var needle = query.toLowerCase();
+        document.querySelectorAll('.markdown-body li').forEach(function (item) {
+          item.hidden = item.textContent.toLowerCase().indexOf(needle) === -1;
+        });
+        document.querySelectorAll('.markdown-body h2').forEach(function (heading) {
+          var list = heading.nextElementSibling;
+          if (!list || list.tagName !== 'UL') return;
+          var visible = list.querySelector('li:not([hidden])');
+          heading.hidden = !visible;
+          list.hidden = !visible;
+        });
+      }
+
+      var copyButton = document.querySelector('.copy-permalink');
+      var permalink = document.getElementById('page-permalink');
+      if (copyButton && permalink) {
+        copyButton.addEventListener('click', function () {
+          var url = permalink.href;
+          var done = function () {
+            copyButton.textContent = 'Copied';
+            window.setTimeout(function () { copyButton.textContent = 'Copy'; }, 1600);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(done).catch(function () {
+              window.prompt('Copy this permalink', url);
+            });
+          } else {
+            window.prompt('Copy this permalink', url);
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
