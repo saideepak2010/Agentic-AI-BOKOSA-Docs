@@ -1,0 +1,27 @@
+title: Agentic AI BOKOSA Documentation
+description: Engineering guides and Topic Labs for agentic AI delivery
+markdown: kramdown
+highlighter: rouge
+encoding: utf-8
+permalink: pretty
+
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
+
+exclude:
+  - .git
+  - .github
+  - "Download Module 01_ Ready-to-Run FastAPI Project (ZIP)"
+  - "*.pdf"
+  - "*.zip"

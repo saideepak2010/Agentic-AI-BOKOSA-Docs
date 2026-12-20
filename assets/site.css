@@ -1,0 +1,67 @@
+:root {
+  --navy:#172a3a;
+  --blue:#1769aa;
+  --teal:#137c78;
+  --paper:#ffffff;
+  --canvas:#eef3f7;
+  --line:#d8e2ea;
+  --ink:#1d2933;
+  --muted:#667684;
+}
+
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0;
+  background:var(--canvas);
+  color:var(--ink);
+  font-family:Segoe UI,Arial,sans-serif;
+  line-height:1.65;
+}
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding:14px clamp(18px,5vw,64px);
+  background:var(--navy);
+  color:white;
+  box-shadow:0 2px 10px rgba(23,42,58,.16);
+}
+.site-brand { color:white; text-decoration:none; font-weight:800; letter-spacing:.2px; }
+.site-nav { display:flex; flex-wrap:wrap; gap:8px 16px; }
+.site-nav a { color:#eaf4fb; text-decoration:none; font-size:14px; }
+.site-nav a:hover { color:white; text-decoration:underline; }
+.page-shell { max-width:1180px; margin:24px auto 40px; padding:0 20px; }
+.markdown-body {
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:12px;
+  box-shadow:0 8px 24px rgba(40,70,95,.08);
+  padding:clamp(24px,5vw,56px);
+}
+.markdown-body h1,.markdown-body h2,.markdown-body h3 { line-height:1.25; color:var(--navy); }
+.markdown-body h1 { border-bottom:1px solid var(--line); padding-bottom:.35em; }
+.markdown-body h2 { margin-top:1.6em; }
+.markdown-body a { color:#1769aa; text-decoration-thickness:1.5px; text-underline-offset:3px; }
+.markdown-body a:hover { color:#0d4d80; }
+.markdown-body table { width:100%; border-collapse:collapse; display:block; overflow-x:auto; }
+.markdown-body th,.markdown-body td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+.markdown-body th { background:#edf4f8; }
+.markdown-body code { background:#edf2f5; border-radius:4px; padding:.15em .35em; }
+.markdown-body pre { background:#13212d; color:#edf6fb; border-radius:8px; padding:16px; overflow:auto; }
+.markdown-body pre code { background:transparent; color:inherit; padding:0; }
+.markdown-body blockquote { border-left:4px solid var(--teal); margin-left:0; padding:8px 16px; background:#eff7f6; }
+.markdown-body img { max-width:100%; height:auto; }
+.markdown-body hr { border:0; border-top:1px solid var(--line); }
+.site-footer { border-top:1px solid var(--line); padding:18px 20px; text-align:center; color:var(--muted); background:white; }
+
+@media (max-width:760px) {
+  .site-header { align-items:flex-start; flex-direction:column; }
+  .site-nav { gap:6px 12px; }
+  .page-shell { margin-top:12px; padding:0 10px; }
+  .markdown-body { border-radius:8px; }
+}
