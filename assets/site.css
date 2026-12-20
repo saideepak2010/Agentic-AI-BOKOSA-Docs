@@ -146,6 +146,13 @@ body {
 .breadcrumb-divider {
   margin: 0 8px;
 }
+.breadcrumb-current {
+  color: var(--ink);
+  font-weight: 600;
+}
+.page-breadcrumb {
+  margin-top: -8px;
+}
 .back-folder {
   display: inline-flex;
   align-items: center;

@@ -30,6 +30,12 @@
         <a id="page-permalink" href="{{ page.url | relative_url }}">{{ page.url | relative_url }}</a>
         <button type="button" class="copy-permalink">Copy</button>
       </p>
+      {% if page.parent %}
+      <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <span id="page-breadcrumb-trail" data-path="{{ page.url }}"></span>
+      </nav>
+      {% endif %}
       {{ content }}
     </article>
   </main>
@@ -107,6 +113,36 @@
           var visible = list.querySelector('li:not([hidden])');
           heading.hidden = !visible;
           list.hidden = !visible;
+        });
+      }
+
+      var trail = document.getElementById('page-breadcrumb-trail');
+      if (trail) {
+        var segments = String(trail.getAttribute('data-path') || '')
+          .split('/').filter(Boolean);
+        var crumbBase = (document.querySelector('.site-brand') || {}).href || '/';
+        crumbBase = crumbBase.replace(/index\.html$/, '');
+        if (crumbBase.slice(-1) !== '/') crumbBase += '/';
+        var trailBase = '';
+        segments.forEach(function (segment, index) {
+          trailBase += segment + '/';
+          var isCurrent = index === segments.length - 1;
+          var crumb;
+          if (isCurrent) {
+            crumb = document.createElement('span');
+            crumb.className = 'breadcrumb-current';
+            crumb.textContent = segment.replace(/[-_]+/g, ' ').trim();
+          } else {
+            crumb = document.createElement('a');
+            crumb.href = crumbBase + trailBase;
+            crumb.textContent = segment.replace(/[-_]+/g, ' ').trim();
+          }
+          var divider = document.createElement('span');
+          divider.className = 'breadcrumb-divider';
+          divider.setAttribute('aria-hidden', 'true');
+          divider.textContent = '›';
+          trail.appendChild(divider);
+          trail.appendChild(crumb);
         });
       }
 
