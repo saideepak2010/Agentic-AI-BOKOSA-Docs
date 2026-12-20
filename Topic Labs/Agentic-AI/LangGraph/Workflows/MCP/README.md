@@ -1,0 +1,21 @@
+# LangGraph Workflow - MCP
+
+## Detailed implementation
+Register MCP server/tool in workflow spec. MCP discovery is not authorization.
+
+### Azure/Entra/OBO
+Use Entra OIDC/OBO/workload/service identity for Azure/MCP calls.
+
+### HITL
+Place write/admin MCP calls after interrupt. Resume with original thread/approval ID and recheck permission/state.
+
+### Arize and Dynatrace
+Arize evaluates tool choice/result. Dynatrace traces MCP server/tool latency and failures.
+
+### Hazelcast
+Cache MCP capability/server-health metadata only. Never cache OAuth or authorization decisions.
+
+## Acceptance checks
+- MCP owner approval is environment-specific.
+- Interrupt replay is stable.
+- Write MCP tool executes once.

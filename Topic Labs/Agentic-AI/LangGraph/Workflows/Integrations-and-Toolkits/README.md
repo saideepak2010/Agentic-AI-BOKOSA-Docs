@@ -1,0 +1,18 @@
+# LangGraph Workflow - Integrations and Toolkits
+
+## Detailed implementation
+Assign model/MCP/A2A/RAG/database/toolkit revisions to nodes. Store credential, risk, timeout, retry and idempotency policy.
+
+### External sources
+Register SharePoint, Git and Azure through separate identities. Pin repository/branch/commit, index and source profile.
+
+### Arize and Dynatrace
+Arize evaluates tool choice/result quality. Dynatrace measures latency, errors, cost and dependencies.
+
+### Hazelcast
+Cache approved read-only capability/source metadata only. Never cache secret or authorization values.
+
+## Acceptance checks
+- Workflow route cannot invoke unapproved toolkit.
+- Write retry is replay-safe.
+- Failure routes to retry/reject/DLQ.

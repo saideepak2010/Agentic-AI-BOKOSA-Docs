@@ -1,0 +1,18 @@
+# LangGraph Normal Agent - Memory and Persona
+
+## Detailed implementation
+Store persona/goals/skills in graph spec. Use checkpointer thread state and Store approved cross-thread facts.
+
+### Azure/database
+Persist with Azure PostgreSQL or approved DB/Store, managed identity and secret refs.
+
+### Arize and Dynatrace
+Arize evaluates memory relevance/leakage/outcome. Dynatrace monitors Store/checkpointer latency/errors.
+
+### Hazelcast
+Cache approved shared facts/capability metadata only with tenant/workspace/namespace/TTL. Never use cache as private memory or authorization.
+
+## Acceptance checks
+- Memory cannot widen route/tool/database scope.
+- Private namespace remains user/tenant scoped.
+- Persona/skill revisions are traceable.

@@ -1,0 +1,19 @@
+# Agno Workflow - External Sources
+
+## SharePoint
+Use dedicated ingestion/research steps. Require source approval and ACL metadata. Store document ID for replay/audit.
+
+## Git
+Use read-only repository steps for evidence and separate write steps for approved automation. Pin commit/tag.
+
+## Azure
+Bind search/blob/foundry resources per environment and workflow step. Use workload identity/managed identity where supported.
+
+## Acceptance
+- Source credentials are step-specific and environment-specific.
+- External source read does not grant write permission.
+- Write operations require separate credentials and HITL.
+
+## Detailed integration design
+
+Register SharePoint, Git and Azure source bindings per workflow step and environment. Use separate read/write credentials. Preserve source revision and ACL in workflow state. Require approval for external write operations. Export source latency/errors to Dynatrace and retrieval/evidence quality to Arize. Hazelcast may cache status only with tenant/workspace-aware keys.

@@ -1,0 +1,27 @@
+# Agno Team - A2A
+
+## Detailed implementation
+
+Assign remote A2A agents to named team roles only after agent-card authentication and capability review. Store task, artifact, run, member and workspace IDs.
+
+### Azure/Entra
+
+Use Entra OIDC/OBO or Azure workload identity for remote tasks. Preserve original user subject and approved audience/scope.
+
+### Team authorization
+
+The remote task is allowed only if the original caller, team member and target agent capability all pass. Artifact output remains untrusted evidence.
+
+### Arize and Dynatrace
+
+Arize evaluates remote artifact quality and delegation correctness. Dynatrace traces task latency, dependency health and failures.
+
+### Hazelcast
+
+Cache short-lived remote capability/task status metadata. Key by tenant/workspace/team/member/task/revision and invalidate on trust/spec/role change.
+
+## Acceptance checks
+
+- Remote card discovery is not authorization.
+- Artifact cannot widen team memory or permissions.
+- Task and artifact replay is deduplicated.

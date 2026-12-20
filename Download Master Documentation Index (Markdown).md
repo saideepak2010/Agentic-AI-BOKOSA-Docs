@@ -52,4 +52,16 @@
 - [84-Day Learning Calendar PDF](Agentic%20AI%2084-Day%20Learning%20Calendar%20%28PDF%29.pdf)
 - [Interactive 84-Day Planner](Agentic%20AI%20Learning%20Planner.html)
 
+## Topic Labs
+
+- [Topic Labs folder](Topic%20Labs/README.md)
+- [Topic Labs index PDF](Topic%20Labs%20Index%20%28PDF%29.pdf)
+- [Python topic labs](Topic%20Labs/Python/)
+- [Agentic-AI framework labs](Topic%20Labs/Agentic-AI/README.md)
+- [Agno framework track](Topic%20Labs/Agentic-AI/Agno/README.md)
+- [LangGraph framework track](Topic%20Labs/Agentic-AI/LangGraph/README.md)
+- [MCP topic labs](Topic%20Labs/Agentic-AI/MCP/README.md)
+- [A2A topic labs](Topic%20Labs/Agentic-AI/A2A/README.md)
+- [Topic Labs implementation plan](Topic%20Labs/IMPLEMENTATION-PLAN.md)
+
 **Status:** Module 01 is implemented. Remaining entries are a planned syllabus, not completed individual documents.

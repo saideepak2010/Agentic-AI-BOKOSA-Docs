@@ -1,0 +1,26 @@
+# Agno Workflow - RBAC and Identity
+
+## Detailed implementation
+
+Resolve caller/workspace/environment before graph/workflow start and recheck before every protected step/tool/write.
+
+## Azure/Entra/OBO
+
+Map Entra groups to workspace roles. Use OBO for user-bound MCP/A2A/Azure calls and separate service accounts for automation.
+
+## Approval
+
+Approval is server-side evidence bound to user, role, workflow revision, tool/action and environment.
+
+## Arize and Dynatrace
+
+Arize evaluates policy outcome quality. Dynatrace traces authorization denials, identity dependency latency and revocation health.
+
+## Hazelcast
+
+Cache non-sensitive role/capability metadata for short TTL and invalidate on membership/spec/tool changes. Revalidate at protected boundaries.
+
+## Acceptance
+- Workflow cannot escalate caller privileges.
+- Revoked approver cannot resume/write.
+- OBO cannot widen audience/scope.

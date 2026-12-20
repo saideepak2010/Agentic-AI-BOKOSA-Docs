@@ -18,6 +18,7 @@ Follow the modules in order, but build one evolving capstone. Every module has a
 - [Primary references](#primary-references)
 - [Agno and LangGraph reference guides](#agno-and-langgraph-reference-guides)
 - [84-Day learning calendar](#84-day-learning-calendar)
+- [Individual topic labs](#individual-topic-labs)
 
 ## Agno and LangGraph reference guides
 
@@ -289,4 +290,196 @@ Recommended test cases:
 Build a versioned RAG profile with explicit settings:
 
 ```python
-from typing:
+from typing: Literal
+from pydantic import BaseModel, Field
+
+class RagProfile(BaseModel):
+    profile_id: str
+    version: int = Field(gt=0)
+    status: Literal["draft", "approved", "published", "deprecated", "retired"]
+    chunking_strategy: dict
+    embedding_model: str
+    reranker_model: str | None = None
+    search_profile: str
+    retention_policy: dict
+    quota: dict
+```
+
+The table key should be `(profile_id, version)`. Define chunking, embedding, reranking, and search parameters. Set retention and quota policies per workspace requirements.
+
+References:
+
+- [Agno RAG configuration](https://docs.agno.com/features/rag)
+- [LangGraph chunking and search](https://docs.langchain.com/oss/python/langgraph/chunking)
+
+## Individual topic labs
+
+Complete the [Topic Labs](Topic%20Labs/README.md) in this order:
+
+1. **Python:** types/contracts, async, FastAPI/Pydantic, pytest and idempotency.
+2. **Agno:** agent, tools, storage, teams, workflows, HITL and AgentOS.
+3. **LangGraph:** state, nodes/edges, reducers/subgraphs, persistence, interrupts, tools and RAG.
+4. **MCP:** architecture, server, client, authentication/authorization and paused-run lifecycle.
+5. **A2A:** agent cards, tasks/artifacts, streaming and authentication/trust.
+
+Each lab page contains the concept, example, try-it commands, acceptance checks, official reference links and a video search. The [Topic Labs index PDF](Topic%20Labs%20Index%20%28PDF%29.pdf) is available for offline navigation.
+
+### 1. Python engineering lab
+
+Reinforce Python fundamentals and advanced features. Topics: typing, async/await, asyncio, generators, decorators, context managers, pytest, uvicorn, logging.
+
+Hands-on: Build a typed async HTTP client with retries. Use pytest for testing. Document code and tests.
+
+### 2. FastAPI and Pydantic lab
+
+Deep dive into FastAPI and Pydantic. Topics: REST, OpenAPI, dependency injection, middleware, streaming, SSE, WebSockets, auth, SQLAlchemy, migrations.
+
+Hands-on: Create a workspace and agent CRUD API. Implement authentication and authorization. Use SQLAlchemy for database interactions.
+
+### 3. LLM fundamentals lab
+
+Explore LLM concepts and architectures. Topics: Tokens, embeddings, transformers, inference, temperature, context windows, function calling, structured output, caching.
+
+Hands-on: Build a provider-neutral model gateway. Implement tokenization, embedding, and inference pipelines. Experiment with model parameters.
+
+### 4. Prompt and context engineering lab
+
+Master prompt and context engineering. Topics: System prompts, structured schemas, prompt versioning, context budgets, injection threat modeling.
+
+Hands-on: Create versioned prompt templates. Implement context management and injection threat modeling. Test with different LLMs.
+
+### 5. Agno agents lab
+
+Get hands-on with Agno agents. Topics: Agent, tools, memory, sessions, knowledge, AgentOS, registry and runtime.
+
+Hands-on: Create a single tool-enabled agent. Implement memory and session management. Experiment with AgentOS features.
+
+### 6. Agno teams and workflows lab
+
+Learn about Agno teams and workflows. Topics: Team coordination, routing, parallel steps, deterministic workflows, approvals.
+
+Hands-on: Create a researcher/reviewer team. Implement routing and parallel steps in workflows. Test deterministic execution and approvals.
+
+### 7. LangGraph lab
+
+Explore LangGraph features. Topics: StateGraph, nodes, edges, reducers, persistence, interrupts, subgraphs, checkpointing.
+
+Hands-on: Build a durable approval graph. Implement state and routing logic. Test persistence and HITL scenarios.
+
+### 8. RAG engineering lab
+
+Get hands-on with RAG engineering. Topics: Parsing, OCR, chunking, embeddings, hybrid retrieval, reranking, citations, ACL filtering, evaluation.
+
+Hands-on: Create a tenant-scoped knowledge assistant. Implement RAG pipelines with Azure AI Search or local vector DB. Test retrieval and ranking.
+
+### 9. Guardrails and AI safety lab
+
+Learn about AI safety and guardrails. Topics: Input/output validation, policy engine, PII masking, injection defenses, human approval, sandboxing.
+
+Hands-on: Build an adversarial test suite. Implement input/output validation and policy enforcement. Test with various attack vectors.
+
+### 10. MCP lab
+
+Explore MCP features and configuration. Topics: Tool servers, discovery, transports, schemas, OAuth, gateway, tool authorization.
+
+Hands-on: Expose a safe search tool over MCP. Implement tool authorization and discovery. Test with different transport and endpoint configurations.
+
+### 11. A2A lab
+
+Get hands-on with A2A integration. Topics: Agent cards, task lifecycle, messages, artifacts, streaming, authentication.
+
+Hands-on: Connect two independently deployed agents. Implement task lifecycle and messaging. Test with different artifact and streaming scenarios.
+
+### 12. Crawling and toolkits lab
+
+Learn about web crawling and data extraction. Topics: Crawl4AI, robots rules, extraction, browser tools, rate limits, provenance.
+
+Hands-on: Build a web ingestion pipeline. Implement data extraction and provenance tracking. Test with different websites and data sources.
+
+### 13. Oracle integration lab
+
+Get hands-on with Oracle integration. Topics: python-oracledb, pooling, bind variables, read-only SQL, transactions, least privilege.
+
+Hands-on: Create a read-only enterprise data tool. Implement SQL query and transaction management. Test with different Oracle database configurations.
+
+### 14. Snowflake and medallion lab
+
+Explore Snowflake and medallion architecture. Topics: Snowflake connector, Snowpark, warehouse governance, bronze/silver/gold pipelines, CDC.
+
+Hands-on: Implement data retrieval with curated gold tables. Set up Snowflake warehouses and databases. Test with different data pipeline scenarios.
+
+### 15. Workspaces and agent platform lab
+
+Learn about multi-tenant agent platforms. Topics: Tenant/workspace/project schemas, agent definitions, revisions, secrets references, RBAC, quotas.
+
+Hands-on: Create a dynamic agent catalog API. Implement tenant isolation and agent versioning. Test with different RBAC and quota configurations.
+
+### 16. Multi-model gateway lab
+
+Get hands-on with multi-model gateways. Topics: Azure OpenAI, Bedrock, local Ollama, fallback, routing, model capability registry, token budgets.
+
+Hands-on: Build a route by cost and capability solution. Implement model capability discovery and routing. Test with different model and budget scenarios.
+
+### 17. Azure AI Search and Foundry lab
+
+Explore Azure AI Search and Foundry features. Topics: Indexes, vector and hybrid retrieval, semantic ranking, agentic retrieval, identity, ACLs.
+
+Hands-on: Create an Azure-backed RAG agent. Implement semantic ranking and agentic retrieval. Test with different data sources and retrieval scenarios.
+
+### 18. AWS AI and Bedrock lab
+
+Get hands-on with AWS AI and Bedrock. Topics: Bedrock model access, knowledge bases, agents/AgentCore, IAM, CloudWatch, private networking.
+
+Hands-on: Build an AWS-backed model adapter. Implement knowledge base and agent integration. Test with different AWS service configurations.
+
+### 19. Docker and container security lab
+
+Learn about container security best practices. Topics: Dockerfiles, layers, multi-stage builds, Compose, non-root users, SBOM, image scanning.
+
+Hands-on: Containerize FastAPI and worker applications. Implement image scanning and vulnerability assessment. Test with different Docker configurations.
+
+### 20. Kubernetes pods and ingress lab
+
+Get hands-on with Kubernetes networking and security. Topics: Deployments, pods, services, ingress/Gateway API, probes, ConfigMaps, Secrets, PVC, HPA, network policies.
+
+Hands-on: Deploy API, worker, and ingress resources. Implement network policies and security contexts. Test with different traffic and load scenarios.
+
+### 21. GitOps with Argo CD lab
+
+Explore GitOps principles and Argo CD features. Topics: Helm, Kustomize, ApplicationSets, sync policies, environment promotion, rollbacks.
+
+Hands-on: Set up Git-driven agent deployment. Implement application promotion and rollback strategies. Test with different deployment scenarios.
+
+### 22. Observability and Dynatrace lab
+
+Get hands-on with observability tools and techniques. Topics: OpenTelemetry, traces, logs, metrics, GenAI spans, costs, token usage, Dynatrace AI Observability.
+
+Hands-on: Implement trace agent-to-tool-to-database. Set up Dynatrace dashboards and alerts. Test with different observability scenarios.
+
+### 23. Agent Pulse and evaluations lab
+
+Learn about agent evaluation and monitoring. Topics: AgentPulse name/product verification, evaluation datasets, golden tests, LLM-as-judge, drift, latency SLOs.
+
+Hands-on: Build a continuous agent quality dashboard. Implement evaluation and drift detection. Test with different agent and workload scenarios.
+
+### 24. Playwright and agent testing lab
+
+Get hands-on with Playwright and agent testing. Topics: TypeScript Playwright, locators, fixtures, API tests, traces, screenshots, MCP browser automation, CI.
+
+Hands-on: Automate end-to-end workspace and chat tests. Implement CI integration and test reporting. Test with different browser and device configurations.
+
+### 25. Production reliability lab
+
+Learn about building reliable and resilient systems. Topics: Queues, Redis, Celery/Temporal, retries, idempotency, outbox, DLQ, rate limiting, backups, disaster recovery.
+
+Hands-on: Implement resumable long-running jobs. Set up rate limiting and backup strategies. Test with different failure and recovery scenarios.
+
+### 26. Forward deployed integration lab
+
+Get hands-on with forward-deployed integration. Topics: Discovery, architecture reviews, customer data mapping, SSO, networking, rollout, incident response, handover.
+
+Hands-on: Create a customer integration runbook and demo. Implement SSO and networking configurations. Test with different customer and deployment scenarios.
+
+## Expanded framework and implementation status
+
+Use [expanded Agentic-AI framework labs](Topic%20Labs/Agentic-AI/README.md) for Agno/LangGraph normal, RAG, team and workflow practice. The [Topic Labs implementation status](Topic%20Labs/IMPLEMENTATION-PLAN.md) identifies implemented and future batches.

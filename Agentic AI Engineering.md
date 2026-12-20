@@ -44,6 +44,7 @@
 - [Security and governance checklist](#security-and-governance-checklist)
 - [Forward-deployed engineering delivery checklist](#forward-deployed-engineering-delivery-checklist)
 - [Official references](#official-references)
+- [Individual topic labs](#individual-topic-labs)
 
 ## Recommended learning hierarchy
 
@@ -542,3 +543,13 @@ Propagate trace context through FastAPI, agent, tool, MCP, database and worker b
 - [Dynatrace AI Observability](https://docs.dynatrace.com/latest/observe/ai-observability-app)
 
 **Note:** Verify SDK APIs and cloud features against official documentation before production use.
+
+## Individual topic labs
+
+Use the [Topic Labs folder](Topic%20Labs/README.md) for short concept/example/try-it discussions in dependency order:
+
+- [Python labs](Topic%20Labs/Python/): types, async, FastAPI/Pydantic, pytest, logging/retries/idempotency.
+- [Agno framework labs](Topic%20Labs/Agentic-AI/Agno/README.md): overview, normal agent, RAG, teams, workflows, HITL and AgentOS.
+- [LangGraph framework labs](Topic%20Labs/Agentic-AI/LangGraph/README.md): overview, state, nodes, routing, reducers, subgraphs, checkpoints, stores, interrupts and RAG.
+- [MCP labs](Topic%20Labs/Agentic-AI/MCP/README.md): concepts, server, client, authentication, authorization and lifecycle.
+- [A2A labs](Topic%20Labs/Agentic-AI/A2A/README.md): agent cards, task lifecycle, artifacts, streaming and trust.

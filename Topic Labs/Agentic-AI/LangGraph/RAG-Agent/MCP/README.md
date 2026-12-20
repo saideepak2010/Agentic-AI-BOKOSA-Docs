@@ -1,0 +1,26 @@
+# LangGraph RAG Agent - MCP
+
+## Detailed implementation
+
+Add MCP search/get-document tools to dedicated graph nodes. The MCP server never replaces graph-side workspace/ACL validation.
+
+## Configuration
+1. Register server endpoint/transport/OAuth/OBO.
+2. Allowlist search/get-document tools.
+3. Validate query/source args in graph state.
+4. Recheck source/document ACL.
+5. Record source IDs/hash in state.
+6. Route to rerank/sufficiency/generation.
+
+## Arize and Dynatrace
+
+Arize evaluates MCP-retrieved passage relevance/groundedness. Dynatrace traces MCP server/tool latency and failures.
+
+## Hazelcast
+
+Cache only MCP capability/source metadata. Never cache private documents or authorization decisions.
+
+## Acceptance
+- MCP discovery is not authorization.
+- MCP results are revalidated locally.
+- Retrieved text has provenance and source ID.

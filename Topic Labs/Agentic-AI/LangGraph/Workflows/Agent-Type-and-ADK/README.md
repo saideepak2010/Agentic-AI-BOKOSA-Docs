@@ -1,0 +1,21 @@
+# LangGraph Workflow - Agent Type and ADK Mapping
+
+## Agent type
+This is a **workflow** with explicit nodes, conditional edges and interrupt/HITL gates.
+
+## ADK mapping
+Wrap an ADK-style external agent in a task node. The workflow is authoritative for routing and writes.
+
+### Azure/SharePoint/Git
+If the ADK agent accesses external sources, bind Azure/SharePoint/Git identities and source ACL per environment. Remote output remains provenance-tagged evidence.
+
+### Arize and Dynatrace
+Arize evaluates workflow artifact quality and routing. Dynatrace traces ADK task latency, pod/dependency health and failures.
+
+### Hazelcast
+Cache only approved ADK capability metadata. Never cache authorization or secret values.
+
+## Acceptance checks
+- ADK cannot approve or escalate itself.
+- Remote output cannot change route without policy.
+- Task and artifact IDs survive replay/checkpoint.
