@@ -44,3 +44,8 @@ Use this documentation site to open engineering guides, PDF downloads, the runna
 - [Ready-to-run FastAPI starter](Download-Module-01-Ready-to-Run-FastAPI-Project/README.md)
 
 Progress in the HTML planner is stored in browser local storage.
+
+## Topic Labs Tracks
+
+- [Agentic AI Track](Topic-Labs/Agentic-AI/README.md)
+- [Foundation Models Track](Topic-Labs/Foundation-Models/README.md)

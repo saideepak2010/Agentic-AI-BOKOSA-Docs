@@ -58,6 +58,37 @@ body {
 .markdown-body img { max-width:100%; height:auto; }
 .markdown-body hr { border:0; border-top:1px solid var(--line); }
 .site-footer { border-top:1px solid var(--line); padding:18px 20px; text-align:center; color:var(--muted); background:white; }
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.breadcrumb a {
+  color: var(--blue);
+  text-decoration: none;
+}
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+.breadcrumb-divider {
+  margin: 0 8px;
+}
+.back-folder {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  margin-top: 16px;
+  background: var(--navy);
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.back-folder:hover {
+  background: var(--blue);
+}
 
 @media (max-width:760px) {
   .site-header { align-items:flex-start; flex-direction:column; }

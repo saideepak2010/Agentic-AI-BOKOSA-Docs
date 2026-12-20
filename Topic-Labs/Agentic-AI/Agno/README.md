@@ -53,3 +53,13 @@ Each matrix describes MCP, A2A, identity/RBAC/OBO, database/vector/memory, works
 All video APIs must be checked against current Agno documentation.
 
 - [Back to framework comparison](../README.md)
+
+---
+
+## Permalink
+
+[Agno Framework Labs](#agno-framework-labs)
+
+## Parent Navigation
+
+- [Agno Framework](../README.md)

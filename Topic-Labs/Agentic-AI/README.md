@@ -68,3 +68,20 @@ Every Agno and LangGraph pattern has two dedicated guides:
 - **External sources:** SharePoint, Git and Azure configuration, identity, ACL, provenance and environment isolation.
 
 See both from each pattern README. ADK-style discovery and external-source retrieval are not authorization; workspace RBAC, MCP/A2A trust and document ACL remain server-side controls.
+
+---
+
+## Permalinks
+
+- [Agno framework labs](Agno/README.md)
+- [LangGraph framework labs](LangGraph/README.md)
+- [Back to Topic Labs](../README.md)
+- [Forward-Deployed-Delivery labs](Forward-Deployed-Delivery/README.md)
+
+## Nested Navigation
+
+- **Agentic AI Framework Labs**
+  - [Agno framework labs](Agno/README.md)
+  - [LangGraph framework labs](LangGraph/README.md)
+  - [Back to Topic Labs](../README.md)
+  - [Forward-Deployed-Delivery labs](Forward-Deployed-Delivery/README.md)

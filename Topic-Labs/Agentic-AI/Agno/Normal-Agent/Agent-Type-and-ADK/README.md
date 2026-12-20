@@ -53,3 +53,12 @@ Use Azure identity/workload identity for external Azure resources. Export ADK/Ag
 - [Agno agents](https://docs.agno.com/features/sdk/agents)
 - [A2A specification](https://a2a-protocol.org/latest/specification/)
 - [Google ADK](https://google.github.io/adk-docs/)
+
+## Permalink
+
+[Agent-Type-and-ADK](https://docs.agno.com/features/sdk/agents/normal-agent-and-adk-mapping)
+
+## Parent Navigation
+
+- [Agent Type and ADK Mapping](https://docs.agno.com/features/sdk/agents/)
+- [Agno Normal Agent](https://docs.agno.com/features/sdk/agents/normal-agent/)

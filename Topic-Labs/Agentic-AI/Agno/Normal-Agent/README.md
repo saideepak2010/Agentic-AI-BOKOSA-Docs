@@ -56,3 +56,40 @@
 ## First lab acceptance
 
 The agent has a stable ID, versioned instructions, server-resolved caller/workspace identity, an explicit tool allowlist and no secrets in prompts.
+
+---
+
+## Permalinks and Navigation
+
+- [Home](README.md)
+- [Agent Identity and Persona](01-Agent-Identity-and-Persona.md)
+- [Goals and System Prompt](02-Goals-and-System-Prompt.md)
+- [Skills and Instructions](03-Skills-and-Instructions.md)
+- [Tools and MCP](04-Tools-and-MCP.md)
+- [A2A Client or Server](05-A2A-Client-or-Server.md)
+- [Sessions, Memory and AgentOS](06-Sessions-Memory-and-AgentOS.md)
+- [RBAC and Workspace Access](07-RBAC-and-Workspace-Access.md)
+- [HITL and Approvals](08-HITL-and-Approvals.md)
+- [Observability and Token Usage](09-Observability-and-Token-Usage.md)
+- [Spec and Artifact Versioning](10-Spec-and-Artifact-Versioning.md)
+- [Configuration Matrix](Configuration-Matrix.md)
+- [Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
+- [External Sources](External-Sources/README.md)
+- [A2A](A2A/README.md)
+- [Databases](Databases/README.md)
+- [Docker/Kubernetes](Docker-Kubernetes-and-Agents/README.md)
+- [Integrations and Toolkits](Integrations-and-Toolkits/README.md)
+- [MCP](MCP/README.md)
+- [Memory and Persona](Memory-and-Persona/README.md)
+- [Observability and Reliability](Observability-and-Reliability/README.md)
+- [RBAC and Identity](RBAC-and-Identity/README.md)
+- [Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
+- [MCP Concepts](MCP/01-MCP-Concepts.md)
+- [MCP Server](MCP/02-Building-an-MCP-Server.md)
+- [MCP Client](MCP/03-Consuming-MCP-Tools.md)
+- [MCP Authentication](MCP/04-MCP-Authentication-and-Authorization.md)
+- [MCP Lifecycle](MCP/05-MCP-Lifecycle-and-Paused-Runs.md)
+- [A2A Agent Cards](A2A/01-A2A-Concepts-and-Agent-Cards.md)
+- [A2A Task Lifecycle](A2A/02-Task-Lifecycle-and-Artifacts.md)
+- [A2A Streaming](A2A/03-Streaming-and-Events.md)
+- [A2A Authentication](A2A/04-A2A-Authentication-and-Trust.md)

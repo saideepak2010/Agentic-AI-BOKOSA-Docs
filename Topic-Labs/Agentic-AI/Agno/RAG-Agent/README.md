@@ -56,3 +56,17 @@
 ## Acceptance
 
 The response cites only authorized passages, abstains when evidence is insufficient and records the RAG profile and retrieval metrics.
+
+---
+
+## Permalink
+
+[Agno RAG Agent Labs](#agno-rag-agent-labs)
+
+---
+
+## Navigation
+
+- [Home](index.md)
+- [About](about.md)
+- [Contact](contact.md)

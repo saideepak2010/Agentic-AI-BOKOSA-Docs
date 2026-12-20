@@ -52,3 +52,13 @@
 - [A2A authentication](A2A/04-A2A-Authentication-and-Trust.md)
 
 Use teams where model-directed delegation is useful. Use a deterministic workflow when the order must remain controlled.
+
+## Teams Navigation
+
+- [Agno Team Labs Home](../README.md)
+- [Previous: Agno Team Labs](../README.md)
+- [Next: Agno Team Labs](../README.md)
+
+## Permalink
+
+[Permanent Link to this Page](#agno-team-labs)

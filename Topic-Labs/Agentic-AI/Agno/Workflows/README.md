@@ -54,3 +54,16 @@
 - [A2A authentication](A2A/04-A2A-Authentication-and-Trust.md)
 
 Every mutation must be idempotent or replay-safe, and every approval must resolve against the original run and artifact revision.
+
+## Workflows
+
+- [Overview](Workflows/Overview.md)
+- [Getting started](Workflows/Getting-Started.md)
+- [Best practices](Workflows/Best-Practices.md)
+- [Troubleshooting](Workflows/Troubleshooting.md)
+
+### Navigation
+
+- [Home](../README.md)
+- [Previous](Workflows/Getting-Started.md)
+- [Next](Workflows/Best-Practices.md)
