@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/
+---
 # LangGraph Teams - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

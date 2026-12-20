@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/
+---
 # LangGraph Teams - Databases: Implementation Playbook
 
 ## Prerequisites

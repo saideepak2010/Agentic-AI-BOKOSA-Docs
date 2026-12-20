@@ -1,3 +1,8 @@
+---
+title: LangGraph Interrupts and HITL
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/05-Interrupts-and-HITL/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph Interrupts and HITL
 
 ## Concepts

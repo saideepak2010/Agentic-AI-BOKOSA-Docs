@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - External Sources- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/
+---
 # Agno Normal-Agent - External Sources: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

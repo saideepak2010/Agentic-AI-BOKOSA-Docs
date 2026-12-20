@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - RBAC and Identity- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/
+---
 # LangGraph Teams - RBAC and Identity: Testing, Observability, and Operations
 
 ## Test strategy

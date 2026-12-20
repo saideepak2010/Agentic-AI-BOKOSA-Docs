@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - External Sources- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/
+---
 # LangGraph Teams - External Sources: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

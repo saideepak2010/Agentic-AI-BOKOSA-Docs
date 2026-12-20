@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/
+---
 # LangGraph RAG-Agent - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Databases- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/
+---
 # LangGraph Workflows - Databases: Architecture and Boundaries
 
 ## Purpose

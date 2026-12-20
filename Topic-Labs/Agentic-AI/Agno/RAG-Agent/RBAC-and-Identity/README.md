@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - RBAC and Identity
 
 ## Detailed implementation

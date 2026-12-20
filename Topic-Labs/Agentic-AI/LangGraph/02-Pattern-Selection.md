@@ -1,3 +1,8 @@
+---
+title: LangGraph Topic Lab Overview- Pattern Selection
+permalink: /Topic-Labs/Agentic-AI/LangGraph/02-Pattern-Selection/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Topic Lab Overview: Pattern Selection
 
 ## Choose a pattern

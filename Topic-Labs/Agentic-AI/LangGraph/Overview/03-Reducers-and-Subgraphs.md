@@ -1,3 +1,8 @@
+---
+title: LangGraph Reducers and Subgraphs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/03-Reducers-and-Subgraphs/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph Reducers and Subgraphs
 
 ## Concepts

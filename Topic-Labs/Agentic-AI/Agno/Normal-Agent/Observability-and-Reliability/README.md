@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Observability and Reliability
 
 ## Learning objective

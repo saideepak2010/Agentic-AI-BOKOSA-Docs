@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Integrations and Toolkits
 
 ## Detailed implementation

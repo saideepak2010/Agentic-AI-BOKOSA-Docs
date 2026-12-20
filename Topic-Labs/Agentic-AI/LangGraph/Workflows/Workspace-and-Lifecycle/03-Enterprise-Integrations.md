@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/
+---
 # LangGraph Workflows - Workspace and Lifecycle: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

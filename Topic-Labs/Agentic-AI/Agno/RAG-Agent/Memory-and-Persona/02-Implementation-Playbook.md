@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/
+---
 # Agno RAG-Agent - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

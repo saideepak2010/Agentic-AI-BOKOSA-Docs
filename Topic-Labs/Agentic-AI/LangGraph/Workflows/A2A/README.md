@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - A2A
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - A2A
 
 ## Detailed implementation

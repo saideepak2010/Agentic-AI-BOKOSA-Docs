@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Agent Type and ADK- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/
+---
 # LangGraph Teams - Agent Type and ADK: Testing, Observability, and Operations
 
 ## Test strategy

@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/
+---
 # LangGraph Normal-Agent - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

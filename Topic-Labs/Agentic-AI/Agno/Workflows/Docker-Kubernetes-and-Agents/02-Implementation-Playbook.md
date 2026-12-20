@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Docker Kubernetes and Agents- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Docker-Kubernetes-and-Agents/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Docker-Kubernetes-and-Agents/
+---
 # Agno Workflows - Docker Kubernetes and Agents: Implementation Playbook
 
 ## Prerequisites

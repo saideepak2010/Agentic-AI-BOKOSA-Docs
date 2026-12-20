@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Integrations and Toolkits
 
 ## Detailed implementation

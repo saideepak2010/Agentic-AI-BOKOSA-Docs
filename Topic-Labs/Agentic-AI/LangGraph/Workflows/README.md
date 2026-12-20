@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow Labs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Workflow Labs
 
 ## Learning order

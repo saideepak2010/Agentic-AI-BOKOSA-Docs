@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - RBAC and Identity- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/RBAC-and-Identity/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/RBAC-and-Identity/
+---
 # Agno RAG-Agent - RBAC and Identity: Testing, Observability, and Operations
 
 ## Test strategy

@@ -1,3 +1,8 @@
+---
+title: Agno Teams - RBAC and Identity- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/
+---
 # Agno Teams - RBAC and Identity: Implementation Playbook
 
 ## Prerequisites

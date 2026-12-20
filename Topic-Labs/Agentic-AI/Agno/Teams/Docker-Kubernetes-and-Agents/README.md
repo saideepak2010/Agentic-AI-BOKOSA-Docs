@@ -1,3 +1,8 @@
+---
+title: Agno Team - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Docker and Kubernetes
 
 ## Steps

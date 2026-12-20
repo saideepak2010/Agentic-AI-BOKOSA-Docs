@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Integrations and Toolkits- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/
+---
 # LangGraph Teams - Integrations and Toolkits: Architecture and Boundaries
 
 ## Purpose

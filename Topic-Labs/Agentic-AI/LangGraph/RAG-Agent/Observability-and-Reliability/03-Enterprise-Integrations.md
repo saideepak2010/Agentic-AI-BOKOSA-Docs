@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Observability and Reliability- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/
+---
 # LangGraph RAG-Agent - Observability and Reliability: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

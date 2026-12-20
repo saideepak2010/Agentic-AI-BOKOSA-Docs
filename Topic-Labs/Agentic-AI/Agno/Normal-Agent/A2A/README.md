@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - A2A
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/A2A/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - A2A
 
 ## Learning objective

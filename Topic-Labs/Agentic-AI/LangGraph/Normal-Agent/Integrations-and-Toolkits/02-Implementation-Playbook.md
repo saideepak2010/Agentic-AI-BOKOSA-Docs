@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Integrations and Toolkits- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Integrations-and-Toolkits/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Integrations-and-Toolkits/
+---
 # LangGraph Normal-Agent - Integrations and Toolkits: Implementation Playbook
 
 ## Prerequisites

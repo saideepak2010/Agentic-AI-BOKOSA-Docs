@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Databases- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/
+---
 # LangGraph Teams - Databases: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

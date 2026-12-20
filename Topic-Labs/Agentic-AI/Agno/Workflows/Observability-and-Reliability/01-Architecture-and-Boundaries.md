@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Observability and Reliability- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Observability-and-Reliability/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Observability-and-Reliability/
+---
 # Agno Workflows - Observability and Reliability: Architecture and Boundaries
 
 ## Purpose

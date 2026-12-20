@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Agent Type and ADK- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Agent-Type-and-ADK/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Agent-Type-and-ADK/
+---
 # Agno Workflows - Agent Type and ADK: Testing, Observability, and Operations
 
 ## Test strategy

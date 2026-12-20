@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - External Sources- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/
+---
 # LangGraph Normal-Agent - External Sources: Architecture and Boundaries
 
 ## Purpose

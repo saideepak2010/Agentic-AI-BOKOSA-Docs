@@ -1,3 +1,8 @@
+---
+title: Agentic AI Framework Labs
+permalink: /Topic-Labs/Agentic-AI/
+parent: /Topic-Labs/
+---
 # Agentic AI Framework Labs
 
 This track compares the two primary orchestration models used in this course:

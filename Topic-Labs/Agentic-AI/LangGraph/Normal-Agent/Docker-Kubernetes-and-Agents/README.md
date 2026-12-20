@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Docker and Kubernetes
 
 ## Steps

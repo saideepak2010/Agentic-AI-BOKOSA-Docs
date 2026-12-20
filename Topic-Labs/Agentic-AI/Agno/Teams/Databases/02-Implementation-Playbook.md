@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Databases/
+---
 # Agno Teams - Databases: Implementation Playbook
 
 ## Prerequisites

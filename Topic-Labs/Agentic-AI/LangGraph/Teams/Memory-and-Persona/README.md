@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Memory and Persona
 
 ## Detailed implementation

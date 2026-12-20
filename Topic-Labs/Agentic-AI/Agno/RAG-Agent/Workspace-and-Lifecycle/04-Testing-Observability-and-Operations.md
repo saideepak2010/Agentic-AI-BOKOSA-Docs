@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Workspace and Lifecycle- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Workspace-and-Lifecycle/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Workspace-and-Lifecycle/
+---
 # Agno RAG-Agent - Workspace and Lifecycle: Testing, Observability, and Operations
 
 ## Test strategy

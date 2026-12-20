@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - A2A
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - A2A
 
 ## Detailed implementation

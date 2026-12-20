@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/
+---
 # LangGraph Normal-Agent - External Sources: Implementation Playbook
 
 ## Prerequisites

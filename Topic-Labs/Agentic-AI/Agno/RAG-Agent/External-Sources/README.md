@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - External Sources
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/External-Sources/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - External Sources
 
 ## SharePoint

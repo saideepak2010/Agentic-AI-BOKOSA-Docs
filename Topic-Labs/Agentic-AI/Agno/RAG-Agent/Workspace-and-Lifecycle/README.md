@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Workspace and Lifecycle
 
 ## Steps

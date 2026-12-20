@@ -1,3 +1,8 @@
+---
+title: Python Types and Contracts
+permalink: /Topic-Labs/Python/01-Python-Types-and-Contracts/
+parent: /Topic-Labs/Python/
+---
 # Python Types and Contracts
 
 ## Concepts

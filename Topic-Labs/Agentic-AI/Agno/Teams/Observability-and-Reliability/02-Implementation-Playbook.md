@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/
+---
 # Agno Teams - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

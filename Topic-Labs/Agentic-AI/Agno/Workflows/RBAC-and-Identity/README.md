@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - RBAC and Identity
 
 ## Detailed implementation

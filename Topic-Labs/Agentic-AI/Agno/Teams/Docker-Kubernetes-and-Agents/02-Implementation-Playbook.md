@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Docker Kubernetes and Agents- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Docker-Kubernetes-and-Agents/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Docker-Kubernetes-and-Agents/
+---
 # Agno Teams - Docker Kubernetes and Agents: Implementation Playbook
 
 ## Prerequisites

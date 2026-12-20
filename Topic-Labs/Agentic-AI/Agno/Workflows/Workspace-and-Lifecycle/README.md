@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Workspace and Lifecycle
 
 ## Steps

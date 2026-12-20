@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Workspace-and-Lifecycle/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Workspace-and-Lifecycle/
+---
 # Agno Workflows - Workspace and Lifecycle: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

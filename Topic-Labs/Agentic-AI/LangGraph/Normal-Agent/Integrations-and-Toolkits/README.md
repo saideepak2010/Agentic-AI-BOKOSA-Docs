@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Integrations and Toolkits
 
 ## Detailed implementation

@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Agent Type and ADK- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/
+---
 # LangGraph Normal-Agent - Agent Type and ADK: Architecture and Boundaries
 
 ## Purpose

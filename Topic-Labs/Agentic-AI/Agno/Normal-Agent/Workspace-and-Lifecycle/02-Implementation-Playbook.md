@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Workspace and Lifecycle- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Workspace-and-Lifecycle/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Workspace-and-Lifecycle/
+---
 # Agno Normal-Agent - Workspace and Lifecycle: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - External Sources- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/
+---
 # LangGraph Teams - External Sources: Testing, Observability, and Operations
 
 ## Test strategy

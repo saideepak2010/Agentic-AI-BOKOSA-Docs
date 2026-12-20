@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - External Sources
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - External Sources
 
 ## Detailed implementation

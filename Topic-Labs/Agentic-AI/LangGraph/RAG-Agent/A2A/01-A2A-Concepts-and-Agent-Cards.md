@@ -1,3 +1,8 @@
+---
+title: A2A Concepts and Agent Cards
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/A2A/01-A2A-Concepts-and-Agent-Cards/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/A2A/
+---
 # A2A Concepts and Agent Cards
 
 ## Concepts

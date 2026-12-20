@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Observability and Reliability- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/
+---
 # LangGraph Teams - Observability and Reliability: Testing, Observability, and Operations
 
 ## Test strategy

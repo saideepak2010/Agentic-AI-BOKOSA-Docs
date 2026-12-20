@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Incident Response
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/08-Incident-Response/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Incident Response
 
 ## Learning objective

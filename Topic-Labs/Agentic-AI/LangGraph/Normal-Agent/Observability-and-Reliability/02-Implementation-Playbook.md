@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Observability-and-Reliability/
+---
 # LangGraph Normal-Agent - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

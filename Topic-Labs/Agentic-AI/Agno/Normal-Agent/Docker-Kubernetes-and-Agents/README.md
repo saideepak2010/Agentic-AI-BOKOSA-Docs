@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Docker and Kubernetes
 
 ## Learning objective

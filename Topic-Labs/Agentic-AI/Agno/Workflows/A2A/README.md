@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - A2A
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/A2A/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - A2A
 
 ## Detailed implementation

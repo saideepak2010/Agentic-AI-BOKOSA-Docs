@@ -1,3 +1,8 @@
+---
+title: Agno Workflows
+permalink: /Topic-Labs/Agentic-AI/Agno/Overview/05-Workflows/
+parent: /Topic-Labs/Agentic-AI/Agno/Overview/
+---
 # Agno Workflows
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - External Sources
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - External Sources
 
 ## SharePoint

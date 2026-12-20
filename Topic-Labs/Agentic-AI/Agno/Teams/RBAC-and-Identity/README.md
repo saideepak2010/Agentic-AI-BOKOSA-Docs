@@ -1,3 +1,8 @@
+---
+title: Agno Team - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - RBAC and Identity
 
 ## Detailed implementation

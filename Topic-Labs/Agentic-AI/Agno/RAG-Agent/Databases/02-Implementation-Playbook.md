@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Databases/
+---
 # Agno RAG-Agent - Databases: Implementation Playbook
 
 ## Prerequisites

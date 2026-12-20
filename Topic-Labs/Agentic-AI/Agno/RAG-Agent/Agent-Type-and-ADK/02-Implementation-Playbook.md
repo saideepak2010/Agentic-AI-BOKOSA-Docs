@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Agent-Type-and-ADK/
+---
 # Agno RAG-Agent - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

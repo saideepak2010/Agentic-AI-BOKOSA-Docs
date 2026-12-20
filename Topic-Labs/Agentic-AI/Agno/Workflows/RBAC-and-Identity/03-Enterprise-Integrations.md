@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - RBAC and Identity- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/RBAC-and-Identity/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/RBAC-and-Identity/
+---
 # Agno Workflows - RBAC and Identity: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

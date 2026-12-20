@@ -1,3 +1,8 @@
+---
+title: Agno Team - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Memory and Persona
 
 ## Detailed implementation

@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Federated Environment Setup
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/04-Federated-Environment-Setup/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Federated Environment Setup
 
 ## Learning objective

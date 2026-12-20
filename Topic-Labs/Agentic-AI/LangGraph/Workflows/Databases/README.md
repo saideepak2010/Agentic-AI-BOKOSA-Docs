@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Databases
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Databases
 
 ## Steps

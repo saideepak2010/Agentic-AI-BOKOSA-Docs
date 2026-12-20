@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - External Sources
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - External Sources
 
 ## Detailed implementation

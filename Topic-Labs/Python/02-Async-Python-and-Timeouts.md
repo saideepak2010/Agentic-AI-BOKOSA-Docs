@@ -1,3 +1,8 @@
+---
+title: Async Python and Timeout Handling
+permalink: /Topic-Labs/Python/02-Async-Python-and-Timeouts/
+parent: /Topic-Labs/Python/
+---
 # Async Python and Timeout Handling
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: Agno Topic Lab Overview- Pattern Selection
+permalink: /Topic-Labs/Agentic-AI/Agno/02-Pattern-Selection/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Topic Lab Overview: Pattern Selection
 
 ## Choose a pattern

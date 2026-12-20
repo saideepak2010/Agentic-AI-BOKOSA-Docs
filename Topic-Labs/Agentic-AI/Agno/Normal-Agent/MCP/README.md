@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - MCP
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/MCP/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - MCP
 
 ## Learning objective

@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Docker Kubernetes and Agents- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Docker-Kubernetes-and-Agents/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Docker-Kubernetes-and-Agents/
+---
 # Agno Teams - Docker Kubernetes and Agents: Architecture and Boundaries
 
 ## Purpose

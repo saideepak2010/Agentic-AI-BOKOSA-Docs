@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent Labs
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Normal Agent Labs
 
 ## Learning order

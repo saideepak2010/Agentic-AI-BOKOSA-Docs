@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Handover
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/09-Handover/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Handover
 
 ## Learning objective

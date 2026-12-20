@@ -652,195 +652,6 @@ This index links every Markdown document in the repository. It contains **521 do
 - [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Workspace-and-Lifecycle/04-Testing-Observability-and-Operations.md)
 - [Workspace-and-Lifecycle - README](Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Workspace-and-Lifecycle/README.md)
 
-## Topic-Labs / Agentic-AI / LangGraph / Teams
-
-- [Configuration Matrix](Topic-Labs/Agentic-AI/LangGraph/Teams/Configuration-Matrix.md)
-- [Teams - README](Topic-Labs/Agentic-AI/LangGraph/Teams/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / A2A
-
-- [01 A2A Concepts and Agent Cards](Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/01-A2A-Concepts-and-Agent-Cards.md)
-- [02 Task Lifecycle and Artifacts](Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/02-Task-Lifecycle-and-Artifacts.md)
-- [03 Streaming and Events](Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/03-Streaming-and-Events.md)
-- [04 A2A Authentication and Trust](Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/04-A2A-Authentication-and-Trust.md)
-- [A2A - README](Topic-Labs/Agentic-AI/LangGraph/Teams/A2A/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Agent-Type-and-ADK
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/04-Testing-Observability-and-Operations.md)
-- [Agent-Type-and-ADK - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Databases
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/04-Testing-Observability-and-Operations.md)
-- [Databases - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Docker-Kubernetes-and-Agents
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/04-Testing-Observability-and-Operations.md)
-- [Docker-Kubernetes-and-Agents - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / External-Sources
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/04-Testing-Observability-and-Operations.md)
-- [External-Sources - README](Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Integrations-and-Toolkits
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/04-Testing-Observability-and-Operations.md)
-- [Integrations-and-Toolkits - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / MCP
-
-- [01 MCP Concepts](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/01-MCP-Concepts.md)
-- [02 Building an MCP Server](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/02-Building-an-MCP-Server.md)
-- [03 Consuming MCP Tools](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/03-Consuming-MCP-Tools.md)
-- [04 MCP Authentication and Authorization](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/04-MCP-Authentication-and-Authorization.md)
-- [05 MCP Lifecycle and Paused Runs](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/05-MCP-Lifecycle-and-Paused-Runs.md)
-- [MCP - README](Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Memory-and-Persona
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/04-Testing-Observability-and-Operations.md)
-- [Memory-and-Persona - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Observability-and-Reliability
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/04-Testing-Observability-and-Operations.md)
-- [Observability-and-Reliability - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / RBAC-and-Identity
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/04-Testing-Observability-and-Operations.md)
-- [RBAC-and-Identity - README](Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Teams / Workspace-and-Lifecycle
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/04-Testing-Observability-and-Operations.md)
-- [Workspace-and-Lifecycle - README](Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows
-
-- [03 Conditional Edges](Topic-Labs/Agentic-AI/LangGraph/Workflows/03-Conditional-Edges.md)
-- [Configuration Matrix](Topic-Labs/Agentic-AI/LangGraph/Workflows/Configuration-Matrix.md)
-- [Workflows - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / A2A
-
-- [01 A2A Concepts and Agent Cards](Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/01-A2A-Concepts-and-Agent-Cards.md)
-- [02 Task Lifecycle and Artifacts](Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/02-Task-Lifecycle-and-Artifacts.md)
-- [03 Streaming and Events](Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/03-Streaming-and-Events.md)
-- [04 A2A Authentication and Trust](Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/04-A2A-Authentication-and-Trust.md)
-- [A2A - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Agent-Type-and-ADK
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/04-Testing-Observability-and-Operations.md)
-- [Agent-Type-and-ADK - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Databases
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/04-Testing-Observability-and-Operations.md)
-- [Databases - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Docker-Kubernetes-and-Agents
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/04-Testing-Observability-and-Operations.md)
-- [Docker-Kubernetes-and-Agents - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / External-Sources
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/04-Testing-Observability-and-Operations.md)
-- [External-Sources - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Integrations-and-Toolkits
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/04-Testing-Observability-and-Operations.md)
-- [Integrations-and-Toolkits - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / MCP
-
-- [01 MCP Concepts](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/01-MCP-Concepts.md)
-- [02 Building an MCP Server](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/02-Building-an-MCP-Server.md)
-- [03 Consuming MCP Tools](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/03-Consuming-MCP-Tools.md)
-- [04 MCP Authentication and Authorization](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/04-MCP-Authentication-and-Authorization.md)
-- [05 MCP Lifecycle and Paused Runs](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/05-MCP-Lifecycle-and-Paused-Runs.md)
-- [MCP - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Memory-and-Persona
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/04-Testing-Observability-and-Operations.md)
-- [Memory-and-Persona - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Observability-and-Reliability
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/04-Testing-Observability-and-Operations.md)
-- [Observability-and-Reliability - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / RBAC-and-Identity
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/04-Testing-Observability-and-Operations.md)
-- [RBAC-and-Identity - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/README.md)
-
-## Topic-Labs / Agentic-AI / LangGraph / Workflows / Workspace-and-Lifecycle
-
-- [01 Architecture and Boundaries](Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/01-Architecture-and-Boundaries.md)
-- [02 Implementation Playbook](Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/02-Implementation-Playbook.md)
-- [03 Enterprise Integrations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/03-Enterprise-Integrations.md)
-- [04 Testing Observability and Operations](Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/04-Testing-Observability-and-Operations.md)
-- [Workspace-and-Lifecycle - README](Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/README.md)
-
 ## Topic-Labs / Python
 
 - [01 Python Types and Contracts](Topic-Labs/Python/01-Python-Types-and-Contracts.md)
@@ -848,3 +659,26 @@ This index links every Markdown document in the repository. It contains **521 do
 - [03 FastAPI and Pydantic](Topic-Labs/Python/03-FastAPI-and-Pydantic.md)
 - [04 Pytest and Fixtures](Topic-Labs/Python/04-Pytest-and-Fixtures.md)
 - [05 Logging Retry and Idempotency](Topic-Labs/Python/05-Logging-Retry-and-Idempotency.md)
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const searchInput = document.getElementById("search-input");
+    const searchResults = document.getElementById("search-results");
+
+    searchInput.addEventListener("input", function() {
+      const query = this.value.toLowerCase();
+      const allDocuments = Array.from(document.querySelectorAll("h2, h3, h4, h5, h6, p"));
+      searchResults.innerHTML = "";
+
+      if (query) {
+        const filteredDocuments = allDocuments.filter(doc => doc.textContent.toLowerCase().includes(query));
+        filteredDocuments.forEach(doc => {
+          const resultItem = document.createElement("div");
+          resultItem.classList.add("search-result-item");
+          resultItem.innerHTML = `<a href="#${doc.id}">${doc.textContent}</a>`;
+          searchResults.appendChild(resultItem);
+        });
+      }
+    });
+  });
+</script>

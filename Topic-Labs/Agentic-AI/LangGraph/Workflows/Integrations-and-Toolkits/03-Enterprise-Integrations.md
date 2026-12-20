@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/
+---
 # LangGraph Workflows - Integrations and Toolkits: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

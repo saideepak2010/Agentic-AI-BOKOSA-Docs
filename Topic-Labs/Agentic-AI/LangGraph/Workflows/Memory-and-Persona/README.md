@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Memory and Persona
 
 ## Detailed implementation

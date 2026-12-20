@@ -1,3 +1,8 @@
+---
+title: Logging, Retry and Idempotency
+permalink: /Topic-Labs/Python/05-Logging-Retry-and-Idempotency/
+parent: /Topic-Labs/Python/
+---
 # Logging, Retry and Idempotency
 
 ## Concepts

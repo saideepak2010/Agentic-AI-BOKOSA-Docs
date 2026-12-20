@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Discovery
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/01-Discovery/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Discovery
 
 ## Learning objective

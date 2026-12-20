@@ -1,3 +1,8 @@
+---
+title: Agno Team Labs
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Team Labs
 
 ## Learning order

@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Docker Kubernetes and Agents- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/
+---
 # LangGraph Workflows - Docker Kubernetes and Agents: Architecture and Boundaries
 
 ## Purpose

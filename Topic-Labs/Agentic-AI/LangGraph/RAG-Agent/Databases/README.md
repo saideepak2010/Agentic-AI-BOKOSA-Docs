@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Databases
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Databases/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Databases
 
 ## Steps

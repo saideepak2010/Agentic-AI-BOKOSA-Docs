@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Databases/
+---
 # Agno Normal-Agent - Databases: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Detailed Configuration Matrix
 
 ## Learning objective

@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/
+---
 # LangGraph Workflows - Docker Kubernetes and Agents: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

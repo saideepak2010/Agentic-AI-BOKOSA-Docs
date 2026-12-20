@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Agent Type and ADK- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/
+---
 # LangGraph Normal-Agent - Agent Type and ADK: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

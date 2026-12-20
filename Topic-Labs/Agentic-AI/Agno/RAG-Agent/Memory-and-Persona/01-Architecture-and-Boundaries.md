@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Memory and Persona- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/
+---
 # Agno RAG-Agent - Memory and Persona: Architecture and Boundaries
 
 ## Purpose

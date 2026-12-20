@@ -1,3 +1,8 @@
+---
+title: MCP Authentication and Authorization
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/MCP/04-MCP-Authentication-and-Authorization/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/MCP/
+---
 # MCP Authentication and Authorization
 
 ## Concepts

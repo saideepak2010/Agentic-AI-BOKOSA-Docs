@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Databases- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Databases/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Databases/
+---
 # Agno Workflows - Databases: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

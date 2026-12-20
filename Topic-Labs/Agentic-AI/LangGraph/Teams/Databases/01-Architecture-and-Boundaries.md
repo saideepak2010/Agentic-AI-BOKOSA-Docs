@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Databases- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/
+---
 # LangGraph Teams - Databases: Architecture and Boundaries
 
 ## Purpose

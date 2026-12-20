@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Docker Kubernetes and Agents- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/
+---
 # Agno Normal-Agent - Docker Kubernetes and Agents: Architecture and Boundaries
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - MCP
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/MCP/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - MCP
 
 ## Detailed implementation

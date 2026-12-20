@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Integrations-and-Toolkits/
+---
 # LangGraph Teams - Integrations and Toolkits: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

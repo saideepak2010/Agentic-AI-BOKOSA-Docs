@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Detailed Configuration Matrix
 
 ## Learning objective

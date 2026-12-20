@@ -1,3 +1,8 @@
+---
+title: Agno Teams - External Sources- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/
+---
 # Agno Teams - External Sources: Architecture and Boundaries
 
 ## Purpose

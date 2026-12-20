@@ -1,3 +1,8 @@
+---
+title: Agno Topic Lab Overview- Acceptance
+permalink: /Topic-Labs/Agentic-AI/Agno/04-Acceptance/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Topic Lab Overview: Acceptance
 
 ## Completion criteria

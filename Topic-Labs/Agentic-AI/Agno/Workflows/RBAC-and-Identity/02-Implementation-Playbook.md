@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - RBAC and Identity- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/RBAC-and-Identity/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/RBAC-and-Identity/
+---
 # Agno Workflows - RBAC and Identity: Implementation Playbook
 
 ## Prerequisites

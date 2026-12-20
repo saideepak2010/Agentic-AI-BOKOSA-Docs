@@ -1,3 +1,8 @@
+---
+title: Agno Human-in-the-Loop
+permalink: /Topic-Labs/Agentic-AI/Agno/Overview/06-Human-in-the-Loop/
+parent: /Topic-Labs/Agentic-AI/Agno/Overview/
+---
 # Agno Human-in-the-Loop
 
 ## Concepts

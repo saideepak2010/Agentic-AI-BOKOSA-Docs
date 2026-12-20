@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Docker and Kubernetes
 
 ## Steps

@@ -1,3 +1,8 @@
+---
+title: LangGraph Checkpointers and Stores
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/04-Checkpointers-and-Stores/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph Checkpointers and Stores
 
 ## Concepts

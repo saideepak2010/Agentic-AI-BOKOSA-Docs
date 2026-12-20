@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Memory-and-Persona/
+---
 # Agno Normal-Agent - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

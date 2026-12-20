@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Detailed Configuration Matrix
 
 ## Learning objective

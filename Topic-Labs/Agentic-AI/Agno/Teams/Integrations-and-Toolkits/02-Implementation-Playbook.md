@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Integrations and Toolkits- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Integrations-and-Toolkits/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Integrations-and-Toolkits/
+---
 # Agno Teams - Integrations and Toolkits: Implementation Playbook
 
 ## Prerequisites

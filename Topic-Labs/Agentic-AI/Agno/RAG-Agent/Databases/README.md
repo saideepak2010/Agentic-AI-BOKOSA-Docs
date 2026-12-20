@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Databases
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Databases/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Databases
 
 ## Steps

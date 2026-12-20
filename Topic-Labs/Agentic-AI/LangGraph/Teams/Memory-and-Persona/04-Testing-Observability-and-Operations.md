@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Memory and Persona- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/
+---
 # LangGraph Teams - Memory and Persona: Testing, Observability, and Operations
 
 ## Test strategy

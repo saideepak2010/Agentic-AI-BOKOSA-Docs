@@ -1,3 +1,8 @@
+---
+title: LangGraph Topic Lab Overview- Enterprise Controls
+permalink: /Topic-Labs/Agentic-AI/LangGraph/03-Enterprise-Controls/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Topic Lab Overview: Enterprise Controls
 
 ## Required controls

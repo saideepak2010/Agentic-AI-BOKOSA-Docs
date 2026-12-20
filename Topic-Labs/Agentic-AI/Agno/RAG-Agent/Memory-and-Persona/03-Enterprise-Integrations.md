@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Memory and Persona- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/
+---
 # Agno RAG-Agent - Memory and Persona: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Agent Type and ADK Mapping
 
 A workflow defines deterministic step order. ADK-style agents may be steps, but the workflow is the authority for routing, retry, approval and side effects.

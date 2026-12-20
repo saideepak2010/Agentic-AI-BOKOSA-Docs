@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - External Sources
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/External-Sources/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - External Sources
 
 ## SharePoint

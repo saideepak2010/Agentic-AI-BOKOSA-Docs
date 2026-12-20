@@ -1,3 +1,8 @@
+---
+title: Agno Topic Lab Overview- Enterprise Controls
+permalink: /Topic-Labs/Agentic-AI/Agno/03-Enterprise-Controls/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Topic Lab Overview: Enterprise Controls
 
 ## Required controls

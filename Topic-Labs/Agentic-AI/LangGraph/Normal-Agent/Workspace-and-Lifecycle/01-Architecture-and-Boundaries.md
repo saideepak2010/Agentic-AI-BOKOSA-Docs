@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Workspace and Lifecycle- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Workspace-and-Lifecycle/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Workspace-and-Lifecycle/
+---
 # LangGraph Normal-Agent - Workspace and Lifecycle: Architecture and Boundaries
 
 ## Purpose

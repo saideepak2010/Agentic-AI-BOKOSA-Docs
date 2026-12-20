@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Workflow
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/07-RAG-Workflow/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph RAG Workflow
 
 ## Concepts

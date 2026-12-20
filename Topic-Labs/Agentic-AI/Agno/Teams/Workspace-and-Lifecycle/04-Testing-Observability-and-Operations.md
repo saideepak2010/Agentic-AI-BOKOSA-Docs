@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Workspace and Lifecycle- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Workspace-and-Lifecycle/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Workspace-and-Lifecycle/
+---
 # Agno Teams - Workspace and Lifecycle: Testing, Observability, and Operations
 
 ## Test strategy

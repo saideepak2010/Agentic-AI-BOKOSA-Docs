@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/
+---
 # Agno Workflows - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

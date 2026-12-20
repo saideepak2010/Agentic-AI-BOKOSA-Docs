@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Databases- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Databases/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Databases/
+---
 # LangGraph RAG-Agent - Databases: Testing, Observability, and Operations
 
 ## Test strategy

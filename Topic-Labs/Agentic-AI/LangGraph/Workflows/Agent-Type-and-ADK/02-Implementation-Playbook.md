@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/
+---
 # LangGraph Workflows - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

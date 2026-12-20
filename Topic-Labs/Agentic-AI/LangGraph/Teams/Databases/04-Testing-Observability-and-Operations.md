@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Databases- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/
+---
 # LangGraph Teams - Databases: Testing, Observability, and Operations
 
 ## Test strategy

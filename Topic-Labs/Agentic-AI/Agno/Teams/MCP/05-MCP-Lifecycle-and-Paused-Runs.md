@@ -1,3 +1,8 @@
+---
+title: MCP Lifecycle and Paused Runs
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/MCP/05-MCP-Lifecycle-and-Paused-Runs/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/MCP/
+---
 # MCP Lifecycle and Paused Runs
 
 ## Concepts

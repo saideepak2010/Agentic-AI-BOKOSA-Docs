@@ -1,3 +1,8 @@
+---
+title: Agno Team - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Integrations and Toolkits
 
 ## Detailed implementation

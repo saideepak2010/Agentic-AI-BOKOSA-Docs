@@ -1,3 +1,8 @@
+---
+title: Agno Topic Lab Overview- Architecture
+permalink: /Topic-Labs/Agentic-AI/Agno/01-Architecture/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Topic Lab Overview: Architecture
 
 ## Scope

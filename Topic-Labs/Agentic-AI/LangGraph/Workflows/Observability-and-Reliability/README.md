@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Observability and Reliability
 
 ## Detailed implementation

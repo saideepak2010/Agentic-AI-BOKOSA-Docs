@@ -1,3 +1,8 @@
+---
+title: Agno Team - A2A
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/A2A/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - A2A
 
 ## Detailed implementation

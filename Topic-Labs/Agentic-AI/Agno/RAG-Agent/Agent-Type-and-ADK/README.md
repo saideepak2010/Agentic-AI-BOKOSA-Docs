@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Agent Type and ADK Mapping
 
 ## Agent type

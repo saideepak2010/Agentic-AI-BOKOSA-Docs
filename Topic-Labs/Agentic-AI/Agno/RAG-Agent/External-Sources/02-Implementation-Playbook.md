@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/External-Sources/
+---
 # Agno RAG-Agent - External Sources: Implementation Playbook
 
 ## Prerequisites

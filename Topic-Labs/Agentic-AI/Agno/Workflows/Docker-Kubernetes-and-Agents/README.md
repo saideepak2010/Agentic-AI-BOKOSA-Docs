@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Docker and Kubernetes
 
 ## Detailed implementation

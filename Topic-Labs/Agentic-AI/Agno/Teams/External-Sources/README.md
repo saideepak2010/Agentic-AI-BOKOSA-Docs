@@ -1,3 +1,8 @@
+---
+title: Agno Team - External Sources
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - External Sources
 
 ## Detailed implementation

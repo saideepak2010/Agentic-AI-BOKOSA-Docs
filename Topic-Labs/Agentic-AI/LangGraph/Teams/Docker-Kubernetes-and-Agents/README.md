@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Docker and Kubernetes
 
 ## Detailed implementation

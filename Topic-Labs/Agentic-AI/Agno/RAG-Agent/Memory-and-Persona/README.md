@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Memory and Persona
 
 ## Detailed implementation

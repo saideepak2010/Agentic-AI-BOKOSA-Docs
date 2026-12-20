@@ -1,3 +1,8 @@
+---
+title: Agno Workflow Labs
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno Workflow Labs
 
 ## Learning order

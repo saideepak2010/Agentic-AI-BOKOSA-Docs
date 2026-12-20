@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - External Sources
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - External Sources
 
 ## Detailed implementation

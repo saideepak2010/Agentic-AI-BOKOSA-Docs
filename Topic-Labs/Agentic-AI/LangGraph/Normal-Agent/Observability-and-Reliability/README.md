@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Observability and Reliability
 
 ## Trace model

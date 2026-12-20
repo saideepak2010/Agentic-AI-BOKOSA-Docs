@@ -1,3 +1,8 @@
+---
+title: Building an MCP Server
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/02-Building-an-MCP-Server/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/
+---
 # Building an MCP Server
 
 ## Concepts

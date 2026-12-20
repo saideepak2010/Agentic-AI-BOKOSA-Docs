@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Workspace and Lifecycle- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Workspace-and-Lifecycle/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Workspace-and-Lifecycle/
+---
 # Agno Workflows - Workspace and Lifecycle: Implementation Playbook
 
 ## Prerequisites

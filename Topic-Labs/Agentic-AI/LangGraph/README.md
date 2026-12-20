@@ -1,3 +1,8 @@
+---
+title: LangGraph Framework Labs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/
+parent: /Topic-Labs/Agentic-AI/
+---
 # LangGraph Framework Labs
 
 Complete these labs after Python, FastAPI/Pydantic, LLM fundamentals and prompt engineering.

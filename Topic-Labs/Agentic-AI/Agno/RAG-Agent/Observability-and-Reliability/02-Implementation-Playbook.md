@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Observability-and-Reliability/
+---
 # Agno RAG-Agent - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Observability-and-Reliability/
+---
 # Agno Workflows - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - MCP
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - MCP
 
 ## Detailed implementation

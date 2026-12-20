@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Databases- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/
+---
 # LangGraph Normal-Agent - Databases: Architecture and Boundaries
 
 ## Purpose

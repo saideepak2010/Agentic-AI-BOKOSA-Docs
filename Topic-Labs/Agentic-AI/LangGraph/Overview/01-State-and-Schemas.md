@@ -1,3 +1,8 @@
+---
+title: LangGraph State and Schemas
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/01-State-and-Schemas/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph State and Schemas
 
 ## Concepts

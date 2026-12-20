@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Observability and Reliability- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Observability-and-Reliability/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Observability-and-Reliability/
+---
 # Agno RAG-Agent - Observability and Reliability: Architecture and Boundaries
 
 ## Purpose

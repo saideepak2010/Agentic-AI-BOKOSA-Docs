@@ -1,3 +1,8 @@
+---
+title: Agno Team - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Detailed Configuration Matrix
 
 ## Learning objective

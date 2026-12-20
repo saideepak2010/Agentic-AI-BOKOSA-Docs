@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Demo and Rollout
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/07-Demo-and-Rollout/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Demo and Rollout
 
 ## Learning objective

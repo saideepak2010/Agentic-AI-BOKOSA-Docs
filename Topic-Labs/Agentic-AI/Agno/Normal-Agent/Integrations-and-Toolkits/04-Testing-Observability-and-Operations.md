@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Integrations and Toolkits- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Integrations-and-Toolkits/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Integrations-and-Toolkits/
+---
 # Agno Normal-Agent - Integrations and Toolkits: Testing, Observability, and Operations
 
 ## Test strategy

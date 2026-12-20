@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - MCP
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/MCP/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - MCP
 
 ## Detailed implementation

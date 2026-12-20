@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Memory and Persona
 
 ## Learning objective

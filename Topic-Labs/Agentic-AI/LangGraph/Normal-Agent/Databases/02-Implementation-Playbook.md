@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/
+---
 # LangGraph Normal-Agent - Databases: Implementation Playbook
 
 ## Prerequisites

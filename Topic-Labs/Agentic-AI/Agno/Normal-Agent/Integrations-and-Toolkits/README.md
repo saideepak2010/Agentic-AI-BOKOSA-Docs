@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Integrations and Toolkits
 
 ## Learning objective

@@ -1,3 +1,8 @@
+---
+title: Agno Teams - External Sources- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/
+---
 # Agno Teams - External Sources: Testing, Observability, and Operations
 
 ## Test strategy

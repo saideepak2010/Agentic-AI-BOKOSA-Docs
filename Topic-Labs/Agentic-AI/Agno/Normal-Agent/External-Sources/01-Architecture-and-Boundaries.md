@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - External Sources- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/
+---
 # Agno Normal-Agent - External Sources: Architecture and Boundaries
 
 ## Purpose

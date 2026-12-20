@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/
+---
 # Agno Normal-Agent - Docker Kubernetes and Agents: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

@@ -1,3 +1,8 @@
+---
+title: Agno Teams - RBAC and Identity- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/
+---
 # Agno Teams - RBAC and Identity: Architecture and Boundaries
 
 ## Purpose

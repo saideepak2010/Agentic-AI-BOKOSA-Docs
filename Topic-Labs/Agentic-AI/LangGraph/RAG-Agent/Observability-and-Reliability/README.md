@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Observability and Reliability
 
 ## RAG trace model

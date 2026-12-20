@@ -1,3 +1,8 @@
+---
+title: MCP Authentication and Authorization
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/04-MCP-Authentication-and-Authorization/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/
+---
 # MCP Authentication and Authorization
 
 ## Concepts

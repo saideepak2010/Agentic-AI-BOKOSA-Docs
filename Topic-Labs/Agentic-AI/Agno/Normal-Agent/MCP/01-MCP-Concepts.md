@@ -1,3 +1,8 @@
+---
+title: MCP Concepts and Architecture
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/MCP/01-MCP-Concepts/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/MCP/
+---
 # MCP Concepts and Architecture
 
 ## Concepts

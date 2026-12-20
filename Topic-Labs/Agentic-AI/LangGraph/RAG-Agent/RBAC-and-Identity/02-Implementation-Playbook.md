@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - RBAC and Identity- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/RBAC-and-Identity/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/RBAC-and-Identity/
+---
 # LangGraph RAG-Agent - RBAC and Identity: Implementation Playbook
 
 ## Prerequisites

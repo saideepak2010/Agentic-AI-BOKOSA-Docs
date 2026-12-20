@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Docker Kubernetes and Agents- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Docker-Kubernetes-and-Agents/
+---
 # Agno Normal-Agent - Docker Kubernetes and Agents: Testing, Observability, and Operations
 
 ## Test strategy

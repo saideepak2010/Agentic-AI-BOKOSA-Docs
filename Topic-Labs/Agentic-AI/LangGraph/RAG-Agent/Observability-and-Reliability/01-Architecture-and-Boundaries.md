@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Observability and Reliability- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Observability-and-Reliability/
+---
 # LangGraph RAG-Agent - Observability and Reliability: Architecture and Boundaries
 
 ## Purpose

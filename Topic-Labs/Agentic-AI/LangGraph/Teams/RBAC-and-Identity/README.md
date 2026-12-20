@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - RBAC and Identity
 
 ## Detailed implementation

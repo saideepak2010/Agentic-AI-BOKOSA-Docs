@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Databases
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Databases/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Databases
 
 ## Learning objective

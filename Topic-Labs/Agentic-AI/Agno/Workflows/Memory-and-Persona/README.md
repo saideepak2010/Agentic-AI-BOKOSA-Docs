@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Memory and Persona
 
 ## Detailed implementation

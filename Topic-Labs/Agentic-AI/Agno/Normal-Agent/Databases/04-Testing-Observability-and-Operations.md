@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Databases- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Databases/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Databases/
+---
 # Agno Normal-Agent - Databases: Testing, Observability, and Operations
 
 ## Test strategy

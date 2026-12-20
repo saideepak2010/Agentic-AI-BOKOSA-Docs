@@ -1,3 +1,8 @@
+---
+title: MCP Concepts and Architecture
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/01-MCP-Concepts/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/MCP/
+---
 # MCP Concepts and Architecture
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/
+---
 # LangGraph Teams - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

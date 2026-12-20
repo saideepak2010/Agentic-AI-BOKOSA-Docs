@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - RBAC and Identity- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/
+---
 # LangGraph Workflows - RBAC and Identity: Testing, Observability, and Operations
 
 ## Test strategy

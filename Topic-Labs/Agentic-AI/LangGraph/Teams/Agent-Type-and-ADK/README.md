@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Agent Type and ADK Mapping
 
 ## Detailed implementation

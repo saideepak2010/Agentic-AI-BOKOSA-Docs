@@ -1,3 +1,8 @@
+---
+title: Agno Agent Fundamentals
+permalink: /Topic-Labs/Agentic-AI/Agno/Overview/01-Agent-Fundamentals/
+parent: /Topic-Labs/Agentic-AI/Agno/Overview/
+---
 # Agno Agent Fundamentals
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery Labs
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+parent: /Topic-Labs/Agentic-AI/
+---
 # Forward-Deployed Delivery Labs
 
 ## Learning order

@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - External Sources- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/
+---
 # Agno Workflows - External Sources: Testing, Observability, and Operations
 
 ## Test strategy

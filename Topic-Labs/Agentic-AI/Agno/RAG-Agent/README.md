@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent Labs
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+parent: /Topic-Labs/Agentic-AI/Agno/
+---
 # Agno RAG Agent Labs
 
 ## Learning order

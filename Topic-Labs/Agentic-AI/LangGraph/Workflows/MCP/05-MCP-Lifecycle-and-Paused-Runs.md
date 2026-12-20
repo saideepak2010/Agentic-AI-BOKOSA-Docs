@@ -1,3 +1,8 @@
+---
+title: MCP Lifecycle and Paused Runs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/05-MCP-Lifecycle-and-Paused-Runs/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/
+---
 # MCP Lifecycle and Paused Runs
 
 ## Concepts

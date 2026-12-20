@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Agent Type and ADK Mapping
 
 ## Agent type

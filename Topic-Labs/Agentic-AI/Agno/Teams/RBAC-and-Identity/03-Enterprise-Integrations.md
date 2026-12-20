@@ -1,3 +1,8 @@
+---
+title: Agno Teams - RBAC and Identity- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/RBAC-and-Identity/
+---
 # Agno Teams - RBAC and Identity: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

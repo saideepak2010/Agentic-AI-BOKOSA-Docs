@@ -1,3 +1,8 @@
+---
+title: Agno Teams
+permalink: /Topic-Labs/Agentic-AI/Agno/Overview/04-Teams/
+parent: /Topic-Labs/Agentic-AI/Agno/Overview/
+---
 # Agno Teams
 
 ## Concepts

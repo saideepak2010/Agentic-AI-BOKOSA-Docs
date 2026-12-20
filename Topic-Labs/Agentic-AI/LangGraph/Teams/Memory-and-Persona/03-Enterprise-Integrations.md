@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Memory and Persona- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/
+---
 # LangGraph Teams - Memory and Persona: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

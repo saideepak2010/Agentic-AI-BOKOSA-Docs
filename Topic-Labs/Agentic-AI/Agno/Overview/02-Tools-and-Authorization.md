@@ -1,3 +1,8 @@
+---
+title: Agno Tools and Authorization
+permalink: /Topic-Labs/Agentic-AI/Agno/Overview/02-Tools-and-Authorization/
+parent: /Topic-Labs/Agentic-AI/Agno/Overview/
+---
 # Agno Tools and Authorization
 
 ## Concepts

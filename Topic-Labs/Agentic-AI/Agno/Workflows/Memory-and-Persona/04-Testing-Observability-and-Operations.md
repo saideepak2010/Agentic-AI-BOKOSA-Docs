@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Memory and Persona- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/
+---
 # Agno Workflows - Memory and Persona: Testing, Observability, and Operations
 
 ## Test strategy

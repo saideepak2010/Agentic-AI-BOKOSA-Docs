@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Docker Kubernetes and Agents- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Docker-Kubernetes-and-Agents/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Docker-Kubernetes-and-Agents/
+---
 # LangGraph Normal-Agent - Docker Kubernetes and Agents: Implementation Playbook
 
 ## Prerequisites

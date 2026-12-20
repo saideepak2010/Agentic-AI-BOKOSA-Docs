@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Observability and Reliability- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/
+---
 # Agno Teams - Observability and Reliability: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Detailed Configuration Matrix
 
 ## Learning objective

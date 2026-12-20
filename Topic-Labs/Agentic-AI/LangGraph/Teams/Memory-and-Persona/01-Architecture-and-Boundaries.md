@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Memory and Persona- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/
+---
 # LangGraph Teams - Memory and Persona: Architecture and Boundaries
 
 ## Purpose

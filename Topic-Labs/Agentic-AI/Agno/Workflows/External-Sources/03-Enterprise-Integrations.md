@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - External Sources- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/
+---
 # Agno Workflows - External Sources: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

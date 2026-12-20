@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - RBAC and Identity
 
 ## Detailed implementation

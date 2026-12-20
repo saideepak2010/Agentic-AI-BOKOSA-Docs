@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Databases
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Databases/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Databases
 
 ## Detailed implementation

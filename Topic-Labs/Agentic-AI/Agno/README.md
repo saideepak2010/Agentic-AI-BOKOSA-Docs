@@ -1,3 +1,8 @@
+---
+title: Agno Framework Labs
+permalink: /Topic-Labs/Agentic-AI/Agno/
+parent: /Topic-Labs/Agentic-AI/
+---
 # Agno Framework Labs
 
 Complete these labs after Python, FastAPI/Pydantic, LLM fundamentals and prompt engineering.

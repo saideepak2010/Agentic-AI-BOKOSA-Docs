@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Agent Type and ADK- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Agent-Type-and-ADK/
+---
 # LangGraph Workflows - Agent Type and ADK: Architecture and Boundaries
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Databases
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Databases
 
 ## Steps

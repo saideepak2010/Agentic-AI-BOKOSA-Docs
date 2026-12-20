@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Observability and Reliability
 
 ## Detailed implementation

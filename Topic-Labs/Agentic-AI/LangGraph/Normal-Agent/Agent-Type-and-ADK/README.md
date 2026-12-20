@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Agent Type and ADK Mapping
 
 ## Agent type

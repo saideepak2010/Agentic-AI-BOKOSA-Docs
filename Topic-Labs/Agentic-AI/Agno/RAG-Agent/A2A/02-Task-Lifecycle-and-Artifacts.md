@@ -1,3 +1,8 @@
+---
+title: A2A Task Lifecycle and Artifacts
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/A2A/02-Task-Lifecycle-and-Artifacts/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/A2A/
+---
 # A2A Task Lifecycle and Artifacts
 
 ## Concepts

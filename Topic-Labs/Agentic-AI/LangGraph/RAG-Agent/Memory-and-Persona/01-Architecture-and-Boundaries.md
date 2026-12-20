@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Memory and Persona- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Memory-and-Persona/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Memory-and-Persona/
+---
 # LangGraph RAG-Agent - Memory and Persona: Architecture and Boundaries
 
 ## Purpose

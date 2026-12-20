@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Memory and Persona- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Memory-and-Persona/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Memory-and-Persona/
+---
 # Agno Normal-Agent - Memory and Persona: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

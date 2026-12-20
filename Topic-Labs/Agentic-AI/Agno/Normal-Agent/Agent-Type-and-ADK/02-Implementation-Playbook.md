@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Agent-Type-and-ADK/
+---
 # Agno Normal-Agent - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

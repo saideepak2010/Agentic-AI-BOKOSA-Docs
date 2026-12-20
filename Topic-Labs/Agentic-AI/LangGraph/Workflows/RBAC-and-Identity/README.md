@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - RBAC and Identity
 
 ## Detailed implementation

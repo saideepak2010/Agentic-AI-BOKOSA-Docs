@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Integrations and Toolkits- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/
+---
 # LangGraph Workflows - Integrations and Toolkits: Implementation Playbook
 
 ## Prerequisites

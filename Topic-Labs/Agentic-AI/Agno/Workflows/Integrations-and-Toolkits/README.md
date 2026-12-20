@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Integrations and Toolkits
 
 ## Detailed implementation

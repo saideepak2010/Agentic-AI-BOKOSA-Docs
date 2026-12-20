@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - External Sources- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/External-Sources/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/External-Sources/
+---
 # Agno RAG-Agent - External Sources: Testing, Observability, and Operations
 
 ## Test strategy

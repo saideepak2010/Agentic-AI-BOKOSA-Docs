@@ -90,6 +90,31 @@ body {
   background: var(--blue);
 }
 
+.site-header .search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.site-header .search input {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+}
+.site-header .search button {
+  position: absolute;
+  right: 4px;
+  background: transparent;
+  border: none;
+  color: var(--blue);
+  cursor: pointer;
+}
+.site-header .search button:hover {
+  color: var(--teal);
+}
+
 @media (max-width:760px) {
   .site-header { align-items:flex-start; flex-direction:column; }
   .site-nav { gap:6px 12px; }

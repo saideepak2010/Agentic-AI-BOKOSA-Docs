@@ -1,3 +1,8 @@
+---
+title: LangGraph Tool Orchestration
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/06-Tool-Orchestration/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph Tool Orchestration
 
 ## Concepts

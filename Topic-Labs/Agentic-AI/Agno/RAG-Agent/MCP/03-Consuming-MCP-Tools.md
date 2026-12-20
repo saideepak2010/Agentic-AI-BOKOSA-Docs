@@ -1,3 +1,8 @@
+---
+title: Consuming MCP Tools
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/MCP/03-Consuming-MCP-Tools/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/MCP/
+---
 # Consuming MCP Tools
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Memory and Persona
 
 ## Detailed implementation

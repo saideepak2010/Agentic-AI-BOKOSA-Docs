@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Architecture Review
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/02-Architecture-Review/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Architecture Review
 
 ## Learning objective

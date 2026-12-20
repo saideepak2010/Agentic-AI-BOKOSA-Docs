@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Memory and Persona- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/
+---
 # LangGraph Workflows - Memory and Persona: Architecture and Boundaries
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+title: LangGraph Topic Lab Overview- Architecture
+permalink: /Topic-Labs/Agentic-AI/LangGraph/01-Architecture/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Topic Lab Overview: Architecture
 
 ## Scope

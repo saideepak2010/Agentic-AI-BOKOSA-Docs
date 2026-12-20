@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Detailed Configuration Matrix
 
 ## Learning objective

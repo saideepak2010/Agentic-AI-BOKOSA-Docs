@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - MCP
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/MCP/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - MCP
 
 ## Detailed implementation

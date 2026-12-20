@@ -1,3 +1,8 @@
+---
+title: LangGraph Conditional Edges
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/03-Conditional-Edges/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Conditional Edges
 
 ## Learning objective

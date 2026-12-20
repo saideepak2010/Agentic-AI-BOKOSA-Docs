@@ -1,3 +1,8 @@
+---
+title: Agno Teams - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/External-Sources/
+---
 # Agno Teams - External Sources: Implementation Playbook
 
 ## Prerequisites

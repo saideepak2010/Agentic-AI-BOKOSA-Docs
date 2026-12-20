@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - MCP
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/MCP/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - MCP
 
 ## Detailed implementation

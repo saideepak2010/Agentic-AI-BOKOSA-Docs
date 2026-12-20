@@ -1,3 +1,8 @@
+---
+title: Agno Team - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Agent Type and ADK Mapping
 
 ## Agent type

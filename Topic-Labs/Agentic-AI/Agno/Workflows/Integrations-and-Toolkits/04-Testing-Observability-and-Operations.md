@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Integrations and Toolkits- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Integrations-and-Toolkits/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Integrations-and-Toolkits/
+---
 # Agno Workflows - Integrations and Toolkits: Testing, Observability, and Operations
 
 ## Test strategy

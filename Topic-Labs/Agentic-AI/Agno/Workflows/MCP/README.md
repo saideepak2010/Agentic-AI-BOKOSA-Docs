@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - MCP
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/MCP/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - MCP
 
 ## Steps

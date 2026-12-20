@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Workspace and Lifecycle
 
 ## Steps

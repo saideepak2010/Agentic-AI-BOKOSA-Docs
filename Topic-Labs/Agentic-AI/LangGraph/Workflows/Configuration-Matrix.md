@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Detailed Configuration Matrix
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Configuration-Matrix/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Detailed Configuration Matrix
 
 ## Learning objective

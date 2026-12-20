@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent Labs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Normal Agent Labs
 
 ## Learning order

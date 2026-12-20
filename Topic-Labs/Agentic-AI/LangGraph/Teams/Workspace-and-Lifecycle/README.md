@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Workspace and Lifecycle
 
 ## Steps

@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Docker Kubernetes and Agents- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Docker-Kubernetes-and-Agents/
+---
 # LangGraph Teams - Docker Kubernetes and Agents: Implementation Playbook
 
 ## Prerequisites

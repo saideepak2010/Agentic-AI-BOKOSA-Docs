@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - A2A
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/A2A/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - A2A
 
 ## Detailed implementation

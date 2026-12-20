@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflow - Integrations and Toolkits
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Integrations-and-Toolkits/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
+---
 # LangGraph Workflow - Integrations and Toolkits
 
 ## Detailed implementation

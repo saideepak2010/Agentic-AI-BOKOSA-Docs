@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Workspace and Lifecycle- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Workspace-and-Lifecycle/
+---
 # LangGraph Teams - Workspace and Lifecycle: Implementation Playbook
 
 ## Prerequisites

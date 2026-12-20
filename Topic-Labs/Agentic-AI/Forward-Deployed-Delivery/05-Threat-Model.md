@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Threat Model
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/05-Threat-Model/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Threat Model
 
 ## Learning objective

@@ -1,3 +1,8 @@
+---
+title: Agno Team - MCP
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/MCP/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - MCP
 
 ## Detailed implementation

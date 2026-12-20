@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Observability and Reliability- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Observability-and-Reliability/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Observability-and-Reliability/
+---
 # LangGraph Normal-Agent - Observability and Reliability: Testing, Observability, and Operations
 
 ## Test strategy

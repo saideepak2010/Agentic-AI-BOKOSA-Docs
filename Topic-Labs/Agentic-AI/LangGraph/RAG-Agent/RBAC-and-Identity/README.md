@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - RBAC and Identity
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/RBAC-and-Identity/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - RBAC and Identity
 
 ## Detailed implementation

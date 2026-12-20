@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/External-Sources/
+---
 # LangGraph Teams - External Sources: Implementation Playbook
 
 ## Prerequisites

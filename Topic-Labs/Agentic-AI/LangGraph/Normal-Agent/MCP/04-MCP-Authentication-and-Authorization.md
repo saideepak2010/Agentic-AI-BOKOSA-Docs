@@ -1,3 +1,8 @@
+---
+title: MCP Authentication and Authorization
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/MCP/04-MCP-Authentication-and-Authorization/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/MCP/
+---
 # MCP Authentication and Authorization
 
 ## Concepts

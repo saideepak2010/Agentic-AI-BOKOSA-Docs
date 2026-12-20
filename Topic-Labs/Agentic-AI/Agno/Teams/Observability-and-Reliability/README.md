@@ -1,3 +1,8 @@
+---
+title: Agno Team - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Observability and Reliability
 
 ## Trace model

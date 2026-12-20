@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/External-Sources/
+---
 # LangGraph RAG-Agent - External Sources: Implementation Playbook
 
 ## Prerequisites

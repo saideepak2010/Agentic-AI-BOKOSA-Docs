@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Agent Type and ADK- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Agent-Type-and-ADK/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Agent-Type-and-ADK/
+---
 # Agno Workflows - Agent Type and ADK: Implementation Playbook
 
 ## Prerequisites

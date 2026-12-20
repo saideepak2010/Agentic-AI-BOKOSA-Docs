@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+---
 # LangGraph RAG Agent - Docker and Kubernetes
 
 ## Detailed implementation

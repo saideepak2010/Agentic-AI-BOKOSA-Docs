@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Workspace and Lifecycle
 
 ## Steps

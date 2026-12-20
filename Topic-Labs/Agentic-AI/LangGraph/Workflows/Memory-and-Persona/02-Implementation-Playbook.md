@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Memory-and-Persona/
+---
 # LangGraph Workflows - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

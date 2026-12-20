@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Observability and Reliability- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Observability-and-Reliability/
+---
 # Agno Teams - Observability and Reliability: Architecture and Boundaries
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Workspace and Lifecycle
 
 ## Learning objective

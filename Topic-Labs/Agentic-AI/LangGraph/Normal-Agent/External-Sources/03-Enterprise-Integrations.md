@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - External Sources- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/External-Sources/
+---
 # LangGraph Normal-Agent - External Sources: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

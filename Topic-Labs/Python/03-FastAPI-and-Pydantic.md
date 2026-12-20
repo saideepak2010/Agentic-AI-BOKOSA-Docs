@@ -1,3 +1,8 @@
+---
+title: FastAPI and Pydantic
+permalink: /Topic-Labs/Python/03-FastAPI-and-Pydantic/
+parent: /Topic-Labs/Python/
+---
 # FastAPI and Pydantic
 
 ## Concepts

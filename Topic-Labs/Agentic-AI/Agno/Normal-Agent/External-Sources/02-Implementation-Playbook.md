@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/
+---
 # Agno Normal-Agent - External Sources: Implementation Playbook
 
 ## Prerequisites

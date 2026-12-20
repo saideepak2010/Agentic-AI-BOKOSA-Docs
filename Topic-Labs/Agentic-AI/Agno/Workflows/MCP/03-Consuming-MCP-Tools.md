@@ -1,3 +1,8 @@
+---
+title: Consuming MCP Tools
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/MCP/03-Consuming-MCP-Tools/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/MCP/
+---
 # Consuming MCP Tools
 
 ## Concepts

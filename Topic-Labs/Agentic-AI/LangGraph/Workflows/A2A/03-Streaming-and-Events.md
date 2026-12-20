@@ -1,3 +1,8 @@
+---
+title: A2A Streaming and Events
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/03-Streaming-and-Events/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/A2A/
+---
 # A2A Streaming and Events
 
 ## Concepts

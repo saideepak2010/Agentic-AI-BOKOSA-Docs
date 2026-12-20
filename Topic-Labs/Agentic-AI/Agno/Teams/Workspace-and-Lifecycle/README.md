@@ -1,3 +1,8 @@
+---
+title: Agno Team - Workspace and Lifecycle
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Workspace-and-Lifecycle/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Workspace and Lifecycle
 
 ## Steps

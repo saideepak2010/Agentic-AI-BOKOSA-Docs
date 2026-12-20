@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Workspace and Lifecycle- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Workspace-and-Lifecycle/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Workspace-and-Lifecycle/
+---
 # Agno RAG-Agent - Workspace and Lifecycle: Implementation Playbook
 
 ## Prerequisites

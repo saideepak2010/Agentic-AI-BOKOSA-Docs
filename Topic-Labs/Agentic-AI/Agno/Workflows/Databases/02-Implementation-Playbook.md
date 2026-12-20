@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Databases/
+---
 # Agno Workflows - Databases: Implementation Playbook
 
 ## Prerequisites

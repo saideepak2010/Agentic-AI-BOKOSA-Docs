@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - RBAC and Identity- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/RBAC-and-Identity/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/RBAC-and-Identity/
+---
 # Agno RAG-Agent - RBAC and Identity: Architecture and Boundaries
 
 ## Purpose

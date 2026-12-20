@@ -1,3 +1,8 @@
+---
+title: Agno Workflow - Observability and Reliability
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Observability-and-Reliability/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
+---
 # Agno Workflow - Observability and Reliability
 
 ## Trace model

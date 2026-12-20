@@ -1,3 +1,8 @@
+---
+title: LangGraph Team Labs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph Team Labs
 
 ## Learning order

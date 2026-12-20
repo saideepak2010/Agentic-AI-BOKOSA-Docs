@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - External Sources
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - External Sources
 
 ## Learning objective

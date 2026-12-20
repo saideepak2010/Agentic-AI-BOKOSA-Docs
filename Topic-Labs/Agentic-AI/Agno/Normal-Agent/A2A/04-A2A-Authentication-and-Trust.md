@@ -1,3 +1,8 @@
+---
+title: A2A Authentication and Trust
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/A2A/04-A2A-Authentication-and-Trust/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/A2A/
+---
 # A2A Authentication and Trust
 
 ## Concepts

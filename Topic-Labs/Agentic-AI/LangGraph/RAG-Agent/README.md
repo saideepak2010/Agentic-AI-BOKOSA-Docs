@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG Agent Labs
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
+parent: /Topic-Labs/Agentic-AI/LangGraph/
+---
 # LangGraph RAG Agent Labs
 
 ## Learning order

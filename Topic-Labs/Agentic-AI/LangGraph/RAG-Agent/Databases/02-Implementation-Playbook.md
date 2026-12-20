@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Databases/
+---
 # LangGraph RAG-Agent - Databases: Implementation Playbook
 
 ## Prerequisites

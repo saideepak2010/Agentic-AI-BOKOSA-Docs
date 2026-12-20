@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - Memory and Persona- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/Memory-and-Persona/
+---
 # Agno Workflows - Memory and Persona: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

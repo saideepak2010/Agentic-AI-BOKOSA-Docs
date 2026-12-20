@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - External Sources- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/
+---
 # LangGraph Workflows - External Sources: Architecture and Boundaries
 
 ## Purpose

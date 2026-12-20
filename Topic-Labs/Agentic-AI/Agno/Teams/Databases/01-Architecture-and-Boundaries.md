@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Databases- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Databases/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Databases/
+---
 # Agno Teams - Databases: Architecture and Boundaries
 
 ## Purpose

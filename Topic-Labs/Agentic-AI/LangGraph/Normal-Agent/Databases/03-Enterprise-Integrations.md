@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal-Agent - Databases- Azure, SharePoint, Git, and External Systems
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/03-Enterprise-Integrations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Databases/
+---
 # LangGraph Normal-Agent - Databases: Azure, SharePoint, Git, and External Systems
 
 ## Azure and Microsoft identity

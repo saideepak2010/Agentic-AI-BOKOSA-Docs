@@ -1,3 +1,8 @@
+---
+title: LangGraph Team - Databases
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Databases/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
+---
 # LangGraph Team - Databases
 
 ## Steps

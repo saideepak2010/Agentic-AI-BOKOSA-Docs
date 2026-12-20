@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Workspace and Lifecycle- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Workspace-and-Lifecycle/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Workspace-and-Lifecycle/
+---
 # LangGraph RAG-Agent - Workspace and Lifecycle: Implementation Playbook
 
 ## Prerequisites

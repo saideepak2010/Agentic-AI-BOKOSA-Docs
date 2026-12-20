@@ -1,3 +1,8 @@
+---
+title: Pytest and Fixture Strategy
+permalink: /Topic-Labs/Python/04-Pytest-and-Fixtures/
+parent: /Topic-Labs/Python/
+---
 # Pytest and Fixture Strategy
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: Agno Normal Agent - Agent Type and ADK Mapping
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/Agent-Type-and-ADK/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
+---
 # Agno Normal Agent - Agent Type and ADK Mapping
 
 ## Agent type

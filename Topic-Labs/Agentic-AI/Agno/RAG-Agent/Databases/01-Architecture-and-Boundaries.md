@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Databases- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Databases/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Databases/
+---
 # Agno RAG-Agent - Databases: Architecture and Boundaries
 
 ## Purpose

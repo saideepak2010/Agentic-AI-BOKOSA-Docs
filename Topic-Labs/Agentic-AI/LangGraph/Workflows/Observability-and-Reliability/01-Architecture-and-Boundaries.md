@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Observability and Reliability- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/
+---
 # LangGraph Workflows - Observability and Reliability: Architecture and Boundaries
 
 ## Purpose

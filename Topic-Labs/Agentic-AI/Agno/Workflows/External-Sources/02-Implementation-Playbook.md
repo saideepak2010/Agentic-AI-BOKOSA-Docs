@@ -1,3 +1,8 @@
+---
+title: Agno Workflows - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Workflows/External-Sources/
+---
 # Agno Workflows - External Sources: Implementation Playbook
 
 ## Prerequisites

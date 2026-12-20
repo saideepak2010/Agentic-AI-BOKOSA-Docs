@@ -1,3 +1,8 @@
+---
+title: Agno Teams - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/Memory-and-Persona/
+---
 # Agno Teams - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

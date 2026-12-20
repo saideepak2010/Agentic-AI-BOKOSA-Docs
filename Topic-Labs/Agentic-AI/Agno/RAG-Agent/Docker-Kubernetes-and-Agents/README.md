@@ -1,3 +1,8 @@
+---
+title: Agno RAG Agent - Docker and Kubernetes
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Docker-Kubernetes-and-Agents/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
+---
 # Agno RAG Agent - Docker and Kubernetes
 
 ## Steps

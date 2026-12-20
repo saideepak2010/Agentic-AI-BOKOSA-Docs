@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - External Sources- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/External-Sources/
+---
 # LangGraph Workflows - External Sources: Implementation Playbook
 
 ## Prerequisites

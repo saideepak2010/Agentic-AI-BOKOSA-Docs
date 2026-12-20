@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - Agent Type and ADK- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Agent-Type-and-ADK/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/Agent-Type-and-ADK/
+---
 # LangGraph RAG-Agent - Agent Type and ADK: Architecture and Boundaries
 
 ## Purpose

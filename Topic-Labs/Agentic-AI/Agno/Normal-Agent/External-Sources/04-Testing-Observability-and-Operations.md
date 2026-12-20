@@ -1,3 +1,8 @@
+---
+title: Agno Normal-Agent - External Sources- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/External-Sources/
+---
 # Agno Normal-Agent - External Sources: Testing, Observability, and Operations
 
 ## Test strategy

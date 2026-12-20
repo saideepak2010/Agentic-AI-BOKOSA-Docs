@@ -1,3 +1,8 @@
+---
+title: LangGraph Teams - Memory and Persona- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/Memory-and-Persona/
+---
 # LangGraph Teams - Memory and Persona: Implementation Playbook
 
 ## Prerequisites

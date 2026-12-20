@@ -1,3 +1,8 @@
+---
+title: LangGraph RAG-Agent - RBAC and Identity- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/RBAC-and-Identity/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/RBAC-and-Identity/
+---
 # LangGraph RAG-Agent - RBAC and Identity: Testing, Observability, and Operations
 
 ## Test strategy

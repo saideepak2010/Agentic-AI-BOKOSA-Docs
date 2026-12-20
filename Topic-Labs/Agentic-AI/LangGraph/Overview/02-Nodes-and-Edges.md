@@ -1,3 +1,8 @@
+---
+title: LangGraph Nodes and Edges
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Overview/02-Nodes-and-Edges/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Overview/
+---
 # LangGraph Nodes and Edges
 
 ## Concepts

@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - Memory and Persona
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/Memory-and-Persona/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - Memory and Persona
 
 ## Detailed implementation

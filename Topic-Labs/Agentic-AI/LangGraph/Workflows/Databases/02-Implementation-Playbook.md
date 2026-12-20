@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Databases- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Databases/
+---
 # LangGraph Workflows - Databases: Implementation Playbook
 
 ## Prerequisites

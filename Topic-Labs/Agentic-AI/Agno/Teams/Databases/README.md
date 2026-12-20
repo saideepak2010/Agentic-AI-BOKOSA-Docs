@@ -1,3 +1,8 @@
+---
+title: Agno Team - Databases
+permalink: /Topic-Labs/Agentic-AI/Agno/Teams/Databases/
+parent: /Topic-Labs/Agentic-AI/Agno/Teams/
+---
 # Agno Team - Databases
 
 ## Steps

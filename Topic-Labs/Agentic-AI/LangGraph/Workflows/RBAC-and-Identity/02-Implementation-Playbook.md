@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - RBAC and Identity- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/RBAC-and-Identity/
+---
 # LangGraph Workflows - RBAC and Identity: Implementation Playbook
 
 ## Prerequisites

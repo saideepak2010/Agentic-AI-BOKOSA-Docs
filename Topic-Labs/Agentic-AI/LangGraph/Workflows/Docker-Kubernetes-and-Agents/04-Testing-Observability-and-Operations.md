@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Docker Kubernetes and Agents- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Docker-Kubernetes-and-Agents/
+---
 # LangGraph Workflows - Docker Kubernetes and Agents: Testing, Observability, and Operations
 
 ## Test strategy

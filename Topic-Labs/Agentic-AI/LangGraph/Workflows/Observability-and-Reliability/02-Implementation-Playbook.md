@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Observability and Reliability- Implementation Playbook
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/02-Implementation-Playbook/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Observability-and-Reliability/
+---
 # LangGraph Workflows - Observability and Reliability: Implementation Playbook
 
 ## Prerequisites

@@ -1,3 +1,8 @@
+---
+title: LangGraph Workflows - Workspace and Lifecycle- Architecture and Boundaries
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/01-Architecture-and-Boundaries/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/Workspace-and-Lifecycle/
+---
 # LangGraph Workflows - Workspace and Lifecycle: Architecture and Boundaries
 
 ## Purpose

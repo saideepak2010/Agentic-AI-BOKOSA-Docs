@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Data Mapping
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/03-Data-Mapping/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Data Mapping
 
 ## Learning objective

@@ -1,3 +1,8 @@
+---
+title: Agno RAG-Agent - Docker Kubernetes and Agents- Testing, Observability, and Operations
+permalink: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Docker-Kubernetes-and-Agents/04-Testing-Observability-and-Operations/
+parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/Docker-Kubernetes-and-Agents/
+---
 # Agno RAG-Agent - Docker Kubernetes and Agents: Testing, Observability, and Operations
 
 ## Test strategy

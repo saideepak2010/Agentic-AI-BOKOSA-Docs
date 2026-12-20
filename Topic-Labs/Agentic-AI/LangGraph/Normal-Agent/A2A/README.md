@@ -1,3 +1,8 @@
+---
+title: LangGraph Normal Agent - A2A
+permalink: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/A2A/
+parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
+---
 # LangGraph Normal Agent - A2A
 
 ## Detailed implementation

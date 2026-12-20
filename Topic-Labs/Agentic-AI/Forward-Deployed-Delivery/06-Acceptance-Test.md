@@ -1,3 +1,8 @@
+---
+title: Forward-Deployed Delivery - Acceptance Test
+permalink: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/06-Acceptance-Test/
+parent: /Topic-Labs/Agentic-AI/Forward-Deployed-Delivery/
+---
 # Forward-Deployed Delivery - Acceptance Test
 
 ## Learning objective
