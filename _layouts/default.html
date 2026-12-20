@@ -53,6 +53,18 @@
         heading.appendChild(anchor);
       });
 
+      function documentBreadcrumbs(href) {
+        var raw = String(href || '').split('#')[0].split('?')[0];
+        if (/^https?:/i.test(raw) || /^mailto:/i.test(raw)) return [];
+        raw = raw.replace(/^\.?\//, '').replace(/\/+$/, '');
+        raw = raw.replace(/\.(md|markdown|html?)$/i, '');
+        var parts = raw.split('/').filter(Boolean);
+        parts.pop();
+        return parts.map(function (segment) {
+          return segment.replace(/[-_]+/g, ' ').trim();
+        }).filter(Boolean);
+      }
+
       var path = window.location.pathname.toLowerCase();
       if (path.indexOf('all-markdown-document') !== -1 || path.indexOf('all-markdown-docs') !== -1) {
         document.querySelectorAll('.markdown-body li > a').forEach(function (link) {
@@ -63,6 +75,14 @@
           mark.textContent = 'Permalink';
           mark.setAttribute('aria-label', 'Permalink for ' + link.textContent.trim());
           link.insertAdjacentElement('afterend', mark);
+
+          var crumbs = documentBreadcrumbs(link.getAttribute('href'));
+          if (crumbs.length) {
+            var crumb = document.createElement('span');
+            crumb.className = 'doc-breadcrumb';
+            crumb.textContent = 'Path: ' + crumbs.join(' › ');
+            mark.insertAdjacentElement('afterend', crumb);
+          }
         });
       }
 
