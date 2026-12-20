@@ -23,7 +23,9 @@
     </form>
   </header>
   <main class="page-shell">
-    <article class="markdown-body">
+    {% assign doc_parts = page.path | split: '/' %}
+    {% assign doc_dir = doc_parts | pop | join: '/' %}
+    <article class="markdown-body" data-doc-dir="{{ doc_dir }}">
       <a href="{{ '/' | relative_url }}" class="back-link">Back to Home</a>
       <p class="page-permalink">
         <span>Permalink</span>
@@ -34,6 +36,10 @@
       <nav class="breadcrumb page-breadcrumb" aria-label="Breadcrumb">
         <a href="{{ '/' | relative_url }}">Home</a>
         <span id="page-breadcrumb-trail" data-path="{{ page.url }}"></span>
+        {% if page.path contains 'Topic-Labs' %}
+        <span class="breadcrumb-divider" aria-hidden="true">›</span>
+        <a href="{{ '/All-Markdown-Documents/' | relative_url }}">All Markdown Documents</a>
+        {% endif %}
       </nav>
       {% endif %}
       {{ content }}
@@ -44,6 +50,30 @@
   </footer>
   <script>
     (function () {
+      var brandLink = document.querySelector('.site-brand');
+      var siteBasePath = '/';
+      if (brandLink) {
+        siteBasePath = new URL(brandLink.getAttribute('href') || '/', window.location.href).pathname;
+        if (siteBasePath.slice(-1) !== '/') siteBasePath += '/';
+      }
+      var article = document.querySelector('.markdown-body');
+      var docDir = article ? (article.getAttribute('data-doc-dir') || '') : '';
+      var mdLinkBase = window.location.origin + siteBasePath + (docDir ? docDir + '/' : '');
+
+      document.querySelectorAll('.markdown-body a[href]').forEach(function (link) {
+        var href = link.getAttribute('href') || '';
+        var bare = href.split('#')[0].split('?')[0];
+        if (!/\.markdown?$/i.test(bare) || /^https?:/i.test(bare) || /^mailto:/i.test(bare)) return;
+        var target = bare.charAt(0) === '/'
+          ? new URL(href, window.location.origin + siteBasePath)
+          : new URL(href, mdLinkBase);
+        var pretty = target.pathname.replace(/\.markdown?$/i, '');
+        pretty = pretty.replace(/\/(README|index)$/i, '');
+        if (pretty.slice(-1) !== '/') pretty += '/';
+        link.setAttribute('data-md-src', href);
+        link.setAttribute('href', pretty + target.search + target.hash);
+      });
+
       var input = document.getElementById('header-document-search');
       var params = new URLSearchParams(window.location.search);
       var query = (params.get('q') || '').trim();
@@ -82,7 +112,7 @@
           mark.setAttribute('aria-label', 'Permalink for ' + link.textContent.trim());
           link.insertAdjacentElement('afterend', mark);
 
-          var crumbs = documentBreadcrumbs(link.getAttribute('href'));
+          var crumbs = documentBreadcrumbs(link.getAttribute('data-md-src') || link.getAttribute('href'));
           if (crumbs.length) {
             var base = (document.querySelector('.site-brand') || {}).href || '/';
             base = base.replace(/index\.html$/, '');

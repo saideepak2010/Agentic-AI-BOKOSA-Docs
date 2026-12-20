@@ -18,7 +18,7 @@ Use this documentation site to open engineering guides, PDF downloads, the runna
 ## Interactive and structured learning
 
 - [Interactive 84-Day Planner](Agentic-AI-Learning-Planner.html)
-- [Topic Labs](Topic-Labs/README.md)
+- [Topic Labs](All-Markdown-Documents.md)
 - [Expanded Framework Labs](Topic-Labs/Agentic-AI/README.md)
 - [Topic Labs Implementation Plan](Topic-Labs/IMPLEMENTATION-PLAN.md)
 
@@ -36,7 +36,7 @@ Use this documentation site to open engineering guides, PDF downloads, the runna
 - [LangGraph Engineering Guide](LangGraph-Engineering-Guide.md)
 - [84-Day Learning Calendar](Agentic-AI-84-Day-Learning-Calendar.md)
 - [Interactive 84-Day Planner](Agentic-AI-Learning-Planner.md)
-- [Topic Labs](Topic-Labs/README.md)
+- [Topic Labs](All-Markdown-Documents.md)
 - [Expanded Framework Labs](Topic-Labs/Agentic-AI/README.md)
 - [Topic Labs Implementation Plan](Topic-Labs/IMPLEMENTATION-PLAN.md)
 - [PDF and Markdown documentation index](Download-Master-Documentation-Index.md)
