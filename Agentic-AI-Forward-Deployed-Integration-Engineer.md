@@ -314,7 +314,7 @@ References:
 
 ## Individual topic labs
 
-Complete the [Topic Labs](Topic%20Labs/README.md) in this order:
+Complete the [Topic Labs](Topic-Labs/README.md) in this order:
 
 1. **Python:** types/contracts, async, FastAPI/Pydantic, pytest and idempotency.
 2. **Agno:** agent, tools, storage, teams, workflows, HITL and AgentOS.
@@ -482,4 +482,4 @@ Hands-on: Create a customer integration runbook and demo. Implement SSO and netw
 
 ## Expanded framework and implementation status
 
-Use [expanded Agentic-AI framework labs](Topic%20Labs/Agentic-AI/README.md) for Agno/LangGraph normal, RAG, team and workflow practice. The [Topic Labs implementation status](Topic%20Labs/IMPLEMENTATION-PLAN.md) identifies implemented and future batches.
+Use [expanded Agentic-AI framework labs](Topic-Labs/Agentic-AI/README.md) for Agno/LangGraph normal, RAG, team and workflow practice. The [Topic Labs implementation status](Topic-Labs/IMPLEMENTATION-PLAN.md) identifies implemented and future batches.

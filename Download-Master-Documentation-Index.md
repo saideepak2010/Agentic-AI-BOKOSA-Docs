@@ -54,14 +54,14 @@
 
 ## Topic Labs
 
-- [Topic Labs folder](Topic%20Labs/README.md)
+- [Topic Labs folder](Topic-Labs/README.md)
 - [Topic Labs index PDF](Topic-Labs-Index.pdf)
-- [Python topic labs](Topic%20Labs/Python/)
-- [Agentic-AI framework labs](Topic%20Labs/Agentic-AI/README.md)
-- [Agno framework track](Topic%20Labs/Agentic-AI/Agno/README.md)
-- [LangGraph framework track](Topic%20Labs/Agentic-AI/LangGraph/README.md)
-- [MCP topic labs](Topic%20Labs/Agentic-AI/MCP/README.md)
-- [A2A topic labs](Topic%20Labs/Agentic-AI/A2A/README.md)
-- [Topic Labs implementation plan](Topic%20Labs/IMPLEMENTATION-PLAN.md)
+- [Python topic labs](Topic-Labs/Python/)
+- [Agentic-AI framework labs](Topic-Labs/Agentic-AI/README.md)
+- [Agno framework track](Topic-Labs/Agentic-AI/Agno/README.md)
+- [LangGraph framework track](Topic-Labs/Agentic-AI/LangGraph/README.md)
+- [MCP topic labs](Topic-Labs/Agentic-AI/MCP/README.md)
+- [A2A topic labs](Topic-Labs/Agentic-AI/A2A/README.md)
+- [Topic Labs implementation plan](Topic-Labs/IMPLEMENTATION-PLAN.md)
 
 **Status:** Module 01 is implemented. Remaining entries are a planned syllabus, not completed individual documents.

@@ -546,10 +546,10 @@ Propagate trace context through FastAPI, agent, tool, MCP, database and worker b
 
 ## Individual topic labs
 
-Use the [Topic Labs folder](Topic%20Labs/README.md) for short concept/example/try-it discussions in dependency order:
+Use the [Topic Labs folder](Topic-Labs/README.md) for short concept/example/try-it discussions in dependency order:
 
-- [Python labs](Topic%20Labs/Python/): types, async, FastAPI/Pydantic, pytest, logging/retries/idempotency.
-- [Agno framework labs](Topic%20Labs/Agentic-AI/Agno/README.md): overview, normal agent, RAG, teams, workflows, HITL and AgentOS.
-- [LangGraph framework labs](Topic%20Labs/Agentic-AI/LangGraph/README.md): overview, state, nodes, routing, reducers, subgraphs, checkpoints, stores, interrupts and RAG.
-- [MCP labs](Topic%20Labs/Agentic-AI/MCP/README.md): concepts, server, client, authentication, authorization and lifecycle.
-- [A2A labs](Topic%20Labs/Agentic-AI/A2A/README.md): agent cards, task lifecycle, artifacts, streaming and trust.
+- [Python labs](Topic-Labs/Python/): types, async, FastAPI/Pydantic, pytest, logging/retries/idempotency.
+- [Agno framework labs](Topic-Labs/Agentic-AI/Agno/README.md): overview, normal agent, RAG, teams, workflows, HITL and AgentOS.
+- [LangGraph framework labs](Topic-Labs/Agentic-AI/LangGraph/README.md): overview, state, nodes, routing, reducers, subgraphs, checkpoints, stores, interrupts and RAG.
+- [MCP labs](Topic-Labs/Agentic-AI/MCP/README.md): concepts, server, client, authentication, authorization and lifecycle.
+- [A2A labs](Topic-Labs/Agentic-AI/A2A/README.md): agent cards, task lifecycle, artifacts, streaming and trust.
