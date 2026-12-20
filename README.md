@@ -97,3 +97,21 @@ Open [Agentic AI Learning Planner.html](Agentic-AI-Learning-Planner.html) for th
 - [Agentic AI Learning Path Plan Folder](../agentic%20ai%20learning%20path/README.md)
 - [Expanded Agentic-AI Framework Labs](Topic-Labs/Agentic-AI/README.md)
 - [Topic Labs Implementation Plan](Topic-Labs/IMPLEMENTATION-PLAN.md)
+
+## Topic Labs Hierarchy
+
+- **Agentic-AI**
+  - [Agentic AI Engineering](Agentic-AI-Engineering/)
+  - [Forward-Deployed Integration Engineer Learning Playbook](Agentic-AI-Forward-Deployed-Integration-Engineer.md)
+  - [Master Documentation Index](Download-Master-Documentation-Index.md)
+  - [Module 01: Python and FastAPI Execution Playbook](Download-Module-01-Python-and-FastAPI-Execution-Playbook.md)
+  - [Module 01 starter project README](Download-Module-01-Ready-to-Run-FastAPI-Project/README.md)
+  - [Agno Engineering Guide](Agno-Engineering-Guide/)
+  - [LangGraph Engineering Guide](LangGraph-Engineering-Guide/)
+  - [84-Day Learning Calendar](Agentic-AI-84-Day-Learning-Calendar.md)
+  - [Interactive 84-Day Planner](Agentic-AI-Learning-Planner.html)
+  - [Topic Labs — Markdown folder](Topic-Labs/README.md)
+  - [Agentic AI Learning Path Implementation Plan](../agentic%20ai%20learning%20path/Agentic%20AI%20Learning%20Path%20-%20Implementation%20Plan.md)
+  - [Agentic AI Learning Path Plan Folder](../agentic%20ai%20learning%20path/README.md)
+  - [Expanded Agentic-AI Framework Labs](Topic-Labs/Agentic-AI/README.md)
+  - [Topic Labs Implementation Plan](Topic-Labs/IMPLEMENTATION-PLAN.md)
