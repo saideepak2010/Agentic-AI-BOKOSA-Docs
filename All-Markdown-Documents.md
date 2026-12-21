@@ -1,6 +1,7 @@
 ---
 title: All Markdown Documents
-permalink: /All-Markdown-Documents/
+permalink: /Topic-Labs/
+parent: /
 ---
 
 # All Markdown Documents

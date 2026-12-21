@@ -3,8 +3,8 @@ title: Topic-Labs
 permalink: /topic-labs/
 ---
 
-<meta http-equiv="refresh" content="0; url={{ '/Topic-Labs/' | relative_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/All-Markdown-Documents/' | relative_url }}">
 
 # Topic-Labs
 
-Permalink: [{{ '/Topic-Labs/' | relative_url }}]({{ '/Topic-Labs/' | relative_url }})
+Permalink: [{{ '/All-Markdown-Documents/' | relative_url }}]({{ '/All-Markdown-Documents/' | relative_url }})

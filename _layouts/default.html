@@ -12,11 +12,11 @@
   <header class="site-header">
     <a class="site-brand" href="{{ '/' | relative_url }}">Agentic AI BOKOSA</a>
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="{{ '/Topic-Labs/' | relative_url }}">Topic-Labs</a>
+      <a href="{{ '/All-Markdown-Documents/' | relative_url }}">Topic-Labs</a>
       <a href="{{ '/Agentic-AI-Learning-Planner.html' | relative_url }}">84-Day Planner</a>
-      <a href="{{ '/All-Markdown-Documents/' | relative_url }}">All Markdown Documents</a>
+      <a href="{{ '/Topic-Labs/' | relative_url }}">All Markdown Documents</a>
     </nav>
-    <form class="header-search" action="{{ '/All-Markdown-Documents/' | relative_url }}" method="get" role="search">
+    <form class="header-search" action="{{ '/Topic-Labs/' | relative_url }}" method="get" role="search">
       <label class="search-label" for="header-document-search">Search agents and documents</label>
       <input id="header-document-search" name="q" type="search" placeholder="Search Agno, LangGraph, RAG, MCP..." autocomplete="off">
       <button type="submit">Search</button>
@@ -37,8 +37,10 @@
         <a href="{{ '/' | relative_url }}">Home</a>
         <span id="page-breadcrumb-trail" data-path="{{ page.url }}"></span>
         {% if page.path contains 'Topic-Labs' %}
-        <span class="breadcrumb-divider" aria-hidden="true">›</span>
-        <a href="{{ '/All-Markdown-Documents/' | relative_url }}">All Markdown Documents</a>
+          {% if page.url contains 'Topic-Labs' %}
+          <span class="breadcrumb-divider" aria-hidden="true">›</span>
+          <a href="{{ '/Topic-Labs/' | relative_url }}">All Markdown Documents</a>
+          {% endif %}
         {% endif %}
       </nav>
       {% endif %}
@@ -59,11 +61,36 @@
       var article = document.querySelector('.markdown-body');
       var docDir = article ? (article.getAttribute('data-doc-dir') || '') : '';
       var mdLinkBase = window.location.origin + siteBasePath + (docDir ? docDir + '/' : '');
+      var permalinkOverrides = {
+        'Topic-Labs/README.md': '/All-Markdown-Documents/',
+        'All-Markdown-Documents.md': '/Topic-Labs/'
+      };
+
+      function repoPathForLink(href) {
+        var clean = href.split('#')[0].split('?')[0];
+        if (/^https?:/i.test(clean) || /^mailto:/i.test(clean)) return null;
+        var combined = clean.charAt(0) === '/'
+          ? clean.replace(/^\/+/, '')
+          : (docDir ? docDir + '/' : '') + clean;
+        var out = [];
+        combined.split('/').forEach(function (seg) {
+          if (seg === '..') out.pop();
+          else if (seg && seg !== '.') out.push(seg);
+        });
+        return out.join('/');
+      }
 
       document.querySelectorAll('.markdown-body a[href]').forEach(function (link) {
         var href = link.getAttribute('href') || '';
         var bare = href.split('#')[0].split('?')[0];
         if (!/\.markdown?$/i.test(bare) || /^https?:/i.test(bare) || /^mailto:/i.test(bare)) return;
+        var repoPath = repoPathForLink(href);
+        var suffix = href.slice(bare.length);
+        if (repoPath && permalinkOverrides[repoPath]) {
+          link.setAttribute('data-md-src', href);
+          link.setAttribute('href', siteBasePath + permalinkOverrides[repoPath].replace(/^\/+/, '') + suffix);
+          return;
+        }
         var target = bare.charAt(0) === '/'
           ? new URL(href, window.location.origin + siteBasePath)
           : new URL(href, mdLinkBase);
@@ -102,7 +129,8 @@
       }
 
       var path = window.location.pathname.toLowerCase();
-      if (path.indexOf('all-markdown-document') !== -1 || path.indexOf('all-markdown-docs') !== -1) {
+      var isDocIndex = /(^|\/)topic-labs\/?$/i.test(path) || /all-markdown-docs\/?$/i.test(path);
+      if (isDocIndex) {
         document.querySelectorAll('.markdown-body li > a').forEach(function (link) {
           if (link.nextElementSibling && link.nextElementSibling.classList.contains('doc-permalink')) return;
           var mark = document.createElement('a');
