@@ -174,6 +174,8 @@
         raw = raw.replace(/^\.?\//, '').replace(/\/+$/, '');
         raw = raw.replace(/\.(md|markdown|html?)$/i, '');
         var parts = raw.split('/').filter(Boolean);
+        var baseSeg = siteBasePath.split('/').filter(Boolean)[0] || '';
+        if (baseSeg && parts[0] === baseSeg) parts.shift();
         parts.pop();
         return parts.map(function (segment) {
           return { raw: segment, label: segment.replace(/[-_]+/g, ' ').trim() };
@@ -200,10 +202,12 @@
             var crumb = document.createElement('span');
             crumb.className = 'doc-breadcrumb';
             crumb.appendChild(document.createTextNode('Path: '));
+            var crumbPath = '';
             crumbs.forEach(function (part, index) {
+              crumbPath += part.raw + '/';
               if (index) crumb.appendChild(document.createTextNode(' › '));
               var segment = document.createElement('a');
-              segment.href = base + part.raw + '/';
+              segment.href = base + crumbPath;
               segment.textContent = part.label;
               crumb.appendChild(segment);
             });
