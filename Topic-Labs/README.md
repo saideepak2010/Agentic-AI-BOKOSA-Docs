@@ -5,31 +5,6 @@ parent: /
 ---
 # Agentic AI Topic Labs
 
-## Subfolders
-
-- [Agentic AI Framework Labs](Agentic-AI/README.md)
-- [Python Topic Labs](Python/README.md)
-
-- [Back to workspace README](../README.md)
-- [Topic Labs PDF index](../Topic-Labs-Index.pdf)
-- [84-Day learning planner](../Agentic-AI-Learning-Planner.html)
-- [Implementation status](IMPLEMENTATION-PLAN.md)
-- [All Markdown Documents](../All-Markdown-Documents.md)
-
-There are exactly two top-level learning tracks:
-
-```text
-Topic Labs
-  Python
-  Agentic-AI
-```
-
-## Documents
-
-- [Implemented Agentic AI Learning Path](IMPLEMENTATION-PLAN.md)
-- [Agentic AI Topic Labs](README1.md)
-- [GitHub Pages- Markdown Publishing and Automatic Deployment](Topic-Labs-GitHub-Pages-Setup.md)
-
 ## Python track
 
 - [Python types and contracts](Python/01-Python-Types-and-Contracts.md)

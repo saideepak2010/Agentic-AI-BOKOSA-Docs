@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Observability and Reliability
 
-## Documents
-
-- [Agno Normal-Agent - Observability and Reliability- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Normal-Agent - Observability and Reliability- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Normal-Agent - Observability and Reliability- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Normal-Agent - Observability and Reliability- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Learning objective
 Trace and evaluate one normal Agno agent across model, tool, MCP/A2A, database and approval boundaries.
 

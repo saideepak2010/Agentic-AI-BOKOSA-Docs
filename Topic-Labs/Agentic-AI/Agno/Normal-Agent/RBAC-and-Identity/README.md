@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - RBAC and Identity
 
-## Documents
-
-- [Agno Normal-Agent - RBAC and Identity- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Normal-Agent - RBAC and Identity- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Normal-Agent - RBAC and Identity- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Normal-Agent - RBAC and Identity- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Learning objective
 Map authenticated users and service accounts to workspace roles for one normal agent.
 

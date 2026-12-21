@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Docker and Kubernetes
 
-## Documents
-
-- [LangGraph Teams - Docker Kubernetes and Agents- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Docker Kubernetes and Agents- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Docker Kubernetes and Agents- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Deploy supervisor/router and subgraph runtimes with separate resources and identities. Persist checkpointer/Store outside ephemeral pods.

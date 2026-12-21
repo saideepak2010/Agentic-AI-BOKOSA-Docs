@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Docker and Kubernetes
 
-## Documents
-
-- [LangGraph Normal-Agent - Docker Kubernetes and Agents- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Normal-Agent - Docker Kubernetes and Agents- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Normal-Agent - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Normal-Agent - Docker Kubernetes and Agents- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Containerize runtime as non-root.
 2. Separate API, worker and graph runtime pods.

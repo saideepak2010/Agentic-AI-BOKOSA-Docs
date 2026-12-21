@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Databases
 
-## Documents
-
-- [Agno Normal-Agent - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Normal-Agent - Databases- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Normal-Agent - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Normal-Agent - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Learning objective
 Bind one normal Agno agent to environment-specific platform, session, memory and audit databases.
 

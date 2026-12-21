@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Agent Type and ADK Mapping
 
-## Documents
-
-- [Agno Normal-Agent - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Normal-Agent - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Normal-Agent - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Normal-Agent - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Agent type
 
 Use a **normal Agno agent** when one component owns instructions, tools, memory and one response. Do not use a team or workflow when no delegation or durable control state is required.

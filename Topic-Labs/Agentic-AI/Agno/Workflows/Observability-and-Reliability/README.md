@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - Observability and Reliability
 
-## Documents
-
-- [Agno Workflows - Observability and Reliability- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - Observability and Reliability- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - Observability and Reliability- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - Observability and Reliability- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Trace model
 
 Trace workflow revision, run/session, step, condition decision, MCP/A2A call, database call, interrupt/approval, retry/DLQ state, token/cost and terminal status.

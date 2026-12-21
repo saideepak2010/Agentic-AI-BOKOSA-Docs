@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - RBAC and Identity
 
-## Documents
-
-- [Agno Workflows - RBAC and Identity- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - RBAC and Identity- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - RBAC and Identity- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - RBAC and Identity- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Resolve caller/workspace/environment before graph/workflow start and recheck before every protected step/tool/write.

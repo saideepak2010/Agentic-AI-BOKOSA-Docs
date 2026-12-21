@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Integrations and Toolkits
 
-## Documents
-
-- [LangGraph Normal-Agent - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Normal-Agent - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Normal-Agent - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Normal-Agent - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 Register model, MCP, A2A, RAG, SharePoint, Git, Azure and database toolkits with version, credential, risk and retry metadata.
 

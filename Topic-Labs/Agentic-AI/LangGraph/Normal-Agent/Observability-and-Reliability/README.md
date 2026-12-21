@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Observability and Reliability
 
-## Documents
-
-- [LangGraph Normal-Agent - Observability and Reliability- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Normal-Agent - Observability and Reliability- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Normal-Agent - Observability and Reliability- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Normal-Agent - Observability and Reliability- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Trace model
 
 Trace graph revision, thread/run, node, edge predicate, interrupt, MCP/A2A call, database call, model call and approval result.

@@ -5,24 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/
 ---
 # LangGraph Normal Agent Labs
 
-## Subfolders
-
-- [LangGraph Normal Agent - A2A](A2A/README.md)
-- [LangGraph Normal Agent - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
-- [LangGraph Normal Agent - Databases](Databases/README.md)
-- [LangGraph Normal Agent - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
-- [LangGraph Normal Agent - External Sources](External-Sources/README.md)
-- [LangGraph Normal Agent - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
-- [LangGraph Normal Agent - MCP](MCP/README.md)
-- [LangGraph Normal Agent - Memory and Persona](Memory-and-Persona/README.md)
-- [LangGraph Normal Agent - Observability and Reliability](Observability-and-Reliability/README.md)
-- [LangGraph Normal Agent - RBAC and Identity](RBAC-and-Identity/README.md)
-- [LangGraph Normal Agent - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
-
-## Documents
-
-- [LangGraph Normal Agent - Detailed Configuration Matrix](Configuration-Matrix.md)
-
 ## Learning order
 
 1. Agent identity and persona.

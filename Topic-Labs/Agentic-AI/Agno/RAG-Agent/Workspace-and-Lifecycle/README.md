@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
 ---
 # Agno RAG Agent - Workspace and Lifecycle
 
-## Documents
-
-- [Agno RAG-Agent - Workspace and Lifecycle- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno RAG-Agent - Workspace and Lifecycle- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno RAG-Agent - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno RAG-Agent - Workspace and Lifecycle- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Store RAG profile as an immutable revision.
 2. Bind source registry, chunking, embedding and reranker profiles.

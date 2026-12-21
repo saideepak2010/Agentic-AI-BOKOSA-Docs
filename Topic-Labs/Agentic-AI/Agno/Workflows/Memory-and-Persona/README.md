@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - Memory and Persona
 
-## Documents
-
-- [Agno Workflows - Memory and Persona- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - Memory and Persona- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - Memory and Persona- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - Memory and Persona- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Store persona, goals and step skill instructions in reviewed workflow revision. Memory is not authorization or routing policy.

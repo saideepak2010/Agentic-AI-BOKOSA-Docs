@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Agent Type and ADK Mapping
 
-## Documents
-
-- [LangGraph Teams - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 ### Agent type

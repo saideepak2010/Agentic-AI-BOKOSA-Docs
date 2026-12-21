@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Observability and Reliability
 
-## Documents
-
-- [LangGraph Teams - Observability and Reliability- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Observability and Reliability- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Observability and Reliability- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Observability and Reliability- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Trace supervisor graph, subgraphs, parallel branches, reducers, MCP/A2A, interrupts, approvals and member runs.

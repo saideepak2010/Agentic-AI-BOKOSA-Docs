@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - External Sources
 
-## Documents
-
-- [Agno Workflows - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## SharePoint
 Use dedicated ingestion/research steps. Require source approval and ACL metadata. Store document ID for replay/audit.
 

@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - A2A
 
-## Documents
-
-- [A2A Concepts and Agent Cards](01-A2A-Concepts-and-Agent-Cards.md)
-- [A2A Task Lifecycle and Artifacts](02-Task-Lifecycle-and-Artifacts.md)
-- [A2A Streaming and Events](03-Streaming-and-Events.md)
-- [A2A Authentication and Trust](04-A2A-Authentication-and-Trust.md)
-
 ## Detailed implementation
 
 Create a dedicated A2A task step after evidence/review. The workflow graph—not the remote agent—controls routing and side effects.

@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - Databases
 
-## Documents
-
-- [Agno Teams - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Teams - Databases- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Teams - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Teams - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Bind team/session and member-run databases.
 2. Bind shared knowledge and vector storage.

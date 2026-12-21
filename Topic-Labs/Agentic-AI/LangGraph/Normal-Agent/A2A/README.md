@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - A2A
 
-## Documents
-
-- [A2A Concepts and Agent Cards](01-A2A-Concepts-and-Agent-Cards.md)
-- [A2A Task Lifecycle and Artifacts](02-Task-Lifecycle-and-Artifacts.md)
-- [A2A Streaming and Events](03-Streaming-and-Events.md)
-- [A2A Authentication and Trust](04-A2A-Authentication-and-Trust.md)
-
 ## Detailed implementation
 Wrap a remote A2A agent in a dedicated task node. Validate agent card, endpoint, caller, workspace, task and artifact before graph state update.
 

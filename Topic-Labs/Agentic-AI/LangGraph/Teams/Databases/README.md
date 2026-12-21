@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Databases
 
-## Documents
-
-- [LangGraph Teams - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Databases- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Bind PostgreSQL checkpointer to team threads.
 2. Bind Store to authorized cross-thread facts.

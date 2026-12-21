@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - Databases
 
-## Documents
-
-- [Agno Workflows - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - Databases- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Separate workflow session/run state, external source tool databases, vector/content, approval/audit and queue/DLQ storage.

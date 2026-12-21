@@ -5,24 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/
 ---
 # Agno Team Labs
 
-## Subfolders
-
-- [Agno Team - A2A](A2A/README.md)
-- [Agno Team - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
-- [Agno Team - Databases](Databases/README.md)
-- [Agno Team - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
-- [Agno Team - External Sources](External-Sources/README.md)
-- [Agno Team - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
-- [Agno Team - MCP](MCP/README.md)
-- [Agno Team - Memory and Persona](Memory-and-Persona/README.md)
-- [Agno Team - Observability and Reliability](Observability-and-Reliability/README.md)
-- [Agno Team - RBAC and Identity](RBAC-and-Identity/README.md)
-- [Agno Team - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
-
-## Documents
-
-- [Agno Team - Detailed Configuration Matrix](Configuration-Matrix.md)
-
 ## Learning order
 
 1. Team roles and responsibilities.

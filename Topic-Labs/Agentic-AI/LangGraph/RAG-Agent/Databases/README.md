@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - Databases
 
-## Documents
-
-- [LangGraph RAG-Agent - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph RAG-Agent - Databases- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph RAG-Agent - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph RAG-Agent - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Store graph checkpoints in PostgreSQL.
 2. Store cross-thread RAG facts in Store only if authorized.

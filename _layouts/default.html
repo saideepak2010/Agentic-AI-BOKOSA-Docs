@@ -44,6 +44,57 @@
         {% endif %}
       </nav>
       {% endif %}
+      {% assign doc_base_name = doc_parts | last %}
+      {% if doc_base_name == 'README.md' %}
+        {% assign folder_prefix = doc_dir | append: '/' %}
+        {% capture sub_items %}
+          {% for p in site.pages %}
+            {% assign pparts = p.path | split: '/' %}
+            {% assign pf = pparts | last | downcase %}
+            {% assign pdir = pparts | pop | join: '/' %}
+            {% assign is_child = false %}
+            {% assign rel = '' %}
+            {% if pf == 'readme.md' %}
+              {% if doc_dir == '' %}
+                {% assign rel = pdir %}
+                {% assign is_child = true %}
+              {% elsif pdir != doc_dir %}
+                {% assign rel = pdir | remove_first: folder_prefix %}
+                {% if rel != pdir %}{% assign is_child = true %}{% endif %}
+              {% endif %}
+              {% if is_child %}
+                {% unless rel contains '/' %}
+                  {% if rel != '' %}
+                    <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
+                  {% endif %}
+                {% endunless %}
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        {% endcapture %}
+        {% capture doc_items %}
+          {% for p in site.pages %}
+            {% assign pparts = p.path | split: '/' %}
+            {% assign pf = pparts | last | downcase %}
+            {% assign pdir = pparts | pop | join: '/' %}
+            {% if pdir == doc_dir and pf contains '.md' and pf != 'readme.md' and pf != 'readme2.md' %}
+              <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
+            {% endif %}
+          {% endfor %}
+        {% endcapture %}
+        {% if sub_items != '' or doc_items != '' %}
+        <div class="auto-folder-nav">
+          {% if sub_items != '' %}
+          <h2>Subfolders</h2>
+          <ul>{{ sub_items }}</ul>
+          {% endif %}
+          {% if doc_items != '' %}
+          <h2>Documents</h2>
+          <ul>{{ doc_items }}</ul>
+          {% endif %}
+        </div>
+        {% endif %}
+      {% endif %}
       {{ content }}
     </article>
   </main>

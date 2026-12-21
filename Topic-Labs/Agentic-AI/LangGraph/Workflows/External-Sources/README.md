@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - External Sources
 
-## Documents
-
-- [LangGraph Workflows - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Workflows - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Workflows - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Workflows - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 Use dedicated nodes for SharePoint, Git and Azure sources. Store source ID, URL/path/commit, owner, ACL and content hash in graph state/checkpoint.
 

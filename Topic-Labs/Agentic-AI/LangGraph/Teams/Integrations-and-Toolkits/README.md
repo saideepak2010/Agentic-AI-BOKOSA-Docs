@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Integrations and Toolkits
 
-## Documents
-
-- [LangGraph Teams - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Assign toolkit IDs/versions to member subgraphs. Store credential reference, risk, timeout, retry, idempotency and approval metadata.

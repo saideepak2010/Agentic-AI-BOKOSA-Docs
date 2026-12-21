@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - A2A
 
-## Documents
-
-- [A2A Concepts and Agent Cards](01-A2A-Concepts-and-Agent-Cards.md)
-- [A2A Task Lifecycle and Artifacts](02-Task-Lifecycle-and-Artifacts.md)
-- [A2A Streaming and Events](03-Streaming-and-Events.md)
-- [A2A Authentication and Trust](04-A2A-Authentication-and-Trust.md)
-
 ## Detailed implementation
 
 Assign remote A2A agents to named team roles only after agent-card authentication and capability review. Store task, artifact, run, member and workspace IDs.

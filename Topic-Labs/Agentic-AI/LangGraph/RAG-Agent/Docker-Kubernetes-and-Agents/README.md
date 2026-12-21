@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - Docker and Kubernetes
 
-## Documents
-
-- [LangGraph RAG-Agent - Docker Kubernetes and Agents- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph RAG-Agent - Docker Kubernetes and Agents- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph RAG-Agent - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph RAG-Agent - Docker Kubernetes and Agents- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Separate ingestion, parser/OCR, embedding/indexing, retrieval/rerank and graph runtime services. Persist checkpointer and vector/content stores outside ephemeral pods.

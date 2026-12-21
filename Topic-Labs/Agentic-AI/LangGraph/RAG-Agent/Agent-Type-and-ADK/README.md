@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - Agent Type and ADK Mapping
 
-## Documents
-
-- [LangGraph RAG-Agent - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph RAG-Agent - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph RAG-Agent - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph RAG-Agent - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Agent type
 
 This is a **RAG agent**: a retrieval and generation StateGraph with sufficiency gates.

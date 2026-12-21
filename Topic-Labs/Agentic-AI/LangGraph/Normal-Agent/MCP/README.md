@@ -5,14 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - MCP
 
-## Documents
-
-- [MCP Concepts and Architecture](01-MCP-Concepts.md)
-- [Building an MCP Server](02-Building-an-MCP-Server.md)
-- [Consuming MCP Tools](03-Consuming-MCP-Tools.md)
-- [MCP Authentication and Authorization](04-MCP-Authentication-and-Authorization.md)
-- [MCP Lifecycle and Paused Runs](05-MCP-Lifecycle-and-Paused-Runs.md)
-
 ## Detailed implementation
 Register MCP server/tool in graph tool allowlist. Tool nodes validate args, caller/workspace/tool scope and return typed observations.
 

@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Workspace and Lifecycle
 
-## Documents
-
-- [LangGraph Teams - Workspace and Lifecycle- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph Teams - Workspace and Lifecycle- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph Teams - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph Teams - Workspace and Lifecycle- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Version supervisor graph and member subgraph revisions.
 2. Record member MCP/A2A/database/tool bindings.

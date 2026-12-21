@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - A2A
 
-## Documents
-
-- [A2A Concepts and Agent Cards](01-A2A-Concepts-and-Agent-Cards.md)
-- [A2A Task Lifecycle and Artifacts](02-Task-Lifecycle-and-Artifacts.md)
-- [A2A Streaming and Events](03-Streaming-and-Events.md)
-- [A2A Authentication and Trust](04-A2A-Authentication-and-Trust.md)
-
 ## Learning objective
 Configure remote agent communication for a normal Agno agent without letting discovery or artifacts bypass authorization.
 

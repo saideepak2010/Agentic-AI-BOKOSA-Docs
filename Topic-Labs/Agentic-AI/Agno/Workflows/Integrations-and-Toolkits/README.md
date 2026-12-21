@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - Integrations and Toolkits
 
-## Documents
-
-- [Agno Workflows - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Workflows - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Workflows - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Workflows - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Assign toolkit versions to workflow steps. Separate read/write/admin credentials and register SharePoint, Git, Azure, MCP, A2A and database connectors.

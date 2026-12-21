@@ -109,6 +109,9 @@ body {
   color:var(--muted);
 }
 .doc-breadcrumb a { font-weight:600; }
+.auto-folder-nav { margin: 8px 0 24px; }
+.auto-folder-nav h2 { font-size: 1.15em; margin: 1em 0 .4em; }
+.auto-folder-nav ul { margin: 0 0 .8em 1.2em; padding: 0; }
 .heading-permalink {
   margin-left:.4em;
   color:var(--blue);

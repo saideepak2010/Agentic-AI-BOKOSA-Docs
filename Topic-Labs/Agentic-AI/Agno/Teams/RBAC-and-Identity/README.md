@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - RBAC and Identity
 
-## Documents
-
-- [Agno Teams - RBAC and Identity- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Teams - RBAC and Identity- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Teams - RBAC and Identity- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Teams - RBAC and Identity- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Resolve original caller/workspace role and intersect with team-run permission, member role and tool/MCP/A2A scope.

@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - RBAC and Identity
 
-## Documents
-
-- [LangGraph RAG-Agent - RBAC and Identity- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [LangGraph RAG-Agent - RBAC and Identity- Implementation Playbook](02-Implementation-Playbook.md)
-- [LangGraph RAG-Agent - RBAC and Identity- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [LangGraph RAG-Agent - RBAC and Identity- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Detailed implementation
 
 Resolve caller/workspace identity outside graph state. Apply rag.query and source/document ACL before retrieval and again before rerank/context assembly.

@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Docker and Kubernetes
 
-## Documents
-
-- [Agno Normal-Agent - Docker Kubernetes and Agents- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno Normal-Agent - Docker Kubernetes and Agents- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno Normal-Agent - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno Normal-Agent - Docker Kubernetes and Agents- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Learning objective
 Deploy a normal Agno agent as a secure, restartable workload in Kubernetes.
 

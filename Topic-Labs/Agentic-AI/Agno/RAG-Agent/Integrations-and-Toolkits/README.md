@@ -5,13 +5,6 @@ parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
 ---
 # Agno RAG Agent - Integrations and Toolkits
 
-## Documents
-
-- [Agno RAG-Agent - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
-- [Agno RAG-Agent - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
-- [Agno RAG-Agent - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
-- [Agno RAG-Agent - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
-
 ## Steps
 1. Register OCR/parser, embedding, vector and reranker providers.
 2. Pin model/provider versions.

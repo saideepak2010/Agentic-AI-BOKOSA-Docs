@@ -5,24 +5,6 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/
 ---
 # LangGraph RAG Agent Labs
 
-## Subfolders
-
-- [LangGraph RAG Agent - A2A](A2A/README.md)
-- [LangGraph RAG Agent - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
-- [LangGraph RAG Agent - Databases](Databases/README.md)
-- [LangGraph RAG Agent - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
-- [LangGraph RAG Agent - External Sources](External-Sources/README.md)
-- [LangGraph RAG Agent - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
-- [LangGraph RAG Agent - MCP](MCP/README.md)
-- [LangGraph RAG Agent - Memory and Persona](Memory-and-Persona/README.md)
-- [LangGraph RAG Agent - Observability and Reliability](Observability-and-Reliability/README.md)
-- [LangGraph RAG Agent - RBAC and Identity](RBAC-and-Identity/README.md)
-- [LangGraph RAG Agent - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
-
-## Documents
-
-- [LangGraph RAG Agent - Detailed Configuration Matrix](Configuration-Matrix.md)
-
 ## Learning order
 
 1. RAG StateGraph.
