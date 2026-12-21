@@ -12,9 +12,9 @@
   <header class="site-header">
     <a class="site-brand" href="{{ '/' | relative_url }}">Agentic AI BOKOSA</a>
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="{{ '/All-Markdown-Documents/' | relative_url }}">Topic-Labs</a>
+      <a href="{{ '/All-Markdown-Documents/' | relative_url }}">All Markdown Documents</a>
       <a href="{{ '/Agentic-AI-Learning-Planner.html' | relative_url }}">84-Day Planner</a>
-      <a href="{{ '/Topic-Labs/' | relative_url }}">All Markdown Documents</a>
+      <a href="{{ '/Topic-Labs/' | relative_url }}">Topic Labs</a>
     </nav>
     <form class="header-search" action="{{ '/Topic-Labs/' | relative_url }}" method="get" role="search">
       <label class="search-label" for="header-document-search">Search agents and documents</label>
@@ -39,7 +39,7 @@
         {% if page.path contains 'Topic-Labs' %}
           {% if page.url contains 'Topic-Labs' %}
           <span class="breadcrumb-divider" aria-hidden="true">›</span>
-          <a href="{{ '/Topic-Labs/' | relative_url }}">All Markdown Documents</a>
+          <a href="{{ '/Topic-Labs/' | relative_url }}">Topic Labs</a>
           {% endif %}
         {% endif %}
       </nav>
