@@ -46,6 +46,7 @@
       {% endif %}
       {% assign doc_base_name = doc_parts | last %}
       {% if doc_base_name == 'README.md' %}
+        {% if page.path contains 'Topic-Labs' %}
         {% assign folder_prefix = doc_dir | append: '/' %}
         {% capture sub_items %}
           {% for p in site.pages %}
@@ -63,11 +64,10 @@
                 {% if rel != pdir %}{% assign is_child = true %}{% endif %}
               {% endif %}
               {% if is_child %}
-                {% unless rel contains '/' %}
-                  {% if rel != '' %}
-                    <li><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
-                  {% endif %}
-                {% endunless %}
+                {% if rel != '' %}
+                  {% assign depth = rel | split: '/' | size | minus: 1 %}
+                  <li style="margin-left: {{ depth }}em"><a href="{{ p.url | relative_url }}">{{ p.title | default: p.name }}</a></li>
+                {% endif %}
               {% endif %}
             {% endif %}
           {% endfor %}
@@ -93,6 +93,7 @@
           <ul>{{ doc_items }}</ul>
           {% endif %}
         </div>
+        {% endif %}
         {% endif %}
       {% endif %}
       {{ content }}
