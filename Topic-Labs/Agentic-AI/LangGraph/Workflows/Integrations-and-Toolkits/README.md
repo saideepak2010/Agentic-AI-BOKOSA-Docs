@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - Integrations and Toolkits
 
+## Documents
+
+- [LangGraph Workflows - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Workflows - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Workflows - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Workflows - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 Assign model/MCP/A2A/RAG/database/toolkit revisions to nodes. Store credential, risk, timeout, retry and idempotency policy.
 

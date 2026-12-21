@@ -5,7 +5,22 @@ parent: /Topic-Labs/Agentic-AI/
 ---
 # LangGraph Framework Labs
 
+## Subfolders
+
+- [LangGraph Normal Agent Labs](Normal-Agent/README.md)
+- [LangGraph Overview Labs](Overview/README.md)
+- [LangGraph RAG Agent Labs](RAG-Agent/README.md)
+- [LangGraph Team Labs](Teams/README.md)
+- [LangGraph Workflow Labs](Workflows/README.md)
+
 Complete these labs after Python, FastAPI/Pydantic, LLM fundamentals and prompt engineering.
+
+## Documents
+
+- [LangGraph Topic Lab Overview- Architecture](01-Architecture.md)
+- [LangGraph Topic Lab Overview- Pattern Selection](02-Pattern-Selection.md)
+- [LangGraph Topic Lab Overview- Enterprise Controls](03-Enterprise-Controls.md)
+- [LangGraph Topic Lab Overview- Acceptance](04-Acceptance.md)
 
 ## Learning order
 

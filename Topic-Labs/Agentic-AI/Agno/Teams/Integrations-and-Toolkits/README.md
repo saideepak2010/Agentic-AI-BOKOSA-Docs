@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - Integrations and Toolkits
 
+## Documents
+
+- [Agno Teams - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Teams - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Teams - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Teams - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Assign toolkit IDs and versions to individual team member roles. Store credential, risk, retry, timeout and approval metadata.

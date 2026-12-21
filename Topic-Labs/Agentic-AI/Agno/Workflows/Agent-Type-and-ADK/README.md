@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Workflows/
 ---
 # Agno Workflow - Agent Type and ADK Mapping
 
+## Documents
+
+- [Agno Workflows - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Workflows - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Workflows - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Workflows - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 A workflow defines deterministic step order. ADK-style agents may be steps, but the workflow is the authority for routing, retry, approval and side effects.
 
 ## Agent type

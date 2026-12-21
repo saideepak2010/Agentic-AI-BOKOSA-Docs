@@ -5,6 +5,24 @@ parent: /Topic-Labs/Agentic-AI/Agno/
 ---
 # Agno Workflow Labs
 
+## Subfolders
+
+- [Agno Workflow - A2A](A2A/README.md)
+- [Agno Workflow - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
+- [Agno Workflow - Databases](Databases/README.md)
+- [Agno Workflow - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
+- [Agno Workflow - External Sources](External-Sources/README.md)
+- [Agno Workflow - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
+- [Agno Workflow - MCP](MCP/README.md)
+- [Agno Workflow - Memory and Persona](Memory-and-Persona/README.md)
+- [Agno Workflow - Observability and Reliability](Observability-and-Reliability/README.md)
+- [Agno Workflow - RBAC and Identity](RBAC-and-Identity/README.md)
+- [Agno Workflow - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
+
+## Documents
+
+- [Agno Workflow - Detailed Configuration Matrix](Configuration-Matrix.md)
+
 ## Learning order
 
 1. Team vs workflow.

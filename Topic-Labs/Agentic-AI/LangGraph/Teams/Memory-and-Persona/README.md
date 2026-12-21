@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - Memory and Persona
 
+## Documents
+
+- [LangGraph Teams - Memory and Persona- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Teams - Memory and Persona- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Teams - Memory and Persona- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Teams - Memory and Persona- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Assign persona/goals/skills to member subgraphs. Use private member memory and approved shared Store namespaces separately.

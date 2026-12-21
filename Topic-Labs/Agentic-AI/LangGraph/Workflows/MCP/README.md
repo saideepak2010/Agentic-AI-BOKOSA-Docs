@@ -5,6 +5,14 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - MCP
 
+## Documents
+
+- [MCP Concepts and Architecture](01-MCP-Concepts.md)
+- [Building an MCP Server](02-Building-an-MCP-Server.md)
+- [Consuming MCP Tools](03-Consuming-MCP-Tools.md)
+- [MCP Authentication and Authorization](04-MCP-Authentication-and-Authorization.md)
+- [MCP Lifecycle and Paused Runs](05-MCP-Lifecycle-and-Paused-Runs.md)
+
 ## Detailed implementation
 Register MCP server/tool in workflow spec. MCP discovery is not authorization.
 

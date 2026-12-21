@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - External Sources
 
+## Documents
+
+- [Agno Teams - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Teams - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Teams - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Teams - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Assign SharePoint, Git and Azure sources to named team roles with least-privilege identities and source ACL.

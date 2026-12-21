@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - Workspace and Lifecycle
 
+## Documents
+
+- [LangGraph Workflows - Workspace and Lifecycle- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Workflows - Workspace and Lifecycle- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Workflows - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Workflows - Workspace and Lifecycle- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Steps
 1. Version workflow graph/spec and node revisions.
 2. Bind MCP/A2A/databases/tools/checkpointer state.

@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Databases
 
+## Documents
+
+- [LangGraph Normal-Agent - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Normal-Agent - Databases- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Normal-Agent - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Normal-Agent - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Steps
 1. Configure PostgreSQL checkpointer for production threads.
 2. Configure Store for approved cross-thread facts.

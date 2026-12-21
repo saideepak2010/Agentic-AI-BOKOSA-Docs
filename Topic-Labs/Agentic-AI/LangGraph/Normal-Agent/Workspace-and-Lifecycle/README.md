@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Workspace and Lifecycle
 
+## Documents
+
+- [LangGraph Normal-Agent - Workspace and Lifecycle- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Normal-Agent - Workspace and Lifecycle- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Normal-Agent - Workspace and Lifecycle- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Normal-Agent - Workspace and Lifecycle- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Steps
 1. Store graph spec and StateGraph schema revision.
 2. Validate tool, MCP/A2A, database and checkpointer refs.

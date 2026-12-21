@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - Agent Type and ADK Mapping
 
+## Documents
+
+- [LangGraph Normal-Agent - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Normal-Agent - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Normal-Agent - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Normal-Agent - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Agent type
 
 This is a **normal LangGraph agent**: one StateGraph, typed state, explicit nodes and one response.

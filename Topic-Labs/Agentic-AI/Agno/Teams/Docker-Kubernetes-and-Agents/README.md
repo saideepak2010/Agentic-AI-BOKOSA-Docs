@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - Docker and Kubernetes
 
+## Documents
+
+- [Agno Teams - Docker Kubernetes and Agents- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Teams - Docker Kubernetes and Agents- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Teams - Docker Kubernetes and Agents- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Teams - Docker Kubernetes and Agents- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Steps
 1. Deploy Team/AgentOS runtime and workers separately.
 2. Define resource limits per member workload if isolated.

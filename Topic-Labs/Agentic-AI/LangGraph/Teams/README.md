@@ -5,6 +5,24 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/
 ---
 # LangGraph Team Labs
 
+## Subfolders
+
+- [LangGraph Team - A2A](A2A/README.md)
+- [LangGraph Team - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
+- [LangGraph Team - Databases](Databases/README.md)
+- [LangGraph Team - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
+- [LangGraph Team - External Sources](External-Sources/README.md)
+- [LangGraph Team - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
+- [LangGraph Team - MCP](MCP/README.md)
+- [LangGraph Team - Memory and Persona](Memory-and-Persona/README.md)
+- [LangGraph Team - Observability and Reliability](Observability-and-Reliability/README.md)
+- [LangGraph Team - RBAC and Identity](RBAC-and-Identity/README.md)
+- [LangGraph Team - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
+
+## Documents
+
+- [LangGraph Team - Detailed Configuration Matrix](Configuration-Matrix.md)
+
 ## Learning order
 
 1. Team roles.

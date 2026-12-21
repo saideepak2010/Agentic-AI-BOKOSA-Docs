@@ -5,6 +5,25 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/
 ---
 # LangGraph Workflow Labs
 
+## Subfolders
+
+- [LangGraph Workflow - A2A](A2A/README.md)
+- [LangGraph Workflow - Agent Type and ADK Mapping](Agent-Type-and-ADK/README.md)
+- [LangGraph Workflow - Databases](Databases/README.md)
+- [LangGraph Workflow - Docker and Kubernetes](Docker-Kubernetes-and-Agents/README.md)
+- [LangGraph Workflow - External Sources](External-Sources/README.md)
+- [LangGraph Workflow - Integrations and Toolkits](Integrations-and-Toolkits/README.md)
+- [LangGraph Workflow - MCP](MCP/README.md)
+- [LangGraph Workflow - Memory and Persona](Memory-and-Persona/README.md)
+- [LangGraph Workflow - Observability and Reliability](Observability-and-Reliability/README.md)
+- [LangGraph Workflow - RBAC and Identity](RBAC-and-Identity/README.md)
+- [LangGraph Workflow - Workspace and Lifecycle](Workspace-and-Lifecycle/README.md)
+
+## Documents
+
+- [LangGraph Conditional Edges](03-Conditional-Edges.md)
+- [LangGraph Workflow - Detailed Configuration Matrix](Configuration-Matrix.md)
+
 ## Learning order
 
 1. Team vs workflow.

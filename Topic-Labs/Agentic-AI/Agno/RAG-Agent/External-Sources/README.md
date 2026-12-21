@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/RAG-Agent/
 ---
 # Agno RAG Agent - External Sources
 
+## Documents
+
+- [Agno RAG-Agent - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno RAG-Agent - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno RAG-Agent - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno RAG-Agent - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## SharePoint
 Bind delegated/read-only identities, approved sites/libraries and document ACL metadata. Preserve source, owner, page/section and content hash.
 

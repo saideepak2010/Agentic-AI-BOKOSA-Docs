@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - Observability and Reliability
 
+## Documents
+
+- [Agno Teams - Observability and Reliability- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Teams - Observability and Reliability- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Teams - Observability and Reliability- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Teams - Observability and Reliability- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Trace model
 
 Create one team run trace and child spans for member runs, routing/delegation, MCP/A2A calls, tools and HITL decisions. Record team revision and each member revision.

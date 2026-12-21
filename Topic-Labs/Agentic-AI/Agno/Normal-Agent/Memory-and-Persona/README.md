@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Memory and Persona
 
+## Documents
+
+- [Agno Normal-Agent - Memory and Persona- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Normal-Agent - Memory and Persona- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Normal-Agent - Memory and Persona- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Normal-Agent - Memory and Persona- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Learning objective
 Configure stable persona, goals and skills without allowing memory to widen authorization.
 

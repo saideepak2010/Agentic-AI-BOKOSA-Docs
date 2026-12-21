@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Normal-Agent/
 ---
 # LangGraph Normal Agent - External Sources
 
+## Documents
+
+- [LangGraph Normal-Agent - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Normal-Agent - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Normal-Agent - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Normal-Agent - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 Add dedicated retrieval nodes for SharePoint, Git and Azure. Preserve tenant/workspace/source/ACL metadata and content hash in graph state.
 

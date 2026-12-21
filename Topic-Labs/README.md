@@ -5,6 +5,11 @@ parent: /
 ---
 # Agentic AI Topic Labs
 
+## Subfolders
+
+- [Agentic AI Framework Labs](Agentic-AI/README.md)
+- [Python Topic Labs](Python/README.md)
+
 - [Back to workspace README](../README.md)
 - [Topic Labs PDF index](../Topic-Labs-Index.pdf)
 - [84-Day learning planner](../Agentic-AI-Learning-Planner.html)
@@ -18,6 +23,12 @@ Topic Labs
   Python
   Agentic-AI
 ```
+
+## Documents
+
+- [Implemented Agentic AI Learning Path](IMPLEMENTATION-PLAN.md)
+- [Agentic AI Topic Labs](README1.md)
+- [GitHub Pages- Markdown Publishing and Automatic Deployment](Topic-Labs-GitHub-Pages-Setup.md)
 
 ## Python track
 

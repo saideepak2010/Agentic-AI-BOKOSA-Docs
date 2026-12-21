@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - Databases
 
+## Documents
+
+- [LangGraph Workflows - Databases- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Workflows - Databases- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Workflows - Databases- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Workflows - Databases- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Steps
 1. Bind PostgreSQL checkpointer to workflow threads.
 2. Bind Store to approved shared workflow facts.

@@ -5,7 +5,22 @@ parent: /Topic-Labs/Agentic-AI/
 ---
 # Agno Framework Labs
 
+## Subfolders
+
+- [Agno Normal Agent Labs](Normal-Agent/README.md)
+- [Agno Overview Labs](Overview/README.md)
+- [Agno RAG Agent Labs](RAG-Agent/README.md)
+- [Agno Team Labs](Teams/README.md)
+- [Agno Workflow Labs](Workflows/README.md)
+
 Complete these labs after Python, FastAPI/Pydantic, LLM fundamentals and prompt engineering.
+
+## Documents
+
+- [Agno Topic Lab Overview- Architecture](01-Architecture.md)
+- [Agno Topic Lab Overview- Pattern Selection](02-Pattern-Selection.md)
+- [Agno Topic Lab Overview- Enterprise Controls](03-Enterprise-Controls.md)
+- [Agno Topic Lab Overview- Acceptance](04-Acceptance.md)
 
 ## Learning order
 

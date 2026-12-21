@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - Integrations and Toolkits
 
+## Documents
+
+- [Agno Normal-Agent - Integrations and Toolkits- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Normal-Agent - Integrations and Toolkits- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Normal-Agent - Integrations and Toolkits- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Normal-Agent - Integrations and Toolkits- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Learning objective
 Attach only reviewed model, retrieval and external toolkits to an Agno normal agent.
 

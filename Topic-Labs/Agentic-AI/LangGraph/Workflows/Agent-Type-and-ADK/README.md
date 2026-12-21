@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Workflows/
 ---
 # LangGraph Workflow - Agent Type and ADK Mapping
 
+## Documents
+
+- [LangGraph Workflows - Agent Type and ADK- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Workflows - Agent Type and ADK- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Workflows - Agent Type and ADK- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Workflows - Agent Type and ADK- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Agent type
 This is a **workflow** with explicit nodes, conditional edges and interrupt/HITL gates.
 

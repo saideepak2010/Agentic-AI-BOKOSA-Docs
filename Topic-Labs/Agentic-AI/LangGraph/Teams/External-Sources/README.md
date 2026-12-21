@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - External Sources
 
+## Documents
+
+- [LangGraph Teams - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Teams - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Teams - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Teams - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Assign SharePoint, Git and Azure sources to specific member subgraphs. Apply source ACL before retrieval and again before merge.

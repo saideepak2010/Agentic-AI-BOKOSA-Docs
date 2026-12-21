@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/Teams/
 ---
 # LangGraph Team - RBAC and Identity
 
+## Documents
+
+- [LangGraph Teams - RBAC and Identity- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph Teams - RBAC and Identity- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph Teams - RBAC and Identity- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph Teams - RBAC and Identity- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Resolve original caller/workspace role before supervisor execution and recheck member/tool permission inside subgraphs.

@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/Agno/Normal-Agent/
 ---
 # Agno Normal Agent - External Sources
 
+## Documents
+
+- [Agno Normal-Agent - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [Agno Normal-Agent - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [Agno Normal-Agent - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [Agno Normal-Agent - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Learning objective
 
 Configure SharePoint, Git and Azure sources with tenant identity, source ACLs and evidence provenance for a normal Agno agent.

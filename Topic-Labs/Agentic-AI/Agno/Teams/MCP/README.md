@@ -5,6 +5,14 @@ parent: /Topic-Labs/Agentic-AI/Agno/Teams/
 ---
 # Agno Team - MCP
 
+## Documents
+
+- [MCP Concepts and Architecture](01-MCP-Concepts.md)
+- [Building an MCP Server](02-Building-an-MCP-Server.md)
+- [Consuming MCP Tools](03-Consuming-MCP-Tools.md)
+- [MCP Authentication and Authorization](04-MCP-Authentication-and-Authorization.md)
+- [MCP Lifecycle and Paused Runs](05-MCP-Lifecycle-and-Paused-Runs.md)
+
 ## Detailed implementation
 
 Register MCP servers per team/workspace/environment and assign approved tools to member roles. Discovery is not authorization.

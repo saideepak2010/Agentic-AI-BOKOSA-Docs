@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - Memory and Persona
 
+## Documents
+
+- [LangGraph RAG-Agent - Memory and Persona- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph RAG-Agent - Memory and Persona- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph RAG-Agent - Memory and Persona- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph RAG-Agent - Memory and Persona- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## Detailed implementation
 
 Use persona to make output evidence-led and concise. Use checkpointer thread state and Store for approved cross-thread facts only.

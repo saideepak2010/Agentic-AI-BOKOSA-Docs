@@ -5,6 +5,13 @@ parent: /Topic-Labs/Agentic-AI/LangGraph/RAG-Agent/
 ---
 # LangGraph RAG Agent - External Sources
 
+## Documents
+
+- [LangGraph RAG-Agent - External Sources- Architecture and Boundaries](01-Architecture-and-Boundaries.md)
+- [LangGraph RAG-Agent - External Sources- Implementation Playbook](02-Implementation-Playbook.md)
+- [LangGraph RAG-Agent - External Sources- Azure, SharePoint, Git, and External Systems](03-Enterprise-Integrations.md)
+- [LangGraph RAG-Agent - External Sources- Testing, Observability, and Operations](04-Testing-Observability-and-Operations.md)
+
 ## SharePoint
 Use a retrieval node with site/library/tenant allowlist, OBO or managed identity and document ACL metadata.
 
