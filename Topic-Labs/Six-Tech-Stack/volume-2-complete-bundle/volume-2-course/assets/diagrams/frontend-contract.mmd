@@ -1,0 +1,5 @@
+flowchart LR
+  React[React Storefront] -->|Shared DTO| API[Backend REST API]
+  Angular[Angular Ops Portal] -->|Shared DTO| API
+  API -->|401/403/404/409| React
+  API -->|401/403/404/409| Angular

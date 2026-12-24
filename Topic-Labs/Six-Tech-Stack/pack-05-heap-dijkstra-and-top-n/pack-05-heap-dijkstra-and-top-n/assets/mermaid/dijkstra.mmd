@@ -1,0 +1,8 @@
+flowchart LR
+  Init["dist[start] = 0; pq.push(0, start)"] --> Pop["(d, u) = pq.pop_min()"]
+  Pop --> Stale{"d > dist[u]?"}
+  Stale -->|Yes| Pop
+  Stale -->|No| Relax["For (v, w): if d+w < dist[v] update & push"]
+  Relax --> Done{"pq empty?"}
+  Done -->|No| Pop
+  Done -->|Yes| Out["Return dist map"]

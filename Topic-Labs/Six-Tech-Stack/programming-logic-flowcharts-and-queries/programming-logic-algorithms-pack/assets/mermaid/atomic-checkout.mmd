@@ -1,0 +1,10 @@
+flowchart TD
+  Req["POST /api/orders + Idempotency-Key"] --> Val{"qty > 0?"}
+  Val -->|No| E400["Return 400 Bad Request"]
+  Val -->|Yes| TX["BEGIN TRANSACTION"]
+  TX --> Idemp{"Key already exists?"}
+  Idemp -->|Yes| Replay["Return existing order"]
+  Idemp -->|No| Upd["Atomic UPDATE stock = stock - qty WHERE stock >= qty"]
+  Upd --> Rows{"1 row updated?"}
+  Rows -->|No| RB["ROLLBACK -> 409 Conflict"]
+  Rows -->|Yes| Ins["INSERT order with DB unit_price -> COMMIT (201)"]

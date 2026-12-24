@@ -1,0 +1,5 @@
+flowchart LR
+  Key["tenantId"] --> Hash["SHA-256 -> uint32"]
+  Hash --> Ring["Sorted Virtual Node Ring"]
+  Ring --> Lookup["Upper-bound binary search"]
+  Lookup --> Node["Target Node / Shard"]

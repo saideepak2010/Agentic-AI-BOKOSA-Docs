@@ -1,0 +1,5 @@
+flowchart LR
+  OLTP["Partitioned / Sharded DB"] --> Log["WAL / Binlog / Change Stream"]
+  Log --> Bus["Kafka / Event Hub"]
+  Bus --> SF["Snowflake Warehouse"]
+  Bus --> Cache["Redis / Search Index"]

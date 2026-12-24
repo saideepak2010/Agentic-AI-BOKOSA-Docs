@@ -1,0 +1,4 @@
+flowchart TD
+  A["100 Parcels: List Scan O(n)"] --> B["100,000 Parcels: Latency Spike"]
+  B --> C["HashMap / Index O(1)"]
+  C --> D["Atomic DB Ledger + Unique Idempotency Key"]

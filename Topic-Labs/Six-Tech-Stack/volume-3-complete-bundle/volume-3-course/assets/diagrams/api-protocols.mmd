@@ -1,0 +1,5 @@
+flowchart TD
+  Client[React / Angular] -->|REST JSON| GW[API Gateway]
+  Client -->|SSE / WebSocket| Stream[Live Order Stream]
+  GW -->|GraphQL BFF| Agg[Aggregator Service]
+  GW -->|gRPC HTTP/2| Int[Internal Microservices]

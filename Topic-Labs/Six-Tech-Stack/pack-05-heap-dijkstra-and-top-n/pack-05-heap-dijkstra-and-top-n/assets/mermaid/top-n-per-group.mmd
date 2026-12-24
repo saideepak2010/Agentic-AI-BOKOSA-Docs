@@ -1,0 +1,4 @@
+flowchart LR
+  Part["PARTITION BY product_id"] --> RN["ROW_NUMBER() OVER (ORDER BY revenue DESC)"]
+  RN --> Filter["Filter rn <= 3 (CTE or QUALIFY)"]
+  Filter --> Out["Top 3 orders per product"]

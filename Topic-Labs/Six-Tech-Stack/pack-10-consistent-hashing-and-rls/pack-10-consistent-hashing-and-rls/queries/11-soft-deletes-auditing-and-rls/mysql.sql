@@ -1,0 +1,12 @@
+ALTER TABLE orders
+    ADD COLUMN tenant_id BIGINT NOT NULL DEFAULT 1,
+    ADD COLUMN deleted_at TIMESTAMP NULL;
+
+CREATE TABLE audit_log (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    entity_name VARCHAR(64) NOT NULL,
+    entity_id BIGINT NOT NULL,
+    action VARCHAR(32) NOT NULL,
+    actor_id VARCHAR(128) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,5 @@
+flowchart LR
+  Git[GitHub Repo] --> GHA[GitHub Actions CI]
+  GHA --> Reg[Container Registry]
+  Git --> Argo[Argo CD Controller]
+  Argo --> K8s[Cloud Kubernetes]

@@ -1,0 +1,4 @@
+flowchart LR
+  Part["PARTITION BY product_id"] --> Ord["ORDER BY created_at, id"]
+  Ord --> Frame["ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW"]
+  Frame --> Out["SUM() OVER (...) running_total"]

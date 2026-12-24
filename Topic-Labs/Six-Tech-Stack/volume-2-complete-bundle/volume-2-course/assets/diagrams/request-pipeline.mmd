@@ -1,0 +1,11 @@
+sequenceDiagram
+  autonumber
+  participant FE as React / Angular
+  participant GW as Gateway / Auth
+  participant API as Controller / Service
+  participant DB as Repository / DB
+  FE->>GW: POST /api/orders + Idempotency-Key
+  GW->>API: Verified claims + X-Correlation-Id
+  API->>DB: Atomic stock check + order insert
+  DB-->>API: 201 Created / 409 Conflict
+  API-->>FE: JSON DTO / ProblemDetails

@@ -1,0 +1,6 @@
+flowchart LR
+  Init["winSum = sum(arr[0..k-1])"] --> Slide["winSum += arr[i] - arr[i-k]"]
+  Slide --> Best["maxSum = max(maxSum, winSum)"]
+  Best --> Done{"i == n - 1?"}
+  Done -->|No| Slide
+  Done -->|Yes| Out["Return maxSum"]

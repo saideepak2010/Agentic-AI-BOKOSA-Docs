@@ -1,0 +1,6 @@
+flowchart LR
+  Ins["Insert SKU chars"] --> Walk["Walk prefix p[0..m-1]"]
+  Walk --> Found{"Node exists?"}
+  Found -->|No| Empty["Return []"]
+  Found -->|Yes| DFS["DFS subtree for is_end"]
+  DFS --> Out["Return top K matches"]

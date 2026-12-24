@@ -1,0 +1,8 @@
+flowchart LR
+  Start["seen = {}, i = 0"] --> Calc["need = target - weights[i]"]
+  Calc --> Check{"need in seen?"}
+  Check -->|Yes| Found["Return (seen[need], i)"]
+  Check -->|No| Store["seen[weights[i]] = i; i++"]
+  Store --> Loop{"i < n?"}
+  Loop -->|Yes| Calc
+  Loop -->|No| End["Return null / None"]

@@ -1,0 +1,10 @@
+flowchart LR
+  Init["lo = 0, hi = n - 1"] --> Cond{"lo <= hi?"}
+  Cond -->|No| NF["Return -1"]
+  Cond -->|Yes| Mid["mid = lo + (hi - lo) / 2"]
+  Mid --> Cmp{"arr[mid] == target?"}
+  Cmp -->|Yes| Hit["Return mid"]
+  Cmp -->|Less| Right["lo = mid + 1"]
+  Cmp -->|Greater| Left["hi = mid - 1"]
+  Right --> Cond
+  Left --> Cond

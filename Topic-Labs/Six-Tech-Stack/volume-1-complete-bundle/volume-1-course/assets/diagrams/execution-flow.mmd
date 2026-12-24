@@ -1,0 +1,5 @@
+flowchart LR
+  Source["Source (.cs / .java / .py / .ts)"] --> Compile["Compiler / Transpiler"]
+  Compile --> Bytecode["IL / JVM Bytecode / Python / JS"]
+  Bytecode --> Runtime["CLR / JVM / CPython / V8"]
+  Runtime --> Memory["Stack & Heap RAM"]

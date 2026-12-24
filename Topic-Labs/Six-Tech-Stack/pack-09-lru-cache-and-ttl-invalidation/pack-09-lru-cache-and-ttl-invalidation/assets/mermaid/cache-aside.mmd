@@ -1,0 +1,6 @@
+flowchart LR
+  Client["API Request"] --> Cache{"Redis Hit?"}
+  Cache -->|Yes| Ret["Return cached DTO"]
+  Cache -->|No| DB["Query Database"]
+  DB --> Set["SET key val EX 300"]
+  Set --> Ret

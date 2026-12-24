@@ -1,0 +1,4 @@
+flowchart LR
+  Query["User Search Term"] --> Norm["Tokenize & Normalize"]
+  Norm --> Index["Inverted / GIN / Trigram / Search Index"]
+  Index --> Rank["Relevance Ranking & Limit"]

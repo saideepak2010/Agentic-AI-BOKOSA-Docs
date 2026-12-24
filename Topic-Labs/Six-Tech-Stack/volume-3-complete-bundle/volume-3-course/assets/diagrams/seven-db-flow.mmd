@@ -1,0 +1,5 @@
+flowchart LR
+  API[Backend Services] -->|OLTP TX| PG[(PostgreSQL / MySQL / SQL Server / Oracle)]
+  API -->|Flexible Docs| MG[(MongoDB)]
+  API -->|Live Sync| FB[(Firebase Firestore)]
+  PG -->|CDC / ELT| SF[(Snowflake Warehouse)]

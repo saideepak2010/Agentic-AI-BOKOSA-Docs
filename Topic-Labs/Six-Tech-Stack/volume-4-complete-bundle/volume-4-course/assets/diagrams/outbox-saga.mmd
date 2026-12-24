@@ -1,0 +1,6 @@
+flowchart LR
+  Svc[Order Service] --> DB[(Orders + Outbox TX)]
+  DB --> Relay[Outbox Relay]
+  Relay --> MQ[Message Broker]
+  MQ --> Pay[Payment Consumer]
+  MQ --> Inv[Inventory Consumer]

@@ -1,0 +1,4 @@
+flowchart LR
+  JWT["Verified JWT (tenant_id)"] --> DB["Session / Policy Filter"]
+  DB --> Soft["Filter deleted_at IS NULL"]
+  Soft --> Audit["Write Immutable Audit Record"]

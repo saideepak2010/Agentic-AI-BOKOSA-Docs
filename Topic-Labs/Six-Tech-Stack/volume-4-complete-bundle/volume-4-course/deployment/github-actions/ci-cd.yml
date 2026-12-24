@@ -1,0 +1,11 @@
+name: CI/CD
+on:
+  push:
+    branches: [main]
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build container image
+        run: docker build -f deployment/docker/Dockerfile.dotnet -t ghcr.io/example/order-service:${{ github.sha }} .

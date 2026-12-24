@@ -1,0 +1,9 @@
+flowchart LR
+  Start["visited = {start}"] --> Q["BFS: Queue (FIFO)"]
+  Start --> S["DFS: Stack (LIFO)"]
+  Q --> Pop["Pop node u, visit neighbors"]
+  S --> Pop
+  Pop --> Add["Mark unvisited neighbor v & push"]
+  Add --> Done{"Frontier empty?"}
+  Done -->|No| Pop
+  Done -->|Yes| End["Return traversal order"]

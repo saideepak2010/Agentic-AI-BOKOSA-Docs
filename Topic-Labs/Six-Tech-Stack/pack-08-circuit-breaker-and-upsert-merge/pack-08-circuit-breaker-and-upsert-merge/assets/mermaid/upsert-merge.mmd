@@ -1,0 +1,4 @@
+flowchart LR
+  Input["Incoming Product Sync"] --> Match{"Key Exists?"}
+  Match -->|Yes| Update["UPDATE name, price, stock"]
+  Match -->|No| Insert["INSERT new row / doc"]

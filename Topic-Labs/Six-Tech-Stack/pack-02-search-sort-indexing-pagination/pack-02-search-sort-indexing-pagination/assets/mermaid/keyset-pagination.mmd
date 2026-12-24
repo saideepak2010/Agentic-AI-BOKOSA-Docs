@@ -1,0 +1,4 @@
+flowchart LR
+  Req["GET /api/orders?limit=20&cursor=..."] --> Idx["Composite Index (created_at DESC, id DESC)"]
+  Idx --> Seek["WHERE (created_at, id) < (cursor_ts, cursor_id)"]
+  Seek --> Res["Return 20 rows + nextCursor"]

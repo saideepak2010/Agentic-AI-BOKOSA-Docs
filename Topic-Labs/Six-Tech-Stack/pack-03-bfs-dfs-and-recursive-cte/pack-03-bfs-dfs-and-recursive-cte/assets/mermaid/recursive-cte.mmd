@@ -1,0 +1,5 @@
+flowchart LR
+  Anchor["Anchor: parent_id IS NULL"] --> Union["UNION ALL"]
+  Union --> Rec["Recursive: child.parent_id = tree.id"]
+  Rec --> Guard["Stop when no rows / depth limit"]
+  Guard --> Out["Return full hub hierarchy"]

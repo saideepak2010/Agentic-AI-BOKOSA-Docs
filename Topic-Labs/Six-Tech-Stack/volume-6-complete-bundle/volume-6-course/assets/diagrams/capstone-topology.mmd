@@ -1,0 +1,7 @@
+flowchart LR
+  React[React UI] --> GW[API Gateway]
+  Angular[Angular Ops UI] --> GW
+  GW --> Svc[.NET 10 | Java | FastAPI | Node.js]
+  Svc --> OLTP[(PostgreSQL / MySQL / SQL Server / Oracle)]
+  Svc --> Doc[(MongoDB / Firebase)]
+  OLTP -->|CDC| DW[(Snowflake)]

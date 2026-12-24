@@ -1,0 +1,8 @@
+flowchart LR
+  Get["GET(key)"] --> Hit{"In HashMap?"}
+  Hit -->|Yes| Move["Move node to HEAD (MRU) & return val"]
+  Hit -->|No| Miss["Return null / None (-1)"]
+  Put["PUT(key, val)"] --> Ins["Insert/Update at HEAD"]
+  Ins --> Cap{"size > capacity?"}
+  Cap -->|Yes| Evict["Evict TAIL (LRU)"]
+  Cap -->|No| Done["Done O(1)"]
