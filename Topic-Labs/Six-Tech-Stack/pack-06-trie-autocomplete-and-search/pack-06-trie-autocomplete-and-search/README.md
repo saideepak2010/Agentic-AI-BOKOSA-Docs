@@ -1,8 +1,18 @@
 # Logic, Flowcharts & Queries Pack 06 — Trie Autocomplete & Full-Text/Fuzzy Search
 
-- `pdf/pack-06-trie-autocomplete-and-search.pdf`
-- `markdown/guide.md`
-- `assets/flowcharts/` (`fc-11-trie-autocomplete.png`, `fc-12-full-text-search.png`)
-- `assets/mermaid/` (`trie-autocomplete.mmd`, `full-text-search.mmd`)
-- `programs/08-trie-autocomplete/` (`.NET`, `Java`, `Python`, `Node.js/TS`, `React`, `Angular`)
-- `queries/07-full-text-and-fuzzy-search/` (`PostgreSQL`, `SQL Server`, `MySQL`, `Oracle`, `Snowflake`, `MongoDB`, `Firebase`)
+## Contents
+
+- [pack-06-trie-autocomplete-and-search.pdf](pdf/pack-06-trie-autocomplete-and-search.pdf)
+- [guide.md](markdown/guide.md)
+
+## Folders
+
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [programs/](programs/)
+  - [08-trie-autocomplete/](programs/08-trie-autocomplete/)
+- [queries/](queries/)
+  - [07-full-text-and-fuzzy-search/](queries/07-full-text-and-fuzzy-search/)
+- [assets/](assets/)
+  - [flowcharts/](assets/flowcharts/)
+  - [mermaid/](assets/mermaid/)

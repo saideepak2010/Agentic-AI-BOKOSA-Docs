@@ -1,8 +1,18 @@
 # Logic, Flowcharts & Queries Pack 03 — BFS/DFS Graph Traversal & Recursive Tree/CTE Queries
 
-- `pdf/pack-03-bfs-dfs-and-recursive-cte.pdf`
-- `markdown/guide.md`
-- `assets/flowcharts/` (`fc-05-bfs-dfs.png`, `fc-06-recursive-cte.png`)
-- `assets/mermaid/` (`bfs-dfs.mmd`, `recursive-cte.mmd`)
-- `programs/05-graph-bfs-dfs/` (`.NET`, `Java`, `Python`, `Node.js/TS`, `React`, `Angular`)
-- `queries/04-recursive-tree-and-hierarchy/` (`PostgreSQL`, `SQL Server`, `MySQL`, `Oracle`, `Snowflake`, `MongoDB`, `Firebase`)
+## Contents
+
+- [pack-03-bfs-dfs-and-recursive-cte.pdf](pdf/pack-03-bfs-dfs-and-recursive-cte.pdf)
+- [guide.md](markdown/guide.md)
+
+## Folders
+
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [programs/](programs/)
+  - [05-graph-bfs-dfs/](programs/05-graph-bfs-dfs/)
+- [queries/](queries/)
+  - [04-recursive-tree-and-hierarchy/](queries/04-recursive-tree-and-hierarchy/)
+- [assets/](assets/)
+  - [flowcharts/](assets/flowcharts/)
+  - [mermaid/](assets/mermaid/)

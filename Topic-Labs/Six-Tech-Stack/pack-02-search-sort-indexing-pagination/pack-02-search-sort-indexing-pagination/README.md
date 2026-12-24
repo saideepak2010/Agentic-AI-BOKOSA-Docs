@@ -1,9 +1,19 @@
 # Logic, Flowcharts & Queries Pack 02 — Binary Search, Merge Sort, Indexing & Keyset Pagination
 
-- `pdf/pack-02-search-sort-indexing-pagination.pdf`
-- `markdown/guide.md`
-- `assets/flowcharts/` (`fc-03-binary-search.png`, `fc-04-keyset-pagination.png`)
-- `assets/mermaid/` (`binary-search.mmd`, `keyset-pagination.mmd`)
-- `programs/03-binary-search/` (`.NET`, `Java`, `Python`, `Node.js/TS`, `React`, `Angular`)
-- `programs/04-merge-sort/` (`Python`, `Node.js/TS`)
-- `queries/03-pagination-and-indexing/` (`PostgreSQL`, `SQL Server`, `MySQL`, `Oracle`, `Snowflake`, `MongoDB`, `Firebase`)
+## Contents
+
+- [pack-02-search-sort-indexing-pagination.pdf](pdf/pack-02-search-sort-indexing-pagination.pdf)
+- [guide.md](markdown/guide.md)
+
+## Folders
+
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [programs/](programs/)
+  - [03-binary-search/](programs/03-binary-search/)
+  - [04-merge-sort/](programs/04-merge-sort/)
+- [queries/](queries/)
+  - [03-pagination-and-indexing/](queries/03-pagination-and-indexing/)
+- [assets/](assets/)
+  - [flowcharts/](assets/flowcharts/)
+  - [mermaid/](assets/mermaid/)

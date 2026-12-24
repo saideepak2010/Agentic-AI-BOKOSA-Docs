@@ -2,9 +2,22 @@
 
 This ZIP bundle contains **PDF, Markdown, visual assets (PNG + Mermaid), and 6-stack code**.
 
-## Folder Structure
-- `pdf/volume-1-foundations-to-concurrency.pdf` — Complete compiled PDF with diagrams, tables, and code.
-- `markdown/volume-1-foundations-to-concurrency.md` — Full Volume 1 Markdown source.
-- `assets/illustrations/` — Rendered PNG diagrams (`fig-01-execution-flow.png`, `fig-02-digital-city-scale.png`).
-- `assets/diagrams/` — Editable Mermaid sources (`execution-flow.mmd`, `digital-city-scale.mmd`).
-- `code/` — Executable starter implementations for `.NET 10 / C# 14`, `Java 25`, `Python`, `Node.js / TypeScript`, `React`, and `Angular`.
+## Contents
+
+- [volume-1-foundations-to-concurrency.pdf](pdf/volume-1-foundations-to-concurrency.pdf)
+- [volume-1-foundations-to-concurrency.md](markdown/volume-1-foundations-to-concurrency.md)
+
+## Folders
+
+- [code/](code/)
+  - [angular/](code/angular/)
+  - [dotnet/](code/dotnet/)
+  - [java/](code/java/)
+  - [nodejs/](code/nodejs/)
+  - [python/](code/python/)
+  - [react/](code/react/)
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [assets/](assets/)
+  - [diagrams/](assets/diagrams/)
+  - [illustrations/](assets/illustrations/)

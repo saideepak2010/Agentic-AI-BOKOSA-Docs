@@ -2,8 +2,22 @@
 
 Bundled archive containing **PDF, Markdown, visual assets (PNG + Mermaid), and 6-stack code**.
 
-- `pdf/volume-2-frontend-and-backend.pdf`
-- `markdown/volume-2-frontend-and-backend.md`
-- `assets/illustrations/` (`fig-01-request-lifecycle.png`, `fig-02-frontend-backend-split.png`)
-- `assets/diagrams/` (`request-pipeline.mmd`, `frontend-contract.mmd`)
-- `code/` (`dotnet`, `java`, `python`, `nodejs`, `react`, `angular`)
+## Contents
+
+- [volume-2-frontend-and-backend.pdf](pdf/volume-2-frontend-and-backend.pdf)
+- [volume-2-frontend-and-backend.md](markdown/volume-2-frontend-and-backend.md)
+
+## Folders
+
+- [code/](code/)
+  - [angular/](code/angular/)
+  - [dotnet/](code/dotnet/)
+  - [java/](code/java/)
+  - [nodejs/](code/nodejs/)
+  - [python/](code/python/)
+  - [react/](code/react/)
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [assets/](assets/)
+  - [diagrams/](assets/diagrams/)
+  - [illustrations/](assets/illustrations/)

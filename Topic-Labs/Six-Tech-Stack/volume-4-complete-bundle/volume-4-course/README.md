@@ -2,14 +2,27 @@
 
 Bundled archive containing **PDF, Markdown, visual assets (PNG + Mermaid), and production deployment manifests**.
 
-## Folder Structure
-- `pdf/volume-4-architecture-cloud-gitops.pdf`
-- `markdown/volume-4-architecture-cloud-gitops.md`
-- `assets/illustrations/` (`fig-01-outbox-saga.png`, `fig-02-gitops-pipeline.png`)
-- `assets/diagrams/` (`outbox-saga.mmd`, `gitops-flow.mmd`)
-- `deployment/docker/` (`Dockerfile.dotnet`, `docker-compose.yml`)
-- `deployment/kubernetes/` (`deployment.yaml`, `service.yaml`, `hpa.yaml`)
-- `deployment/helm/order-service/` (`Chart.yaml`, `values.yaml`, `templates/deployment.yaml`)
-- `deployment/terraform/` (`main.tf`)
-- `deployment/github-actions/` (`ci-cd.yml`)
-- `deployment/argocd/` (`application.yaml`)
+## Contents
+
+- [volume-4-architecture-cloud-gitops.pdf](pdf/volume-4-architecture-cloud-gitops.pdf)
+- [volume-4-architecture-cloud-gitops.md](markdown/volume-4-architecture-cloud-gitops.md)
+
+## Folders
+
+- [code/](code/)
+  - [dotnet/](code/dotnet/)
+  - [java/](code/java/)
+  - [nodejs/](code/nodejs/)
+  - [python/](code/python/)
+- [deployment/](deployment/)
+  - [argocd/](deployment/argocd/)
+  - [docker/](deployment/docker/)
+  - [github-actions/](deployment/github-actions/)
+  - [helm/](deployment/helm/)
+  - [kubernetes/](deployment/kubernetes/)
+  - [terraform/](deployment/terraform/)
+- [markdown/](markdown/)
+- [pdf/](pdf/)
+- [assets/](assets/)
+  - [diagrams/](assets/diagrams/)
+  - [illustrations/](assets/illustrations/)
