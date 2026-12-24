@@ -2952,3 +2952,5 @@ export class ProductApi {
 - [OpenTelemetry](https://opentelemetry.io/docs/)
 
 **Illustration credit:** Visual in this file was generated with Microsoft Copilot.
+
+- [105 page illustrated pdf course](./105-Page-Illustrated-PDF-Course.pdf)

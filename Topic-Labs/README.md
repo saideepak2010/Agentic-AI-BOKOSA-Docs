@@ -5,6 +5,12 @@ parent: /
 ---
 # Agentic AI Topic Labs
 
+## Topic Labs Course Materials
+- [Agentic AI](Agentic-AI/README.md)
+- [Python](Python/README.md)
+- [Full Course](Full-Course/Complete-Markdown-course.md)
+- [Six Tech Stack](Six-Tech-Stack/README.md)
+
 ## Python track
 
 - [Python types and contracts](Python/01-Python-Types-and-Contracts.md)
