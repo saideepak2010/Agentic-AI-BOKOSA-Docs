@@ -33,5 +33,4 @@ exclude:
   - .git
   - .github
   - "Download-Module-01-Ready-to-Run-FastAPI-Project"
-  - "*.pdf"
   - "*.zip"
